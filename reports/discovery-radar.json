@@ -1,11 +1,11 @@
 {
-  "generatedDate": "2026-11-20",
+  "generatedDate": "2026-11-23",
   "schemaVersion": 1,
   "disclaimer": "Unverified discovery leads only; manual verification is required before application or promotion to the main dashboard.",
   "summary": {
     "candidates": 150,
-    "mohammad": 145,
-    "arzoo": 5,
+    "mohammad": 146,
+    "arzoo": 4,
     "sourceErrors": 0,
     "excludedExisting": 4
   },
@@ -118,6 +118,51 @@
       "sourceType": "job-board-api",
       "publishedAt": "2026-10-29T15:13:17.761+00:00",
       "discoveredDate": "2026-10-30",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "c82cd22d0d12f0e0d0bc",
+      "person": "arzoo",
+      "personLabel": "آرزو",
+      "score": 26,
+      "evidence": [
+        {
+          "keyword": "cultural heritage",
+          "weight": 8,
+          "field": "details"
+        },
+        {
+          "keyword": "residency",
+          "weight": 6,
+          "field": "title"
+        },
+        {
+          "keyword": "fashion",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "creative",
+          "weight": 3,
+          "field": "details"
+        },
+        {
+          "keyword": "design",
+          "weight": 3,
+          "field": "details"
+        }
+      ],
+      "title": "[News] Expertise France: Fusion Residency II for Artists from Ghana, Togo and Côte d’Ivoire (Ghana)",
+      "organization": "On the Move",
+      "location": "",
+      "url": "https://tally.so/r/9N9yB5",
+      "applyUrl": "https://tally.so/r/9N9yB5",
+      "discoveryUrl": "https://on-the-move.org/news/expertise-france-fusion-residency-ii-artists-ghana-togo-and-cote-divoire-ghana",
+      "sourceId": "on-the-move-rss",
+      "sourceLabel": "On the Move",
+      "sourceType": "curated-rss",
+      "publishedAt": "Mon, 23 Nov 2026 04:00:00 +0000",
+      "discoveredDate": "2026-11-23",
       "status": "unverified-lead"
     },
     {
@@ -478,46 +523,6 @@
       "sourceType": "job-board-api",
       "publishedAt": "2026-06-22T14:09:03.192+00:00",
       "discoveredDate": "2026-08-30",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "98dae9f0fd03abf9788f",
-      "person": "arzoo",
-      "personLabel": "آرزو",
-      "score": 19,
-      "evidence": [
-        {
-          "keyword": "open call",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "sustainable",
-          "weight": 5,
-          "field": "details"
-        },
-        {
-          "keyword": "sustainability",
-          "weight": 5,
-          "field": "details"
-        },
-        {
-          "keyword": "creative",
-          "weight": 3,
-          "field": "details"
-        }
-      ],
-      "title": "[Projects] GreenBeat Nexus",
-      "organization": "On the Move",
-      "location": "",
-      "url": "https://on-the-move.org/work/projects/greenbeat-nexus",
-      "applyUrl": "https://on-the-move.org/work/projects/greenbeat-nexus",
-      "discoveryUrl": "https://on-the-move.org/work/projects/greenbeat-nexus",
-      "sourceId": "on-the-move-rss",
-      "sourceLabel": "On the Move",
-      "sourceType": "curated-rss",
-      "publishedAt": "Wed, 18 Nov 2026 11:42:32 +0000",
-      "discoveredDate": "2026-11-18",
       "status": "unverified-lead"
     },
     {
@@ -1558,41 +1563,6 @@
       "sourceType": "job-board-api",
       "publishedAt": "2026-03-05T12:46:14.432+00:00",
       "discoveredDate": "2026-11-09",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "dee0359dd6b92fb7a6df",
-      "person": "mohammad",
-      "personLabel": "محمد",
-      "score": 16,
-      "evidence": [
-        {
-          "keyword": "research engineer",
-          "weight": 6,
-          "field": "title"
-        },
-        {
-          "keyword": "research scientist",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "healthcare",
-          "weight": 4,
-          "field": "details"
-        }
-      ],
-      "title": "Research Engineer, GPU Performance",
-      "organization": "Mistral AI",
-      "location": "Paris",
-      "url": "https://jobs.ashbyhq.com/mistral.ai/de9344e8-cba8-4855-9272-c3a1711b85ca",
-      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/de9344e8-cba8-4855-9272-c3a1711b85ca/application",
-      "discoveryUrl": null,
-      "sourceId": "ashby-mistral",
-      "sourceLabel": "Mistral AI",
-      "sourceType": "job-board-api",
-      "publishedAt": "2026-10-14T18:48:51.976+00:00",
-      "discoveredDate": "2026-10-16",
       "status": "unverified-lead"
     },
     {
@@ -4026,41 +3996,6 @@
       "status": "unverified-lead"
     },
     {
-      "candidateId": "2027197b3891a9900a2a",
-      "person": "arzoo",
-      "personLabel": "آرزو",
-      "score": 11,
-      "evidence": [
-        {
-          "keyword": "residency",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "creative",
-          "weight": 3,
-          "field": "details"
-        },
-        {
-          "keyword": "content",
-          "weight": 2,
-          "field": "details"
-        }
-      ],
-      "title": "[News] Ligeti Center: Artists and Scientists in Residence 2027 ‘Where Sound Shapes Space’ (Germany)",
-      "organization": "On the Move",
-      "location": "",
-      "url": "https://ligeti-zentrum.de/wp-content/uploads/2026/11/Call-for-Applications-English.pdf",
-      "applyUrl": "https://ligeti-zentrum.de/wp-content/uploads/2026/11/Call-for-Applications-English.pdf",
-      "discoveryUrl": "https://on-the-move.org/news/ligeti-center-artists-and-scientists-residence-2027-where-sound-shapes-space-germany",
-      "sourceId": "on-the-move-rss",
-      "sourceLabel": "On the Move",
-      "sourceType": "curated-rss",
-      "publishedAt": "Wed, 18 Nov 2026 10:23:11 +0000",
-      "discoveredDate": "2026-11-18",
-      "status": "unverified-lead"
-    },
-    {
       "candidateId": "ece3a7fb22f1c507eced",
       "person": "mohammad",
       "personLabel": "محمد",
@@ -4241,6 +4176,36 @@
       "status": "unverified-lead"
     },
     {
+      "candidateId": "b54dcc68ec8bdf07d7cf",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 10,
+      "evidence": [
+        {
+          "keyword": "applied ai",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "healthcare",
+          "weight": 4,
+          "field": "details"
+        }
+      ],
+      "title": "Talent Acquisition, Technical Recruiting - New York",
+      "organization": "Mistral AI",
+      "location": "New York",
+      "url": "https://jobs.ashbyhq.com/mistral.ai/6fadb5ab-7358-4d55-9b59-4dd9699b996a",
+      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/6fadb5ab-7358-4d55-9b59-4dd9699b996a/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-mistral",
+      "sourceLabel": "Mistral AI",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-11-20T15:00:12.532+00:00",
+      "discoveredDate": "2026-11-23",
+      "status": "unverified-lead"
+    },
+    {
       "candidateId": "cb1e7a59f3ae10527c5d",
       "person": "mohammad",
       "personLabel": "محمد",
@@ -4331,6 +4296,96 @@
       "status": "unverified-lead"
     },
     {
+      "candidateId": "676356af1bab536d5b94",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 10,
+      "evidence": [
+        {
+          "keyword": "applied ai",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "healthcare",
+          "weight": 4,
+          "field": "details"
+        }
+      ],
+      "title": "Field CTO, Southern Europe",
+      "organization": "Mistral AI",
+      "location": "Paris",
+      "url": "https://jobs.ashbyhq.com/mistral.ai/0a66ce4b-49a1-4b93-935b-c4f31038a2a8",
+      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/0a66ce4b-49a1-4b93-935b-c4f31038a2a8/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-mistral",
+      "sourceLabel": "Mistral AI",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-11-09T18:32:49.408+00:00",
+      "discoveredDate": "2026-11-23",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "0a48a827da3957df287f",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 10,
+      "evidence": [
+        {
+          "keyword": "applied ai",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "healthcare",
+          "weight": 4,
+          "field": "details"
+        }
+      ],
+      "title": "Field CTO, Northern Europe",
+      "organization": "Mistral AI",
+      "location": "Stockholm",
+      "url": "https://jobs.ashbyhq.com/mistral.ai/f5ca6a1b-5fcf-41fa-8df9-b625c188b5dd",
+      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/f5ca6a1b-5fcf-41fa-8df9-b625c188b5dd/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-mistral",
+      "sourceLabel": "Mistral AI",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-11-09T18:30:42.478+00:00",
+      "discoveredDate": "2026-11-23",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "34109f9757df0b771641",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 10,
+      "evidence": [
+        {
+          "keyword": "applied ai",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "healthcare",
+          "weight": 4,
+          "field": "details"
+        }
+      ],
+      "title": "Field CTO, MENA",
+      "organization": "Mistral AI",
+      "location": "Abu Dhabi",
+      "url": "https://jobs.ashbyhq.com/mistral.ai/4de73895-1943-481f-9fee-9224618a1c71",
+      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/4de73895-1943-481f-9fee-9224618a1c71/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-mistral",
+      "sourceLabel": "Mistral AI",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-11-03T18:17:03.979+00:00",
+      "discoveredDate": "2026-11-23",
+      "status": "unverified-lead"
+    },
+    {
       "candidateId": "973ded156bf8e24ced93",
       "person": "mohammad",
       "personLabel": "محمد",
@@ -4358,6 +4413,66 @@
       "sourceType": "job-board-api",
       "publishedAt": "2026-10-30T17:28:12.096+00:00",
       "discoveredDate": "2026-11-16",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "bc2b3d52a1965befcd5e",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 10,
+      "evidence": [
+        {
+          "keyword": "applied ai",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "healthcare",
+          "weight": 4,
+          "field": "details"
+        }
+      ],
+      "title": "Field CTO, US",
+      "organization": "Mistral AI",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/mistral.ai/d2441578-4eea-410c-9ae7-bd4fea94992a",
+      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/d2441578-4eea-410c-9ae7-bd4fea94992a/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-mistral",
+      "sourceLabel": "Mistral AI",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-10-27T18:04:59.287+00:00",
+      "discoveredDate": "2026-11-23",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "d15d5d7f3bda3b5d5351",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 10,
+      "evidence": [
+        {
+          "keyword": "applied ai",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "healthcare",
+          "weight": 4,
+          "field": "details"
+        }
+      ],
+      "title": "Field CTO, UK",
+      "organization": "Mistral AI",
+      "location": "London",
+      "url": "https://jobs.ashbyhq.com/mistral.ai/bc5d961a-0bf9-41eb-855f-12850d0d0c9b",
+      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/bc5d961a-0bf9-41eb-855f-12850d0d0c9b/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-mistral",
+      "sourceLabel": "Mistral AI",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-10-27T17:55:27.773+00:00",
+      "discoveredDate": "2026-11-23",
       "status": "unverified-lead"
     },
     {
@@ -4631,6 +4746,36 @@
       "status": "unverified-lead"
     },
     {
+      "candidateId": "df8420c57fc341ff693b",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 10,
+      "evidence": [
+        {
+          "keyword": "applied ai",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "healthcare",
+          "weight": 4,
+          "field": "details"
+        }
+      ],
+      "title": "Field CTO, DACH",
+      "organization": "Mistral AI",
+      "location": "Munich",
+      "url": "https://jobs.ashbyhq.com/mistral.ai/49c9d573-2aab-41ae-a4b9-7aa712b3de03",
+      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/49c9d573-2aab-41ae-a4b9-7aa712b3de03/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-mistral",
+      "sourceLabel": "Mistral AI",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-09-11T16:12:35.486+00:00",
+      "discoveredDate": "2026-11-23",
+      "status": "unverified-lead"
+    },
+    {
       "candidateId": "337750f337f79bec9965",
       "person": "mohammad",
       "personLabel": "محمد",
@@ -4841,33 +4986,33 @@
       "status": "unverified-lead"
     },
     {
-      "candidateId": "5230227865287d93661f",
+      "candidateId": "eea40f29f99bfb1fd549",
       "person": "arzoo",
       "personLabel": "آرزو",
       "score": 9,
       "evidence": [
         {
-          "keyword": "open call",
+          "keyword": "residency",
           "weight": 6,
-          "field": "details"
+          "field": "title"
         },
         {
-          "keyword": "creative",
+          "keyword": "social media",
           "weight": 3,
           "field": "details"
         }
       ],
-      "title": "[News] Stockholm Fringe Festival 2027 Outdoor Performances (Sweden)",
+      "title": "[News] Alexander von Humboldt Foundation: Humboldt Residency Programme 2027 (Germany)",
       "organization": "On the Move",
       "location": "",
-      "url": "https://stockholmfringe.com/fringe-x-parkteatern",
-      "applyUrl": "https://stockholmfringe.com/fringe-x-parkteatern",
-      "discoveryUrl": "https://on-the-move.org/news/stockholm-fringe-festival-2027-outdoor-performances-sweden",
+      "url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-residency-programme/humboldt-residency-programme-call-for-applications",
+      "applyUrl": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-residency-programme/humboldt-residency-programme-call-for-applications",
+      "discoveryUrl": "https://on-the-move.org/news/alexander-von-humboldt-foundation-humboldt-residency-programme-2027-germany",
       "sourceId": "on-the-move-rss",
       "sourceLabel": "On the Move",
       "sourceType": "curated-rss",
-      "publishedAt": "Wed, 18 Nov 2026 10:40:07 +0000",
-      "discoveredDate": "2026-11-18",
+      "publishedAt": "Mon, 23 Nov 2026 04:45:00 +0000",
+      "discoveredDate": "2026-11-23",
       "status": "unverified-lead"
     },
     {
@@ -5139,156 +5284,6 @@
       "publishedAt": "2026-05-13T17:16:14.014+00:00",
       "discoveredDate": "2026-08-30",
       "status": "unverified-lead"
-    },
-    {
-      "candidateId": "959c56346cc0553bb03b",
-      "person": "mohammad",
-      "personLabel": "محمد",
-      "score": 8,
-      "evidence": [
-        {
-          "keyword": "machine learning",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "python",
-          "weight": 2,
-          "field": "details"
-        }
-      ],
-      "title": "Senior Member of Technical Staff, Safety and Security for Agents",
-      "organization": "Cohere",
-      "location": "London",
-      "url": "https://jobs.ashbyhq.com/cohere/1f7cc5e6-5f31-40d8-ad49-fe22c98a3ea4",
-      "applyUrl": "https://jobs.ashbyhq.com/cohere/1f7cc5e6-5f31-40d8-ad49-fe22c98a3ea4/application",
-      "discoveryUrl": null,
-      "sourceId": "ashby-cohere",
-      "sourceLabel": "Cohere",
-      "sourceType": "job-board-api",
-      "publishedAt": "2026-03-23T12:25:55.605+00:00",
-      "discoveredDate": "2026-08-30",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "8fdd2a518eac5161d99d",
-      "person": "mohammad",
-      "personLabel": "محمد",
-      "score": 8,
-      "evidence": [
-        {
-          "keyword": "machine learning",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "python",
-          "weight": 2,
-          "field": "details"
-        }
-      ],
-      "title": "Member of Technical Staff, Data Analysis and Evaluation",
-      "organization": "Cohere",
-      "location": "London",
-      "url": "https://jobs.ashbyhq.com/cohere/61703710-4379-42fd-a508-946f2a5fb6bc",
-      "applyUrl": "https://jobs.ashbyhq.com/cohere/61703710-4379-42fd-a508-946f2a5fb6bc/application",
-      "discoveryUrl": null,
-      "sourceId": "ashby-cohere",
-      "sourceLabel": "Cohere",
-      "sourceType": "job-board-api",
-      "publishedAt": "2025-12-15T18:01:24.544+00:00",
-      "discoveredDate": "2026-08-30",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "8481c270927451a7c3c5",
-      "person": "mohammad",
-      "personLabel": "محمد",
-      "score": 8,
-      "evidence": [
-        {
-          "keyword": "machine learning",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "python",
-          "weight": 2,
-          "field": "details"
-        }
-      ],
-      "title": "Member of Technical Staff, Agent Code",
-      "organization": "Cohere",
-      "location": "London",
-      "url": "https://jobs.ashbyhq.com/cohere/70a8dc77-ac84-4790-aff6-13b4dcd4554a",
-      "applyUrl": "https://jobs.ashbyhq.com/cohere/70a8dc77-ac84-4790-aff6-13b4dcd4554a/application",
-      "discoveryUrl": null,
-      "sourceId": "ashby-cohere",
-      "sourceLabel": "Cohere",
-      "sourceType": "job-board-api",
-      "publishedAt": "2025-09-16T09:12:49.383+00:00",
-      "discoveredDate": "2026-08-30",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "9608337c2d89d0bf6f87",
-      "person": "mohammad",
-      "personLabel": "محمد",
-      "score": 8,
-      "evidence": [
-        {
-          "keyword": "machine learning",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "python",
-          "weight": 2,
-          "field": "details"
-        }
-      ],
-      "title": "Member of Technical Staff, Pre-Training Data",
-      "organization": "Cohere",
-      "location": "Toronto",
-      "url": "https://jobs.ashbyhq.com/cohere/859e2e47-02fb-4afe-bb8a-e83bf4d8c265",
-      "applyUrl": "https://jobs.ashbyhq.com/cohere/859e2e47-02fb-4afe-bb8a-e83bf4d8c265/application",
-      "discoveryUrl": null,
-      "sourceId": "ashby-cohere",
-      "sourceLabel": "Cohere",
-      "sourceType": "job-board-api",
-      "publishedAt": "2025-06-25T11:34:46.521+00:00",
-      "discoveredDate": "2026-08-30",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "78492850a04251c233c5",
-      "person": "mohammad",
-      "personLabel": "محمد",
-      "score": 8,
-      "evidence": [
-        {
-          "keyword": "machine learning",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "python",
-          "weight": 2,
-          "field": "details"
-        }
-      ],
-      "title": "Member of Technical Staff, Training Performance Engineer",
-      "organization": "Cohere",
-      "location": "London",
-      "url": "https://jobs.ashbyhq.com/cohere/d42f5fd4-1ffc-45b9-957c-f09862db6af6",
-      "applyUrl": "https://jobs.ashbyhq.com/cohere/d42f5fd4-1ffc-45b9-957c-f09862db6af6/application",
-      "discoveryUrl": null,
-      "sourceId": "ashby-cohere",
-      "sourceLabel": "Cohere",
-      "sourceType": "job-board-api",
-      "publishedAt": "2025-02-20T10:45:59.057+00:00",
-      "discoveredDate": "2026-11-20",
-      "status": "unverified-lead"
     }
   ],
   "sources": [
@@ -5299,9 +5294,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/mistral.ai",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 254,
-      "contentHash": "f42dcba02a8911efee3f54d05979bb01f57ed9e9fa0b03e7ef494a48375094b6",
-      "lastChangedDate": "2026-11-20",
+      "itemCount": 262,
+      "contentHash": "eefd0d12e3f7b3e9a8d882607152e4449fe32d378791acd9c0d4e054cc4aeec4",
+      "lastChangedDate": "2026-11-23",
       "error": null
     },
     {
@@ -5311,9 +5306,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/cohere",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 125,
-      "contentHash": "753c21e0768ab09c53a1c0b99fd5c9fb2767cb19b1643a76b58bd87c35c3564b",
-      "lastChangedDate": "2026-11-20",
+      "itemCount": 123,
+      "contentHash": "ff0cd2328520582dabc02d4d7e312539983e74536f87934b0fc47d2c9a99e756",
+      "lastChangedDate": "2026-11-23",
       "error": null
     },
     {
@@ -5359,9 +5354,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/planday-from-xero",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 9,
-      "contentHash": "1b61c0479ed6364724231571a5e8ea5001746dce4ac1ccbebd5a6c73a769cab3",
-      "lastChangedDate": "2026-11-20",
+      "itemCount": 8,
+      "contentHash": "7a4611933f7769a966cab86759222efc6f7e8546ff2213aa661a9c76d871ed88",
+      "lastChangedDate": "2026-11-23",
       "error": null
     },
     {
@@ -5372,8 +5367,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 636,
-      "contentHash": "0e39e362f6d159fdd9abe888c51d8319fe618502b717ce690cfb02f509d66259",
-      "lastChangedDate": "2026-11-20",
+      "contentHash": "dcf876db124ef8ae791528ac0c3b78e3819e798dd972bd6697a4db64efd6caac",
+      "lastChangedDate": "2026-11-23",
       "error": null
     },
     {
@@ -5383,9 +5378,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/neuralink/jobs",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 74,
-      "contentHash": "b15495c7fdc779e6e7b3c109b3d8cf92f87ec38a233ad446950e631863b6833b",
-      "lastChangedDate": "2026-11-20",
+      "itemCount": 77,
+      "contentHash": "bb6bbd81d0d33f7e6c65b3ef31af7e35400097c6d0bdca319a82746b16fe75a9",
+      "lastChangedDate": "2026-11-23",
       "error": null
     },
     {
@@ -5408,8 +5403,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 12,
-      "contentHash": "493ee22338ca48b40605f7ed1d8fe05561b52c6759d200d3afafc6f53296a930",
-      "lastChangedDate": "2026-11-20",
+      "contentHash": "c3399e7b665a8bafac256e0eba5aab3fc56d28db576e9942399646006dcdb1f3",
+      "lastChangedDate": "2026-11-23",
       "error": null
     },
     {
@@ -5420,8 +5415,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 10,
-      "contentHash": "b0eb3c18c8feecd795bf456708faccba2b99882833e6e7e10593410d70248781",
-      "lastChangedDate": "2026-11-20",
+      "contentHash": "8661c53642a09b5e641b7776b463029392337e79a421f177c5da4f916642916b",
+      "lastChangedDate": "2026-11-23",
       "error": null
     },
     {
@@ -5444,8 +5439,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 0,
-      "contentHash": "b5e90212a39caadbfe5e777d23a1915da032ded070ef1a74c8bd802c1465620c",
-      "lastChangedDate": "2026-11-18",
+      "contentHash": "a48f2c60ec62fef86c1d92dff179efea9be413ce8c9e5922a5d826996fe82d8c",
+      "lastChangedDate": "2026-11-23",
       "error": null
     },
     {
@@ -5456,8 +5451,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 0,
-      "contentHash": "6123e92eec0451a620a6340800b9da6194235da5ac0a8b4f7626c74e2a19a41b",
-      "lastChangedDate": "2026-11-20",
+      "contentHash": "02e22d406e7162f20d3eecfa8775fd25de979bed32ffd195114695bf3b61e26b",
+      "lastChangedDate": "2026-11-23",
       "error": null
     },
     {
