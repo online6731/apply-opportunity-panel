@@ -1,12 +1,12 @@
 {
-  "generatedDate": "2026-11-25",
+  "generatedDate": "2026-11-27",
   "schemaVersion": 1,
   "disclaimer": "Unverified discovery leads only; manual verification is required before application or promotion to the main dashboard.",
   "summary": {
     "candidates": 150,
-    "mohammad": 146,
-    "arzoo": 4,
-    "sourceErrors": 0,
+    "mohammad": 150,
+    "arzoo": 0,
+    "sourceErrors": 1,
     "excludedExisting": 4
   },
   "profiles": {
@@ -118,51 +118,6 @@
       "sourceType": "job-board-api",
       "publishedAt": "2026-10-29T15:13:17.761+00:00",
       "discoveredDate": "2026-10-30",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "c82cd22d0d12f0e0d0bc",
-      "person": "arzoo",
-      "personLabel": "آرزو",
-      "score": 26,
-      "evidence": [
-        {
-          "keyword": "cultural heritage",
-          "weight": 8,
-          "field": "details"
-        },
-        {
-          "keyword": "residency",
-          "weight": 6,
-          "field": "title"
-        },
-        {
-          "keyword": "fashion",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "creative",
-          "weight": 3,
-          "field": "details"
-        },
-        {
-          "keyword": "design",
-          "weight": 3,
-          "field": "details"
-        }
-      ],
-      "title": "[News] Expertise France: Fusion Residency II for Artists from Ghana, Togo and Côte d’Ivoire (Ghana)",
-      "organization": "On the Move",
-      "location": "",
-      "url": "https://tally.so/r/9N9yB5",
-      "applyUrl": "https://tally.so/r/9N9yB5",
-      "discoveryUrl": "https://on-the-move.org/news/expertise-france-fusion-residency-ii-artists-ghana-togo-and-cote-divoire-ghana",
-      "sourceId": "on-the-move-rss",
-      "sourceLabel": "On the Move",
-      "sourceType": "curated-rss",
-      "publishedAt": "Mon, 23 Nov 2026 04:00:00 +0000",
-      "discoveredDate": "2026-11-23",
       "status": "unverified-lead"
     },
     {
@@ -1037,7 +992,7 @@
           "field": "details"
         }
       ],
-      "title": "Applied Science - Research Engineer (Robotics)",
+      "title": "Research Engineer, Robotics",
       "organization": "Mistral AI",
       "location": "Singapore",
       "url": "https://jobs.ashbyhq.com/mistral.ai/50656710-0001-42b0-8571-2880492b1233",
@@ -1451,6 +1406,46 @@
       "status": "unverified-lead"
     },
     {
+      "candidateId": "307776d2f44a4f5cdd98",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 17,
+      "evidence": [
+        {
+          "keyword": "machine learning",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "foundation model",
+          "weight": 5,
+          "field": "details"
+        },
+        {
+          "keyword": "healthcare",
+          "weight": 4,
+          "field": "details"
+        },
+        {
+          "keyword": "python",
+          "weight": 2,
+          "field": "details"
+        }
+      ],
+      "title": "Applied Scientist - Cybersecurity",
+      "organization": "Mistral AI",
+      "location": "Palo Alto",
+      "url": "https://jobs.ashbyhq.com/mistral.ai/5be6a9c6-f7d7-45d4-8951-0dbf58be222f",
+      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/5be6a9c6-f7d7-45d4-8951-0dbf58be222f/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-mistral",
+      "sourceLabel": "Mistral AI",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-11-26T00:09:48.485+00:00",
+      "discoveredDate": "2026-11-27",
+      "status": "unverified-lead"
+    },
+    {
       "candidateId": "2c951dbcd827b00afb8b",
       "person": "mohammad",
       "personLabel": "محمد",
@@ -1691,6 +1686,41 @@
       "status": "unverified-lead"
     },
     {
+      "candidateId": "b08b9a29da37ea150fa1",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 16,
+      "evidence": [
+        {
+          "keyword": "research engineer",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "research scientist",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "healthcare",
+          "weight": 4,
+          "field": "details"
+        }
+      ],
+      "title": "Talent Acquisition Science - EMEA",
+      "organization": "Mistral AI",
+      "location": "Paris",
+      "url": "https://jobs.ashbyhq.com/mistral.ai/00338181-7584-435c-bb32-deb302ce5446",
+      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/00338181-7584-435c-bb32-deb302ce5446/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-mistral",
+      "sourceLabel": "Mistral AI",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-11-26T17:57:57.343+00:00",
+      "discoveredDate": "2026-11-27",
+      "status": "unverified-lead"
+    },
+    {
       "candidateId": "77a6e2aca0d4468b9201",
       "person": "mohammad",
       "personLabel": "محمد",
@@ -1898,41 +1928,6 @@
       "sourceType": "job-board-api",
       "publishedAt": "2025-08-19T11:26:00.999+00:00",
       "discoveredDate": "2026-08-30",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "8291c6986a96db511128",
-      "person": "arzoo",
-      "personLabel": "آرزو",
-      "score": 13,
-      "evidence": [
-        {
-          "keyword": "residency",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "model",
-          "weight": 4,
-          "field": "details"
-        },
-        {
-          "keyword": "design",
-          "weight": 3,
-          "field": "details"
-        }
-      ],
-      "title": "[News] CCA-WRI Research Fellowship 2027 on ‘Vacancy’ (Canada)",
-      "organization": "On the Move",
-      "location": "",
-      "url": "https://www.cca.qc.ca/en/101525/cca-wri-research-fellowship-program",
-      "applyUrl": "https://www.cca.qc.ca/en/101525/cca-wri-research-fellowship-program",
-      "discoveryUrl": "https://on-the-move.org/news/cca-wri-research-fellowship-2027-vacancy-canada",
-      "sourceId": "on-the-move-rss",
-      "sourceLabel": "On the Move",
-      "sourceType": "curated-rss",
-      "publishedAt": "Wed, 25 Nov 2026 10:45:51 +0000",
-      "discoveredDate": "2026-11-25",
       "status": "unverified-lead"
     },
     {
@@ -2907,41 +2902,6 @@
       "sourceLabel": "Mistral AI",
       "sourceType": "job-board-api",
       "publishedAt": "2026-09-11T18:38:18.327+00:00",
-      "discoveredDate": "2026-09-14",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "d3edebd307c89a4e7b99",
-      "person": "mohammad",
-      "personLabel": "محمد",
-      "score": 12,
-      "evidence": [
-        {
-          "keyword": "research engineer",
-          "weight": 6,
-          "field": "title"
-        },
-        {
-          "keyword": "healthcare",
-          "weight": 4,
-          "field": "details"
-        },
-        {
-          "keyword": "python",
-          "weight": 2,
-          "field": "details"
-        }
-      ],
-      "title": "Research Engineer, Full Stack",
-      "organization": "Mistral AI",
-      "location": "Palo Alto",
-      "url": "https://jobs.ashbyhq.com/mistral.ai/cce4be06-ac42-4c69-9bcd-7f5dca6f5e3c",
-      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/cce4be06-ac42-4c69-9bcd-7f5dca6f5e3c/application",
-      "discoveryUrl": null,
-      "sourceId": "ashby-mistral",
-      "sourceLabel": "Mistral AI",
-      "sourceType": "job-board-api",
-      "publishedAt": "2026-09-11T15:18:15.865+00:00",
       "discoveredDate": "2026-09-14",
       "status": "unverified-lead"
     },
@@ -4581,6 +4541,36 @@
       "status": "unverified-lead"
     },
     {
+      "candidateId": "bb582eb69cf2f4cf0dbe",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 10,
+      "evidence": [
+        {
+          "keyword": "applied ai",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "healthcare",
+          "weight": 4,
+          "field": "details"
+        }
+      ],
+      "title": "Field CTO, APAC",
+      "organization": "Mistral AI",
+      "location": "Singapore",
+      "url": "https://jobs.ashbyhq.com/mistral.ai/4c78b767-a3bb-454c-914e-4d5c4d38a0ec",
+      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/4c78b767-a3bb-454c-914e-4d5c4d38a0ec/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-mistral",
+      "sourceLabel": "Mistral AI",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-10-30T15:45:42.060+00:00",
+      "discoveredDate": "2026-11-27",
+      "status": "unverified-lead"
+    },
+    {
       "candidateId": "bc2b3d52a1965befcd5e",
       "person": "mohammad",
       "personLabel": "محمد",
@@ -4881,36 +4871,6 @@
       "status": "unverified-lead"
     },
     {
-      "candidateId": "d618861743270aafed86",
-      "person": "mohammad",
-      "personLabel": "محمد",
-      "score": 10,
-      "evidence": [
-        {
-          "keyword": "applied ai",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "healthcare",
-          "weight": 4,
-          "field": "details"
-        }
-      ],
-      "title": "Head of FDE Learning Programs",
-      "organization": "Mistral AI",
-      "location": "Paris",
-      "url": "https://jobs.ashbyhq.com/mistral.ai/416a4800-33ea-4491-852e-7fba887f2f35",
-      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/416a4800-33ea-4491-852e-7fba887f2f35/application",
-      "discoveryUrl": null,
-      "sourceId": "ashby-mistral",
-      "sourceLabel": "Mistral AI",
-      "sourceType": "job-board-api",
-      "publishedAt": "2026-09-24T15:45:07.916+00:00",
-      "discoveredDate": "2026-09-25",
-      "status": "unverified-lead"
-    },
-    {
       "candidateId": "df8420c57fc341ff693b",
       "person": "mohammad",
       "personLabel": "محمد",
@@ -5151,66 +5111,6 @@
       "status": "unverified-lead"
     },
     {
-      "candidateId": "761821263e161567ad6f",
-      "person": "arzoo",
-      "personLabel": "آرزو",
-      "score": 9,
-      "evidence": [
-        {
-          "keyword": "residency",
-          "weight": 6,
-          "field": "title"
-        },
-        {
-          "keyword": "design",
-          "weight": 3,
-          "field": "details"
-        }
-      ],
-      "title": "[News] Berkeley Repertory Theatre: 2027 Summer Residency Lab (USA)",
-      "organization": "On the Move",
-      "location": "",
-      "url": "https://www.berkeleyrep.org/how-to-apply-69nb",
-      "applyUrl": "https://www.berkeleyrep.org/how-to-apply-69nb",
-      "discoveryUrl": "https://on-the-move.org/news/berkeley-repertory-theatre-2027-summer-residency-lab-usa",
-      "sourceId": "on-the-move-rss",
-      "sourceLabel": "On the Move",
-      "sourceType": "curated-rss",
-      "publishedAt": "Tue, 24 Nov 2026 08:20:11 +0000",
-      "discoveredDate": "2026-11-25",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "eea40f29f99bfb1fd549",
-      "person": "arzoo",
-      "personLabel": "آرزو",
-      "score": 9,
-      "evidence": [
-        {
-          "keyword": "residency",
-          "weight": 6,
-          "field": "title"
-        },
-        {
-          "keyword": "social media",
-          "weight": 3,
-          "field": "details"
-        }
-      ],
-      "title": "[News] Alexander von Humboldt Foundation: Humboldt Residency Programme 2027 (Germany)",
-      "organization": "On the Move",
-      "location": "",
-      "url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-residency-programme/humboldt-residency-programme-call-for-applications",
-      "applyUrl": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-residency-programme/humboldt-residency-programme-call-for-applications",
-      "discoveryUrl": "https://on-the-move.org/news/alexander-von-humboldt-foundation-humboldt-residency-programme-2027-germany",
-      "sourceId": "on-the-move-rss",
-      "sourceLabel": "On the Move",
-      "sourceType": "curated-rss",
-      "publishedAt": "Mon, 23 Nov 2026 04:45:00 +0000",
-      "discoveredDate": "2026-11-23",
-      "status": "unverified-lead"
-    },
-    {
       "candidateId": "09794de368256fc9c8fa",
       "person": "mohammad",
       "personLabel": "محمد",
@@ -5329,6 +5229,96 @@
       "publishedAt": "2026-10-28T21:49:48.769+00:00",
       "discoveredDate": "2026-10-30",
       "status": "unverified-lead"
+    },
+    {
+      "candidateId": "a157cc1f9e6c0fed6252",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 8,
+      "evidence": [
+        {
+          "keyword": "life science",
+          "weight": 4,
+          "field": "details"
+        },
+        {
+          "keyword": "healthcare",
+          "weight": 4,
+          "field": "details"
+        }
+      ],
+      "title": "Senior Account Executive",
+      "organization": "Cohere",
+      "location": "United Kingdom",
+      "url": "https://jobs.ashbyhq.com/cohere/bdcdc6d1-2379-40fe-bfb6-d61768043b37",
+      "applyUrl": "https://jobs.ashbyhq.com/cohere/bdcdc6d1-2379-40fe-bfb6-d61768043b37/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-cohere",
+      "sourceLabel": "Cohere",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-10-02T12:06:39.216+00:00",
+      "discoveredDate": "2026-11-27",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "ba57268eb47b3390c421",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 8,
+      "evidence": [
+        {
+          "keyword": "life science",
+          "weight": 4,
+          "field": "details"
+        },
+        {
+          "keyword": "healthcare",
+          "weight": 4,
+          "field": "details"
+        }
+      ],
+      "title": "Senior Account Executive",
+      "organization": "Cohere",
+      "location": "Stockholm",
+      "url": "https://jobs.ashbyhq.com/cohere/fd92000d-241c-4cf6-86b1-2d9ab796bcbf",
+      "applyUrl": "https://jobs.ashbyhq.com/cohere/fd92000d-241c-4cf6-86b1-2d9ab796bcbf/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-cohere",
+      "sourceLabel": "Cohere",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-09-15T13:00:26.970+00:00",
+      "discoveredDate": "2026-11-27",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "b45d427bfa251b058400",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 8,
+      "evidence": [
+        {
+          "keyword": "applied ai",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "python",
+          "weight": 2,
+          "field": "details"
+        }
+      ],
+      "title": "Solutions Architect - Nordics",
+      "organization": "Cohere",
+      "location": "Stockholm",
+      "url": "https://jobs.ashbyhq.com/cohere/a42976d7-0ae5-4892-b3ba-bf5510c6cecd",
+      "applyUrl": "https://jobs.ashbyhq.com/cohere/a42976d7-0ae5-4892-b3ba-bf5510c6cecd/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-cohere",
+      "sourceLabel": "Cohere",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-08-26T10:10:41.133+00:00",
+      "discoveredDate": "2026-11-27",
+      "status": "unverified-lead"
     }
   ],
   "sources": [
@@ -5340,8 +5330,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 267,
-      "contentHash": "0451bad06bc23e7bf05fc7e02c383dc95010a8c167c47fe01dd355585a2ebe18",
-      "lastChangedDate": "2026-11-25",
+      "contentHash": "8c894cd2292294b755e3d04125123e9270c2fd06aa0c37a4feea5c0d3ae0af62",
+      "lastChangedDate": "2026-11-27",
       "error": null
     },
     {
@@ -5352,8 +5342,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 122,
-      "contentHash": "2db03638ee6e4f99c16b5112135347ab950541456b4ce807d7e1d8a8e4a7d8fc",
-      "lastChangedDate": "2026-11-25",
+      "contentHash": "d565284227f3f6dfd0d71a4a14b96b50edb36815e00832b0638fad5c594829a3",
+      "lastChangedDate": "2026-11-27",
       "error": null
     },
     {
@@ -5364,8 +5354,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 15,
-      "contentHash": "3843ef1d51bc95d9568e32d899c0874e7218d9c77c2191faf831fbf0e6b4bb8d",
-      "lastChangedDate": "2026-11-25",
+      "contentHash": "4402f6069d6966d74fd88777dff7c485a17c33623059d18c3026a1d46be36390",
+      "lastChangedDate": "2026-11-27",
       "error": null
     },
     {
@@ -5400,8 +5390,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 7,
-      "contentHash": "81eb07e4aaf2bf7fc4a64fd22bac506d55cb439467cd4801ff794450249c35ba",
-      "lastChangedDate": "2026-11-25",
+      "contentHash": "f06113a641e6ad43f2412b6473694f36bdc731657e5cd2b710ed1dd9d008fb49",
+      "lastChangedDate": "2026-11-27",
       "error": null
     },
     {
@@ -5411,9 +5401,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 635,
-      "contentHash": "feb0186555fe3ed4ee00fdead49a2aa5388a1a8de9c81fbd9e9739a626ff71ef",
-      "lastChangedDate": "2026-11-25",
+      "itemCount": 634,
+      "contentHash": "4eac6ffbc7a01afa5c01cae0cfebab401285a66adbaa5a05d4d47548aa3ec443",
+      "lastChangedDate": "2026-11-27",
       "error": null
     },
     {
@@ -5423,9 +5413,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/neuralink/jobs",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 78,
-      "contentHash": "71d854567db425064e52ae57dcdddc6478ced4460514d74084eb98ddd92c08b3",
-      "lastChangedDate": "2026-11-25",
+      "itemCount": 75,
+      "contentHash": "17cc974fbed29cfa09cfe2561a5c56ef9068925053d74bd32848e26e9651fb9f",
+      "lastChangedDate": "2026-11-27",
       "error": null
     },
     {
@@ -5436,8 +5426,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 13,
-      "contentHash": "3ff0849ddf5311d9b13fb40cd505ecc65d547a8cf21aa94f6d98ca8b417c46db",
-      "lastChangedDate": "2026-11-25",
+      "contentHash": "02ddc1ac87752559d4a1a7132929db430ccb0a0c5f13be4bfeda19837b317975",
+      "lastChangedDate": "2026-11-27",
       "error": null
     },
     {
@@ -5457,12 +5447,12 @@
       "label": "On the Move",
       "kind": "rss",
       "url": "https://on-the-move.org/feed",
-      "status": "ok",
-      "httpStatus": 200,
-      "itemCount": 10,
+      "status": "error",
+      "httpStatus": null,
+      "itemCount": 0,
       "contentHash": "8f6554d356adab4e865263165c1f7cd1a413d9f722a657a01584b39cac89e1c8",
       "lastChangedDate": "2026-11-25",
-      "error": null
+      "error": "HTTP 403"
     },
     {
       "id": "watch-loewe-craft",
@@ -5496,8 +5486,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 0,
-      "contentHash": "6a7e9cf872b0251fd5b8837a39a6bb5ae3a264a66c108b20b88c4574bf8761f2",
-      "lastChangedDate": "2026-11-25",
+      "contentHash": "4f038ee632331b953202cd8811cce4f2ee59efc066bf0077b05ba3a318c75e87",
+      "lastChangedDate": "2026-11-27",
       "error": null
     },
     {
