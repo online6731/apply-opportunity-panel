@@ -1,20 +1,21 @@
 # Discovery radar
 
-Generated after a semantic change: **2026-11-27**  
+Generated after a semantic change: **2026-11-30**  
 **Unverified leads only.** A human must verify eligibility, deadline, funding, visa rules, fees and the real official application destination before adding anything to the main dashboard.
 
 ## Summary
 
 - Candidates: 150
-- Mohammad: 150
-- Arzoo: 0
-- Source errors: 1
+- Mohammad: 144
+- Arzoo: 6
+- Source errors: 0
 - Existing opportunities excluded: 4
 
 ## New candidate leads
 
 | Person | Score | Title | Organization | Keyword evidence | Link |
 |---|---:|---|---|---|---|
+| آرزو | 34 | [News] EIT Culture & Creativity: RED&Pro Project Manager Job (Remote) | On the Move | cultural heritage (+8), textile (+7), craft (+7), sustainability (+5), model (+4), design (+3) | [official](https://eit-culture-creativity.eu/job-vacancies/project-manager) |
 | محمد | 29 | Research Engineer, Machine Learning | Mistral AI | machine learning (+6), research engineer (+6), research scientist (+6), deep learning (+5), healthcare (+4), python (+2) | [official](https://jobs.ashbyhq.com/mistral.ai/0e578cff-741d-4870-9c2c-aac85f9de266) |
 | محمد | 28 | Applied Science - Time Series | Mistral AI | machine learning (+6), research engineer (+6), deep learning (+5), foundation model (+5), healthcare (+4), python (+2) | [official](https://jobs.ashbyhq.com/mistral.ai/4e604675-047a-47af-9883-a99b30ee4a64) |
 | محمد | 23 | Applied AI, Forward Deployed Machine Learning Engineer - (Internship) | Mistral AI | machine learning (+6), applied ai (+6), deep learning (+5), healthcare (+4), python (+2) | [official](https://jobs.ashbyhq.com/mistral.ai/fcdb8407-20b9-4179-81b6-f2ca2c79a39b) |
@@ -26,6 +27,9 @@ Generated after a semantic change: **2026-11-27**
 | محمد | 23 | Applied AI - Forward Deployed Engineer - Defense | Mistral AI | machine learning (+6), applied ai (+6), deep learning (+5), healthcare (+4), python (+2) | [official](https://jobs.ashbyhq.com/mistral.ai/8ba58450-68eb-4009-a34b-b9d402414f39) |
 | محمد | 23 | Data Scientist - Extensions | Fundamental | machine learning (+6), applied ai (+6), foundation model (+5), healthcare (+4), python (+2) | [official](https://jobs.ashbyhq.com/fundamental/11f7810f-926f-4f9a-b59f-2a7542169cde) |
 | محمد | 22 | Senior AI Deployment Strategist, Robotics - EMEA | Mistral AI | applied ai (+6), computer vision (+5), foundation model (+5), healthcare (+4), python (+2) | [official](https://jobs.ashbyhq.com/mistral.ai/ab2fa295-2d82-47c5-b73b-663f3d96d93a) |
+| محمد | 21 | Director of Product Marketing, Models and Research | Mistral AI | machine learning (+6), research scientist (+6), foundation model (+5), healthcare (+4) | [official](https://jobs.ashbyhq.com/mistral.ai/9eb41a88-1a06-4dbe-9ec5-12919821c6b3) |
+| آرزو | 20 | [News] ΚΟΙΝΩΝΩ: Residency Responding to Traditional Dovecotes (Greece) | On the Move | artist residency (+8), open call (+6), residency (+6) | [official](https://docs.google.com/forms/d/e/1FAIpQLSeQe47W2pMn0TXeHBDy1jSZ4ABMITS7EOZ7ZXphmAHw67yGyQ/viewform) |
+| آرزو | 19 | [News] Narva Art Residency: Artistic Research Fellowship 2027 on ‘Commoning Securities, Green Practices and Livelihoods’ (Estonia) | On the Move | open call (+6), residency (+6), materials (+4), design (+3) | [official](https://www.nart.ee/en/open-call-tallinn-university-artistic-research-fellowship-at-nart/) |
 | محمد | 19 | Research Scientist | Cantina | machine learning (+6), research scientist (+6), foundation model (+5), python (+2) | [official](https://jobs.ashbyhq.com/cantina/7053d1d4-a19b-44c6-9327-cc95cbedfb3b) |
 | محمد | 18 | AI Deployment Strategist, Industrial Engineering / Physics , APAC | Mistral AI | machine learning (+6), applied ai (+6), healthcare (+4), python (+2) | [official](https://jobs.ashbyhq.com/mistral.ai/02872623-51af-4d91-8634-4d8abbc0694a) |
 | محمد | 18 | Applied AI Engineer, Australia | Mistral AI | machine learning (+6), applied ai (+6), healthcare (+4), python (+2) | [official](https://jobs.ashbyhq.com/mistral.ai/ece48460-4c38-4f0e-880d-7dae96b2ad7d) |
@@ -58,6 +62,7 @@ Generated after a semantic change: **2026-11-27**
 | محمد | 16 | Talent Acquisition Science - EMEA | Mistral AI | research engineer (+6), research scientist (+6), healthcare (+4) | [official](https://jobs.ashbyhq.com/mistral.ai/00338181-7584-435c-bb32-deb302ce5446) |
 | محمد | 16 | Talent Acquisition, Research - North America | Mistral AI | research engineer (+6), research scientist (+6), healthcare (+4) | [official](https://jobs.ashbyhq.com/mistral.ai/685e4183-7744-4f7e-94fb-1a7b587409ab) |
 | محمد | 16 | Research Scientist, Video Foundation Models | Cantina | research scientist (+6), deep learning (+5), foundation model (+5) | [official](https://jobs.ashbyhq.com/cantina/5411c47f-57d3-4e81-a9f6-71859adc15b6) |
+| آرزو | 14 | [News] Maja Arte Contemporanea Photography Residency 2027 for Women Artists (Italy) | On the Move | artist residency (+8), residency (+6) | [official](https://www.majartecontemporanea.com/en/artists-residency-2027/) |
 | محمد | 14 | Member of Technical Staff, Video Data & Model Evaluation | Cantina | machine learning (+6), research scientist (+6), python (+2) | [official](https://jobs.ashbyhq.com/cantina/152cf203-779e-46d0-9e64-60a64e5524ce) |
 | محمد | 14 | Manager Applied AI Architecture, Healthcare & Life Sciences | Anthropic | applied ai (+6), life science (+4), healthcare (+4) | [official](https://job-boards.greenhouse.io/anthropic/jobs/5390890008) |
 | محمد | 14 | Senior Research Engineer - Safety Tooling and Data | Cohere | research engineer (+6), research scientist (+6), python (+2) | [official](https://jobs.ashbyhq.com/cohere/2d4d224f-94d4-40ce-88d5-5d340bc0da4e) |
@@ -65,11 +70,11 @@ Generated after a semantic change: **2026-11-27**
 | محمد | 13 | Evaluations Team Lead | Fundamental | applied ai (+6), foundation model (+5), python (+2) | [official](https://jobs.ashbyhq.com/fundamental/f0e27c50-261a-42cb-9fe7-b3b2e9d6a2ce) |
 | محمد | 13 | Research Intern | Cantina | machine learning (+6), computer vision (+5), python (+2) | [official](https://jobs.ashbyhq.com/cantina/4af0a727-71de-4553-aaca-d86bca524c58) |
 | محمد | 13 | MLOps Engineer | Fundamental | machine learning (+6), foundation model (+5), python (+2) | [official](https://jobs.ashbyhq.com/fundamental/f66822a3-fd9f-438b-8532-e996e3932e3c) |
-| محمد | 13 | MLOps Team Lead | Fundamental | machine learning (+6), foundation model (+5), python (+2) | [official](https://jobs.ashbyhq.com/fundamental/48f0baea-855c-49a1-b442-5869cd125398) |
 | محمد | 13 | Solutions Architect | Fundamental | machine learning (+6), foundation model (+5), python (+2) | [official](https://jobs.ashbyhq.com/fundamental/e21c7ecb-7089-432f-ba81-8acd791490fd) |
 | محمد | 13 | Solutions Architect | Fundamental | machine learning (+6), foundation model (+5), python (+2) | [official](https://jobs.ashbyhq.com/fundamental/f9d1e809-a71d-404c-9d28-01b91916afe2) |
 | محمد | 13 | Senior Applied Research Engineer | Fundamental | research engineer (+6), foundation model (+5), python (+2) | [official](https://jobs.ashbyhq.com/fundamental/9e40b619-8257-4dd9-a9b4-02ccdfd3c6db) |
 | محمد | 13 | Senior Member of Technical Staff, Multimodal AI | Cohere | machine learning (+6), deep learning (+5), python (+2) | [official](https://jobs.ashbyhq.com/cohere/443368a3-6276-4b90-9671-27fed40fd6d2) |
+| محمد | 12 | Applied AI Engineer, Prototyping, Singapore | Mistral AI | applied ai (+6), healthcare (+4), python (+2) | [official](https://jobs.ashbyhq.com/mistral.ai/ec25a439-6ebf-418a-bde0-38df0061a897) |
 | محمد | 12 | AI Scientist - Agentic Engineering - AI4Engineering - (Internship, Masters or PhD) | Mistral AI | machine learning (+6), healthcare (+4), python (+2) | [official](https://jobs.ashbyhq.com/mistral.ai/f2443351-6105-44fb-8024-f31b9ba60d0b) |
 | محمد | 12 | Research Engineer, Reinforcement Learning Systems | Mistral AI | research engineer (+6), healthcare (+4), python (+2) | [official](https://jobs.ashbyhq.com/mistral.ai/74b8a9d7-f014-4a57-86aa-42be4896bf57) |
 | محمد | 12 | Research Engineer, Reinforcement Learning Systems | Mistral AI | research engineer (+6), healthcare (+4), python (+2) | [official](https://jobs.ashbyhq.com/mistral.ai/dff09cb5-0c21-4bec-971b-297225d5fbcd) |
@@ -99,7 +104,7 @@ Generated after a semantic change: **2026-11-27**
 | محمد | 12 | AI Deployment Strategist, Defense - Paris | Mistral AI | applied ai (+6), healthcare (+4), python (+2) | [official](https://jobs.ashbyhq.com/mistral.ai/1e616545-2209-4e12-930e-54c5e47c50b5) |
 | محمد | 12 | AI Deployment Strategist, Defense - UK | Mistral AI | applied ai (+6), healthcare (+4), python (+2) | [official](https://jobs.ashbyhq.com/mistral.ai/ee9d2f24-527c-4ad8-b50e-6dbacee081f4) |
 | محمد | 12 | Senior Director, Solutions Architecture, APAC | Cohere | machine learning (+6), applied ai (+6) | [official](https://jobs.ashbyhq.com/cohere/14a286d9-e415-4198-8d3b-8e0a7882a5b6) |
-| محمد | 12 | Applied AI Engineer, Prototyping | Mistral AI | applied ai (+6), healthcare (+4), python (+2) | [official](https://jobs.ashbyhq.com/mistral.ai/52e1cc10-dfe0-4361-81c1-227f70f61e20) |
+| محمد | 12 | Applied AI Engineer, Prototyping, Paris | Mistral AI | applied ai (+6), healthcare (+4), python (+2) | [official](https://jobs.ashbyhq.com/mistral.ai/52e1cc10-dfe0-4361-81c1-227f70f61e20) |
 | محمد | 12 | Research Engineer, Code Agents Infra | Mistral AI | research engineer (+6), healthcare (+4), python (+2) | [official](https://jobs.ashbyhq.com/mistral.ai/af7c3cf8-f4f4-4a16-80e9-fdfb0c14104d) |
 | محمد | 12 | Research Engineer, Data Infrastructure | Mistral AI | research engineer (+6), healthcare (+4), python (+2) | [official](https://jobs.ashbyhq.com/mistral.ai/4c19b931-3a95-48b3-ac96-9e4c52f5a603) |
 | محمد | 12 | AI Deployment Strategist - USA | Mistral AI | applied ai (+6), healthcare (+4), python (+2) | [official](https://jobs.ashbyhq.com/mistral.ai/22fee4f2-f6c9-4516-a0cd-92d6aeb21a52) |
@@ -125,12 +130,14 @@ Generated after a semantic change: **2026-11-27**
 | محمد | 12 | Forward Deployed Engineer, Agentic Platform (Europe) | Cohere | applied ai (+6), healthcare (+4), python (+2) | [official](https://jobs.ashbyhq.com/cohere/2d256112-b336-4539-8133-a0bf7f6698f0) |
 | محمد | 12 | Model Serving Engineer | Fundamental | deep learning (+5), foundation model (+5), python (+2) | [official](https://jobs.ashbyhq.com/fundamental/39a3ea42-019b-4ee6-a6bd-eaa4498d145b) |
 | محمد | 12 | Forward Deployed Engineer, Agentic Platform | Cohere | applied ai (+6), healthcare (+4), python (+2) | [official](https://jobs.ashbyhq.com/cohere/75c0032c-7200-48bf-9d6d-355880dd93d9) |
+| آرزو | 11 | [Funding Guides] Mobility Funding Guide to France | On the Move | open call (+6), design (+3), content (+2) | [official](https://on-the-move.org/resources/funding/mobility-funding-guide-france) |
 | محمد | 11 | Technical Product Manager - Inference | Fundamental | applied ai (+6), foundation model (+5) | [official](https://jobs.ashbyhq.com/fundamental/ad16dc2c-9f8f-4ca1-8f8e-abb853762e82) |
 | محمد | 11 | Product Manager - Data Science | Fundamental | applied ai (+6), foundation model (+5) | [official](https://jobs.ashbyhq.com/fundamental/c6e4a9a3-9f9c-4089-ad4b-9f82e9af2e28) |
 | محمد | 11 | Staff Technical Program Manager, Machine Learning | Cohere | machine learning (+6), foundation model (+5) | [official](https://jobs.ashbyhq.com/cohere/582c4a60-14a2-49d5-b4d3-24c4ec50508d) |
 | محمد | 11 | AI Deployment Strategist - Houston | Fundamental | applied ai (+6), foundation model (+5) | [official](https://jobs.ashbyhq.com/fundamental/7473af06-d443-4a57-b1df-5f60cc25423a) |
 | محمد | 11 | Forward Deployed Data Scientist - Oil & Gas, Houston | Fundamental | machine learning (+6), foundation model (+5) | [official](https://jobs.ashbyhq.com/fundamental/28718a22-d36e-45d9-9e29-3e70f38438b0) |
 | محمد | 11 | Forward Deployed - Data Scientist | Fundamental | machine learning (+6), foundation model (+5) | [official](https://jobs.ashbyhq.com/fundamental/cc862e89-7d13-4a6d-b15d-21703e44b7dd) |
+| آرزو | 10 | [News] European Commission: Experts for the New European Bauhaus Prizes 2027 | On the Move | sustainable (+5), sustainability (+5) | [official](https://ec.europa.eu/regional_policy/whats-new/newsroom/20-11-2026-call-for-experts-new-european-bauhaus-prizes-2027-deadline-21-december-2026-at-16-00-brussels-time_en) |
 | محمد | 10 | Talent Acquisition, Technical Recruiting - New York | Mistral AI | applied ai (+6), healthcare (+4) | [official](https://jobs.ashbyhq.com/mistral.ai/6fadb5ab-7358-4d55-9b59-4dd9699b996a) |
 | محمد | 10 | Business Development Representative | Cohere | machine learning (+6), healthcare (+4) | [official](https://jobs.ashbyhq.com/cohere/9f8d2b51-7fe9-470d-8108-fe5fb48c8a89) |
 | محمد | 10 | Defense Success Manager, France | Mistral AI | machine learning (+6), healthcare (+4) | [official](https://jobs.ashbyhq.com/mistral.ai/a791356c-e71d-46db-8ee0-798c96f71aad) |
@@ -156,32 +163,25 @@ Generated after a semantic change: **2026-11-27**
 | محمد | 10 | Business Development Representative | Cohere | machine learning (+6), healthcare (+4) | [official](https://jobs.ashbyhq.com/cohere/e824f0bd-72e6-4a9b-aecb-e604e3ca8ac2) |
 | محمد | 10 | Business Development Representative | Cohere | machine learning (+6), healthcare (+4) | [official](https://jobs.ashbyhq.com/cohere/dbe76343-a8ae-445c-b2f9-c5a304d54f6a) |
 | محمد | 10 | Legal Counsel, Banking / Financing | Mistral AI | machine learning (+6), healthcare (+4) | [official](https://jobs.ashbyhq.com/mistral.ai/82b2036e-01f0-4f2b-bf15-3c713a6f00e1) |
-| محمد | 10 | Solution Operations Manager, People Growth | Mistral AI | applied ai (+6), healthcare (+4) | [official](https://jobs.ashbyhq.com/mistral.ai/42d1ca33-737b-4f68-8783-acc2e4df0731) |
+| محمد | 10 | Solution Operations Manager, Scaling Capacity | Mistral AI | applied ai (+6), healthcare (+4) | [official](https://jobs.ashbyhq.com/mistral.ai/42d1ca33-737b-4f68-8783-acc2e4df0731) |
 | محمد | 10 | Product Manager, Studio | Mistral AI | machine learning (+6), healthcare (+4) | [official](https://jobs.ashbyhq.com/mistral.ai/a25b36ac-5283-49b7-b58d-482810ac0258) |
-| محمد | 9 | LLM Scientist, AI for Science | Mistral AI | deep learning (+5), healthcare (+4) | [official](https://jobs.ashbyhq.com/mistral.ai/9873f968-d5b2-4fb0-b268-7a274a4a2029) |
-| محمد | 8 | Adoption Specialist - Infrastructure & Agentic | Cohere | applied ai (+6), python (+2) | [official](https://jobs.ashbyhq.com/cohere/dc881634-ca66-46e5-90ff-43ad83080de2) |
-| محمد | 8 | Enterprise Account Executive - Healthcare & Life Science | Anthropic | life science (+4), healthcare (+4) | [official](https://job-boards.greenhouse.io/anthropic/jobs/5470906008) |
-| محمد | 8 | Forward Deployed Engineer, Inference | Cohere | machine learning (+6), python (+2) | [official](https://jobs.ashbyhq.com/cohere/8df498e9-aba8-487f-80ba-362b492bad09) |
-| محمد | 8 | Senior Account Executive | Cohere | life science (+4), healthcare (+4) | [official](https://jobs.ashbyhq.com/cohere/bdcdc6d1-2379-40fe-bfb6-d61768043b37) |
-| محمد | 8 | Senior Account Executive | Cohere | life science (+4), healthcare (+4) | [official](https://jobs.ashbyhq.com/cohere/fd92000d-241c-4cf6-86b1-2d9ab796bcbf) |
-| محمد | 8 | Solutions Architect - Nordics | Cohere | applied ai (+6), python (+2) | [official](https://jobs.ashbyhq.com/cohere/a42976d7-0ae5-4892-b3ba-bf5510c6cecd) |
 
 ## Source watch
 
 | Source | Kind | Status | Items | Last change | Error |
 |---|---|---|---:|---|---|
-| Mistral AI | ashby | ok | 267 | 2026-11-27 | — |
-| Cohere | ashby | ok | 122 | 2026-11-27 | — |
-| Sona | ashby | ok | 15 | 2026-11-27 | — |
-| Fundamental | ashby | ok | 24 | 2026-11-25 | — |
+| Mistral AI | ashby | ok | 271 | 2026-11-30 | — |
+| Cohere | ashby | ok | 122 | 2026-11-30 | — |
+| Sona | ashby | ok | 14 | 2026-11-30 | — |
+| Fundamental | ashby | ok | 23 | 2026-11-30 | — |
 | Cantina | ashby | ok | 22 | 2026-11-20 | — |
 | Planday / Xero | ashby | ok | 7 | 2026-11-27 | — |
-| Anthropic | greenhouse | ok | 634 | 2026-11-27 | — |
+| Anthropic | greenhouse | ok | 629 | 2026-11-30 | — |
 | Neuralink | greenhouse | ok | 75 | 2026-11-27 | — |
 | GOAT Group | greenhouse | ok | 13 | 2026-11-27 | — |
 | Stitch Fix | greenhouse | ok | 12 | 2026-11-25 | — |
-| On the Move | rss | error | 0 | 2026-11-25 | HTTP 403 |
+| On the Move | rss | ok | 10 | 2026-11-30 | — |
 | LOEWE Craft Prize | watch | ok | 0 | 2026-10-16 | — |
 | EACEA Erasmus Mundus Catalogue | watch | ok | 0 | 2026-11-23 | — |
-| EURAXESS Jobs | watch | ok | 0 | 2026-11-27 | — |
+| EURAXESS Jobs | watch | ok | 0 | 2026-11-30 | — |
 | Rijksakademie Open Calls | watch | ok | 0 | 2026-11-25 | — |

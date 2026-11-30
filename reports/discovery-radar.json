@@ -1,12 +1,12 @@
 {
-  "generatedDate": "2026-11-27",
+  "generatedDate": "2026-11-30",
   "schemaVersion": 1,
   "disclaimer": "Unverified discovery leads only; manual verification is required before application or promotion to the main dashboard.",
   "summary": {
     "candidates": 150,
-    "mohammad": 150,
-    "arzoo": 0,
-    "sourceErrors": 1,
+    "mohammad": 144,
+    "arzoo": 6,
+    "sourceErrors": 0,
     "excludedExisting": 4
   },
   "profiles": {
@@ -20,6 +20,56 @@
     }
   },
   "candidates": [
+    {
+      "candidateId": "408ddaab2c0d56aac057",
+      "person": "arzoo",
+      "personLabel": "آرزو",
+      "score": 34,
+      "evidence": [
+        {
+          "keyword": "cultural heritage",
+          "weight": 8,
+          "field": "details"
+        },
+        {
+          "keyword": "textile",
+          "weight": 7,
+          "field": "details"
+        },
+        {
+          "keyword": "craft",
+          "weight": 7,
+          "field": "details"
+        },
+        {
+          "keyword": "sustainability",
+          "weight": 5,
+          "field": "details"
+        },
+        {
+          "keyword": "model",
+          "weight": 4,
+          "field": "details"
+        },
+        {
+          "keyword": "design",
+          "weight": 3,
+          "field": "details"
+        }
+      ],
+      "title": "[News] EIT Culture & Creativity: RED&Pro Project Manager Job (Remote)",
+      "organization": "On the Move",
+      "location": "",
+      "url": "https://eit-culture-creativity.eu/job-vacancies/project-manager",
+      "applyUrl": "https://eit-culture-creativity.eu/job-vacancies/project-manager",
+      "discoveryUrl": "https://on-the-move.org/news/eit-culture-creativity-redpro-project-manager-job-remote",
+      "sourceId": "on-the-move-rss",
+      "sourceLabel": "On the Move",
+      "sourceType": "curated-rss",
+      "publishedAt": "Thu, 26 Nov 2026 04:00:00 +0000",
+      "discoveredDate": "2026-11-30",
+      "status": "unverified-lead"
+    },
     {
       "candidateId": "0a521d436c9f60a50f90",
       "person": "mohammad",
@@ -523,6 +573,121 @@
       "sourceType": "job-board-api",
       "publishedAt": "2026-11-24T12:00:47.947+00:00",
       "discoveredDate": "2026-11-25",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "424716e1e6d8118279a7",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 21,
+      "evidence": [
+        {
+          "keyword": "machine learning",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "research scientist",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "foundation model",
+          "weight": 5,
+          "field": "details"
+        },
+        {
+          "keyword": "healthcare",
+          "weight": 4,
+          "field": "details"
+        }
+      ],
+      "title": "Director of Product Marketing, Models and Research",
+      "organization": "Mistral AI",
+      "location": "London",
+      "url": "https://jobs.ashbyhq.com/mistral.ai/9eb41a88-1a06-4dbe-9ec5-12919821c6b3",
+      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/9eb41a88-1a06-4dbe-9ec5-12919821c6b3/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-mistral",
+      "sourceLabel": "Mistral AI",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-11-27T16:39:20.813+00:00",
+      "discoveredDate": "2026-11-30",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "96ddcee74b68893aee57",
+      "person": "arzoo",
+      "personLabel": "آرزو",
+      "score": 20,
+      "evidence": [
+        {
+          "keyword": "artist residency",
+          "weight": 8,
+          "field": "details"
+        },
+        {
+          "keyword": "open call",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "residency",
+          "weight": 6,
+          "field": "title"
+        }
+      ],
+      "title": "[News] ΚΟΙΝΩΝΩ: Residency Responding to Traditional Dovecotes (Greece)",
+      "organization": "On the Move",
+      "location": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeQe47W2pMn0TXeHBDy1jSZ4ABMITS7EOZ7ZXphmAHw67yGyQ/viewform",
+      "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSeQe47W2pMn0TXeHBDy1jSZ4ABMITS7EOZ7ZXphmAHw67yGyQ/viewform",
+      "discoveryUrl": "https://on-the-move.org/news/koinono-residency-responding-traditional-dovecotes-greece",
+      "sourceId": "on-the-move-rss",
+      "sourceLabel": "On the Move",
+      "sourceType": "curated-rss",
+      "publishedAt": "Mon, 30 Nov 2026 04:15:00 +0000",
+      "discoveredDate": "2026-11-30",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "472111c242a9451725dc",
+      "person": "arzoo",
+      "personLabel": "آرزو",
+      "score": 19,
+      "evidence": [
+        {
+          "keyword": "open call",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "residency",
+          "weight": 6,
+          "field": "title"
+        },
+        {
+          "keyword": "materials",
+          "weight": 4,
+          "field": "details"
+        },
+        {
+          "keyword": "design",
+          "weight": 3,
+          "field": "details"
+        }
+      ],
+      "title": "[News] Narva Art Residency: Artistic Research Fellowship 2027 on ‘Commoning Securities, Green Practices and Livelihoods’ (Estonia)",
+      "organization": "On the Move",
+      "location": "",
+      "url": "https://www.nart.ee/en/open-call-tallinn-university-artistic-research-fellowship-at-nart/",
+      "applyUrl": "https://www.nart.ee/en/open-call-tallinn-university-artistic-research-fellowship-at-nart/",
+      "discoveryUrl": "https://on-the-move.org/news/narva-art-residency-artistic-research-fellowship-2027-commoning-securities-green-practices-and",
+      "sourceId": "on-the-move-rss",
+      "sourceLabel": "On the Move",
+      "sourceType": "curated-rss",
+      "publishedAt": "Mon, 30 Nov 2026 04:00:00 +0000",
+      "discoveredDate": "2026-11-30",
       "status": "unverified-lead"
     },
     {
@@ -1791,6 +1956,36 @@
       "status": "unverified-lead"
     },
     {
+      "candidateId": "3fe2bbc0689d82237aeb",
+      "person": "arzoo",
+      "personLabel": "آرزو",
+      "score": 14,
+      "evidence": [
+        {
+          "keyword": "artist residency",
+          "weight": 8,
+          "field": "details"
+        },
+        {
+          "keyword": "residency",
+          "weight": 6,
+          "field": "title"
+        }
+      ],
+      "title": "[News] Maja Arte Contemporanea Photography Residency 2027 for Women Artists (Italy)",
+      "organization": "On the Move",
+      "location": "",
+      "url": "https://www.majartecontemporanea.com/en/artists-residency-2027/",
+      "applyUrl": "https://www.majartecontemporanea.com/en/artists-residency-2027/",
+      "discoveryUrl": "https://on-the-move.org/news/maja-arte-contemporanea-photography-residency-2027-women-artists-italy",
+      "sourceId": "on-the-move-rss",
+      "sourceLabel": "On the Move",
+      "sourceType": "curated-rss",
+      "publishedAt": "Mon, 30 Nov 2026 04:45:00 +0000",
+      "discoveredDate": "2026-11-30",
+      "status": "unverified-lead"
+    },
+    {
       "candidateId": "7348b708769604671580",
       "person": "mohammad",
       "personLabel": "محمد",
@@ -2036,41 +2231,6 @@
       "status": "unverified-lead"
     },
     {
-      "candidateId": "be637ab2d46c53eb4ea6",
-      "person": "mohammad",
-      "personLabel": "محمد",
-      "score": 13,
-      "evidence": [
-        {
-          "keyword": "machine learning",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "foundation model",
-          "weight": 5,
-          "field": "details"
-        },
-        {
-          "keyword": "python",
-          "weight": 2,
-          "field": "details"
-        }
-      ],
-      "title": "MLOps Team Lead",
-      "organization": "Fundamental",
-      "location": "Europe",
-      "url": "https://jobs.ashbyhq.com/fundamental/48f0baea-855c-49a1-b442-5869cd125398",
-      "applyUrl": "https://jobs.ashbyhq.com/fundamental/48f0baea-855c-49a1-b442-5869cd125398/application",
-      "discoveryUrl": null,
-      "sourceId": "ashby-fundamental",
-      "sourceLabel": "Fundamental",
-      "sourceType": "job-board-api",
-      "publishedAt": "2026-07-01T07:35:53.524+00:00",
-      "discoveredDate": "2026-08-30",
-      "status": "unverified-lead"
-    },
-    {
       "candidateId": "85312bbb98994aca81f2",
       "person": "mohammad",
       "personLabel": "محمد",
@@ -2208,6 +2368,41 @@
       "sourceType": "job-board-api",
       "publishedAt": "2024-12-03T14:25:43.571+00:00",
       "discoveredDate": "2026-08-30",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "f944a155f279de1ecb25",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 12,
+      "evidence": [
+        {
+          "keyword": "applied ai",
+          "weight": 6,
+          "field": "title"
+        },
+        {
+          "keyword": "healthcare",
+          "weight": 4,
+          "field": "details"
+        },
+        {
+          "keyword": "python",
+          "weight": 2,
+          "field": "details"
+        }
+      ],
+      "title": "Applied AI Engineer, Prototyping, Singapore",
+      "organization": "Mistral AI",
+      "location": "Singapore",
+      "url": "https://jobs.ashbyhq.com/mistral.ai/ec25a439-6ebf-418a-bde0-38df0061a897",
+      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/ec25a439-6ebf-418a-bde0-38df0061a897/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-mistral",
+      "sourceLabel": "Mistral AI",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-11-30T16:59:03.469+00:00",
+      "discoveredDate": "2026-11-30",
       "status": "unverified-lead"
     },
     {
@@ -3232,7 +3427,7 @@
           "field": "details"
         }
       ],
-      "title": "Applied AI Engineer, Prototyping",
+      "title": "Applied AI Engineer, Prototyping, Paris",
       "organization": "Mistral AI",
       "location": "Paris",
       "url": "https://jobs.ashbyhq.com/mistral.ai/52e1cc10-dfe0-4361-81c1-227f70f61e20",
@@ -4121,6 +4316,41 @@
       "status": "unverified-lead"
     },
     {
+      "candidateId": "71d6595863e476494b58",
+      "person": "arzoo",
+      "personLabel": "آرزو",
+      "score": 11,
+      "evidence": [
+        {
+          "keyword": "open call",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "design",
+          "weight": 3,
+          "field": "details"
+        },
+        {
+          "keyword": "content",
+          "weight": 2,
+          "field": "details"
+        }
+      ],
+      "title": "[Funding Guides] Mobility Funding Guide to France",
+      "organization": "On the Move",
+      "location": "",
+      "url": "https://on-the-move.org/resources/funding/mobility-funding-guide-france",
+      "applyUrl": "https://on-the-move.org/resources/funding/mobility-funding-guide-france",
+      "discoveryUrl": "https://on-the-move.org/resources/funding/mobility-funding-guide-france",
+      "sourceId": "on-the-move-rss",
+      "sourceLabel": "On the Move",
+      "sourceType": "curated-rss",
+      "publishedAt": "Thu, 26 Nov 2026 15:10:50 +0000",
+      "discoveredDate": "2026-11-30",
+      "status": "unverified-lead"
+    },
+    {
       "candidateId": "ece3a7fb22f1c507eced",
       "person": "mohammad",
       "personLabel": "محمد",
@@ -4298,6 +4528,36 @@
       "sourceType": "job-board-api",
       "publishedAt": "2026-06-16T12:16:27.535+00:00",
       "discoveredDate": "2026-08-30",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "5b8bae7b21312c18ed20",
+      "person": "arzoo",
+      "personLabel": "آرزو",
+      "score": 10,
+      "evidence": [
+        {
+          "keyword": "sustainable",
+          "weight": 5,
+          "field": "details"
+        },
+        {
+          "keyword": "sustainability",
+          "weight": 5,
+          "field": "details"
+        }
+      ],
+      "title": "[News] European Commission: Experts for the New European Bauhaus Prizes 2027",
+      "organization": "On the Move",
+      "location": "",
+      "url": "https://ec.europa.eu/regional_policy/whats-new/newsroom/20-11-2026-call-for-experts-new-european-bauhaus-prizes-2027-deadline-21-december-2026-at-16-00-brussels-time_en",
+      "applyUrl": "https://ec.europa.eu/regional_policy/whats-new/newsroom/20-11-2026-call-for-experts-new-european-bauhaus-prizes-2027-deadline-21-december-2026-at-16-00-brussels-time_en",
+      "discoveryUrl": "https://on-the-move.org/news/european-commission-experts-new-european-bauhaus-prizes-2027",
+      "sourceId": "on-the-move-rss",
+      "sourceLabel": "On the Move",
+      "sourceType": "curated-rss",
+      "publishedAt": "Fri, 27 Nov 2026 04:15:00 +0000",
+      "discoveredDate": "2026-11-30",
       "status": "unverified-lead"
     },
     {
@@ -5067,7 +5327,7 @@
           "field": "details"
         }
       ],
-      "title": "Solution Operations Manager, People Growth",
+      "title": "Solution Operations Manager, Scaling Capacity",
       "organization": "Mistral AI",
       "location": "Paris",
       "url": "https://jobs.ashbyhq.com/mistral.ai/42d1ca33-737b-4f68-8783-acc2e4df0731",
@@ -5109,216 +5369,6 @@
       "publishedAt": "2026-07-03T16:37:23.854+00:00",
       "discoveredDate": "2026-08-30",
       "status": "unverified-lead"
-    },
-    {
-      "candidateId": "09794de368256fc9c8fa",
-      "person": "mohammad",
-      "personLabel": "محمد",
-      "score": 9,
-      "evidence": [
-        {
-          "keyword": "deep learning",
-          "weight": 5,
-          "field": "details"
-        },
-        {
-          "keyword": "healthcare",
-          "weight": 4,
-          "field": "details"
-        }
-      ],
-      "title": "LLM Scientist, AI for Science",
-      "organization": "Mistral AI",
-      "location": "Paris",
-      "url": "https://jobs.ashbyhq.com/mistral.ai/9873f968-d5b2-4fb0-b268-7a274a4a2029",
-      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/9873f968-d5b2-4fb0-b268-7a274a4a2029/application",
-      "discoveryUrl": null,
-      "sourceId": "ashby-mistral",
-      "sourceLabel": "Mistral AI",
-      "sourceType": "job-board-api",
-      "publishedAt": "2026-10-06T14:03:22.180+00:00",
-      "discoveredDate": "2026-10-07",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "cca3c3281e5a7f93c361",
-      "person": "mohammad",
-      "personLabel": "محمد",
-      "score": 8,
-      "evidence": [
-        {
-          "keyword": "applied ai",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "python",
-          "weight": 2,
-          "field": "details"
-        }
-      ],
-      "title": "Adoption Specialist - Infrastructure & Agentic",
-      "organization": "Cohere",
-      "location": "Toronto",
-      "url": "https://jobs.ashbyhq.com/cohere/dc881634-ca66-46e5-90ff-43ad83080de2",
-      "applyUrl": "https://jobs.ashbyhq.com/cohere/dc881634-ca66-46e5-90ff-43ad83080de2/application",
-      "discoveryUrl": null,
-      "sourceId": "ashby-cohere",
-      "sourceLabel": "Cohere",
-      "sourceType": "job-board-api",
-      "publishedAt": "2026-11-09T22:25:20.366+00:00",
-      "discoveredDate": "2026-11-11",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "5e610495bb67d759a202",
-      "person": "mohammad",
-      "personLabel": "محمد",
-      "score": 8,
-      "evidence": [
-        {
-          "keyword": "life science",
-          "weight": 4,
-          "field": "title"
-        },
-        {
-          "keyword": "healthcare",
-          "weight": 4,
-          "field": "title"
-        }
-      ],
-      "title": "Enterprise Account Executive - Healthcare & Life Science",
-      "organization": "Anthropic",
-      "location": "Seoul, South Korea",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5470906008",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5470906008",
-      "discoveryUrl": null,
-      "sourceId": "greenhouse-anthropic",
-      "sourceLabel": "Anthropic",
-      "sourceType": "job-board-api",
-      "publishedAt": "2026-11-03T06:36:57-05:00",
-      "discoveredDate": "2026-11-04",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "5d3e9f282c43ae0d5e44",
-      "person": "mohammad",
-      "personLabel": "محمد",
-      "score": 8,
-      "evidence": [
-        {
-          "keyword": "machine learning",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "python",
-          "weight": 2,
-          "field": "details"
-        }
-      ],
-      "title": "Forward Deployed Engineer, Inference",
-      "organization": "Cohere",
-      "location": "United States",
-      "url": "https://jobs.ashbyhq.com/cohere/8df498e9-aba8-487f-80ba-362b492bad09",
-      "applyUrl": "https://jobs.ashbyhq.com/cohere/8df498e9-aba8-487f-80ba-362b492bad09/application",
-      "discoveryUrl": null,
-      "sourceId": "ashby-cohere",
-      "sourceLabel": "Cohere",
-      "sourceType": "job-board-api",
-      "publishedAt": "2026-10-28T21:49:48.769+00:00",
-      "discoveredDate": "2026-10-30",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "a157cc1f9e6c0fed6252",
-      "person": "mohammad",
-      "personLabel": "محمد",
-      "score": 8,
-      "evidence": [
-        {
-          "keyword": "life science",
-          "weight": 4,
-          "field": "details"
-        },
-        {
-          "keyword": "healthcare",
-          "weight": 4,
-          "field": "details"
-        }
-      ],
-      "title": "Senior Account Executive",
-      "organization": "Cohere",
-      "location": "United Kingdom",
-      "url": "https://jobs.ashbyhq.com/cohere/bdcdc6d1-2379-40fe-bfb6-d61768043b37",
-      "applyUrl": "https://jobs.ashbyhq.com/cohere/bdcdc6d1-2379-40fe-bfb6-d61768043b37/application",
-      "discoveryUrl": null,
-      "sourceId": "ashby-cohere",
-      "sourceLabel": "Cohere",
-      "sourceType": "job-board-api",
-      "publishedAt": "2026-10-02T12:06:39.216+00:00",
-      "discoveredDate": "2026-11-27",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "ba57268eb47b3390c421",
-      "person": "mohammad",
-      "personLabel": "محمد",
-      "score": 8,
-      "evidence": [
-        {
-          "keyword": "life science",
-          "weight": 4,
-          "field": "details"
-        },
-        {
-          "keyword": "healthcare",
-          "weight": 4,
-          "field": "details"
-        }
-      ],
-      "title": "Senior Account Executive",
-      "organization": "Cohere",
-      "location": "Stockholm",
-      "url": "https://jobs.ashbyhq.com/cohere/fd92000d-241c-4cf6-86b1-2d9ab796bcbf",
-      "applyUrl": "https://jobs.ashbyhq.com/cohere/fd92000d-241c-4cf6-86b1-2d9ab796bcbf/application",
-      "discoveryUrl": null,
-      "sourceId": "ashby-cohere",
-      "sourceLabel": "Cohere",
-      "sourceType": "job-board-api",
-      "publishedAt": "2026-09-15T13:00:26.970+00:00",
-      "discoveredDate": "2026-11-27",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "b45d427bfa251b058400",
-      "person": "mohammad",
-      "personLabel": "محمد",
-      "score": 8,
-      "evidence": [
-        {
-          "keyword": "applied ai",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "python",
-          "weight": 2,
-          "field": "details"
-        }
-      ],
-      "title": "Solutions Architect - Nordics",
-      "organization": "Cohere",
-      "location": "Stockholm",
-      "url": "https://jobs.ashbyhq.com/cohere/a42976d7-0ae5-4892-b3ba-bf5510c6cecd",
-      "applyUrl": "https://jobs.ashbyhq.com/cohere/a42976d7-0ae5-4892-b3ba-bf5510c6cecd/application",
-      "discoveryUrl": null,
-      "sourceId": "ashby-cohere",
-      "sourceLabel": "Cohere",
-      "sourceType": "job-board-api",
-      "publishedAt": "2026-08-26T10:10:41.133+00:00",
-      "discoveredDate": "2026-11-27",
-      "status": "unverified-lead"
     }
   ],
   "sources": [
@@ -5329,9 +5379,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/mistral.ai",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 267,
-      "contentHash": "8c894cd2292294b755e3d04125123e9270c2fd06aa0c37a4feea5c0d3ae0af62",
-      "lastChangedDate": "2026-11-27",
+      "itemCount": 271,
+      "contentHash": "9ce7563d3647d8e120c3f8ba06b552b8d033b70ca4ca2c0c9f4b1057802e87ca",
+      "lastChangedDate": "2026-11-30",
       "error": null
     },
     {
@@ -5342,8 +5392,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 122,
-      "contentHash": "d565284227f3f6dfd0d71a4a14b96b50edb36815e00832b0638fad5c594829a3",
-      "lastChangedDate": "2026-11-27",
+      "contentHash": "f4c27522364f4c310d1b917aa7d0834fa40bc94d798f29b6ee88e4ce83391902",
+      "lastChangedDate": "2026-11-30",
       "error": null
     },
     {
@@ -5353,9 +5403,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/sona",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 15,
-      "contentHash": "4402f6069d6966d74fd88777dff7c485a17c33623059d18c3026a1d46be36390",
-      "lastChangedDate": "2026-11-27",
+      "itemCount": 14,
+      "contentHash": "38446b0eeed850b1a01cf857c806f89c937113fe07440598f561e575322df175",
+      "lastChangedDate": "2026-11-30",
       "error": null
     },
     {
@@ -5365,9 +5415,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/fundamental",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 24,
-      "contentHash": "bebf4d5d4c941d429f6f42f58bf9f6184ee759409d3f4bfcfaf18d65199beba6",
-      "lastChangedDate": "2026-11-25",
+      "itemCount": 23,
+      "contentHash": "bd14ee00a357693962152cc909b5dfc2c32dfeae6ffae0e7be96deab3d5f3a3c",
+      "lastChangedDate": "2026-11-30",
       "error": null
     },
     {
@@ -5401,9 +5451,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 634,
-      "contentHash": "4eac6ffbc7a01afa5c01cae0cfebab401285a66adbaa5a05d4d47548aa3ec443",
-      "lastChangedDate": "2026-11-27",
+      "itemCount": 629,
+      "contentHash": "1a5d580afddf4e320d1b83164a67660635a83504cf9b309b44714e8ebdd3a560",
+      "lastChangedDate": "2026-11-30",
       "error": null
     },
     {
@@ -5447,12 +5497,12 @@
       "label": "On the Move",
       "kind": "rss",
       "url": "https://on-the-move.org/feed",
-      "status": "error",
-      "httpStatus": null,
-      "itemCount": 0,
-      "contentHash": "8f6554d356adab4e865263165c1f7cd1a413d9f722a657a01584b39cac89e1c8",
-      "lastChangedDate": "2026-11-25",
-      "error": "HTTP 403"
+      "status": "ok",
+      "httpStatus": 200,
+      "itemCount": 10,
+      "contentHash": "a411c95a2389887101a113c79a242fcea218e88e0fe96fe5156bd7d0595fac75",
+      "lastChangedDate": "2026-11-30",
+      "error": null
     },
     {
       "id": "watch-loewe-craft",
@@ -5486,8 +5536,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 0,
-      "contentHash": "4f038ee632331b953202cd8811cce4f2ee59efc066bf0077b05ba3a318c75e87",
-      "lastChangedDate": "2026-11-27",
+      "contentHash": "3845a8d4aa6ae135f08d5e58d613711862532415407fc16a17a993150e31b934",
+      "lastChangedDate": "2026-11-30",
       "error": null
     },
     {
