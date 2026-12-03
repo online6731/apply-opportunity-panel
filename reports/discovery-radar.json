@@ -1,5 +1,5 @@
 {
-  "generatedDate": "2026-11-30",
+  "generatedDate": "2026-12-03",
   "schemaVersion": 1,
   "disclaimer": "Unverified discovery leads only; manual verification is required before application or promotion to the main dashboard.",
   "summary": {
@@ -7,7 +7,7 @@
     "mohammad": 144,
     "arzoo": 6,
     "sourceErrors": 0,
-    "excludedExisting": 4
+    "excludedExisting": 3
   },
   "profiles": {
     "mohammad": {
@@ -20,56 +20,6 @@
     }
   },
   "candidates": [
-    {
-      "candidateId": "408ddaab2c0d56aac057",
-      "person": "arzoo",
-      "personLabel": "آرزو",
-      "score": 34,
-      "evidence": [
-        {
-          "keyword": "cultural heritage",
-          "weight": 8,
-          "field": "details"
-        },
-        {
-          "keyword": "textile",
-          "weight": 7,
-          "field": "details"
-        },
-        {
-          "keyword": "craft",
-          "weight": 7,
-          "field": "details"
-        },
-        {
-          "keyword": "sustainability",
-          "weight": 5,
-          "field": "details"
-        },
-        {
-          "keyword": "model",
-          "weight": 4,
-          "field": "details"
-        },
-        {
-          "keyword": "design",
-          "weight": 3,
-          "field": "details"
-        }
-      ],
-      "title": "[News] EIT Culture & Creativity: RED&Pro Project Manager Job (Remote)",
-      "organization": "On the Move",
-      "location": "",
-      "url": "https://eit-culture-creativity.eu/job-vacancies/project-manager",
-      "applyUrl": "https://eit-culture-creativity.eu/job-vacancies/project-manager",
-      "discoveryUrl": "https://on-the-move.org/news/eit-culture-creativity-redpro-project-manager-job-remote",
-      "sourceId": "on-the-move-rss",
-      "sourceLabel": "On the Move",
-      "sourceType": "curated-rss",
-      "publishedAt": "Thu, 26 Nov 2026 04:00:00 +0000",
-      "discoveredDate": "2026-11-30",
-      "status": "unverified-lead"
-    },
     {
       "candidateId": "0a521d436c9f60a50f90",
       "person": "mohammad",
@@ -168,6 +118,276 @@
       "sourceType": "job-board-api",
       "publishedAt": "2026-10-29T15:13:17.761+00:00",
       "discoveredDate": "2026-10-30",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "7733ea0e811d25052fc0",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 23,
+      "evidence": [
+        {
+          "keyword": "machine learning",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "applied ai",
+          "weight": 6,
+          "field": "title"
+        },
+        {
+          "keyword": "deep learning",
+          "weight": 5,
+          "field": "details"
+        },
+        {
+          "keyword": "healthcare",
+          "weight": 4,
+          "field": "details"
+        },
+        {
+          "keyword": "python",
+          "weight": 2,
+          "field": "details"
+        }
+      ],
+      "title": "Senior Applied AI Engineer",
+      "organization": "Mistral AI",
+      "location": "Munich",
+      "url": "https://jobs.ashbyhq.com/mistral.ai/ebdc60d0-c151-48ae-87a9-3d006c008369",
+      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/ebdc60d0-c151-48ae-87a9-3d006c008369/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-mistral",
+      "sourceLabel": "Mistral AI",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-12-01T13:35:32.706+00:00",
+      "discoveredDate": "2026-12-03",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "a230fa43f7147577aad1",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 23,
+      "evidence": [
+        {
+          "keyword": "machine learning",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "applied ai",
+          "weight": 6,
+          "field": "title"
+        },
+        {
+          "keyword": "deep learning",
+          "weight": 5,
+          "field": "details"
+        },
+        {
+          "keyword": "healthcare",
+          "weight": 4,
+          "field": "details"
+        },
+        {
+          "keyword": "python",
+          "weight": 2,
+          "field": "details"
+        }
+      ],
+      "title": "Applied AI Engineer",
+      "organization": "Mistral AI",
+      "location": "Munich",
+      "url": "https://jobs.ashbyhq.com/mistral.ai/4afd26e3-0e10-42cf-ade5-b4d04ba30997",
+      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/4afd26e3-0e10-42cf-ade5-b4d04ba30997/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-mistral",
+      "sourceLabel": "Mistral AI",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-12-01T13:34:50.198+00:00",
+      "discoveredDate": "2026-12-03",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "25e193b4300fa0f50f95",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 23,
+      "evidence": [
+        {
+          "keyword": "machine learning",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "applied ai",
+          "weight": 6,
+          "field": "title"
+        },
+        {
+          "keyword": "deep learning",
+          "weight": 5,
+          "field": "details"
+        },
+        {
+          "keyword": "healthcare",
+          "weight": 4,
+          "field": "details"
+        },
+        {
+          "keyword": "python",
+          "weight": 2,
+          "field": "details"
+        }
+      ],
+      "title": "Senior Applied AI Engineer",
+      "organization": "Mistral AI",
+      "location": "London",
+      "url": "https://jobs.ashbyhq.com/mistral.ai/ca89e0d5-ac39-4a53-991a-e29217bd0baa",
+      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/ca89e0d5-ac39-4a53-991a-e29217bd0baa/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-mistral",
+      "sourceLabel": "Mistral AI",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-12-01T13:34:32.768+00:00",
+      "discoveredDate": "2026-12-03",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "478f7351cc161e526c21",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 23,
+      "evidence": [
+        {
+          "keyword": "machine learning",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "applied ai",
+          "weight": 6,
+          "field": "title"
+        },
+        {
+          "keyword": "deep learning",
+          "weight": 5,
+          "field": "details"
+        },
+        {
+          "keyword": "healthcare",
+          "weight": 4,
+          "field": "details"
+        },
+        {
+          "keyword": "python",
+          "weight": 2,
+          "field": "details"
+        }
+      ],
+      "title": "Applied AI Engineer",
+      "organization": "Mistral AI",
+      "location": "London",
+      "url": "https://jobs.ashbyhq.com/mistral.ai/1ac55397-7c38-4567-80dc-4b4bc31f4113",
+      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/1ac55397-7c38-4567-80dc-4b4bc31f4113/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-mistral",
+      "sourceLabel": "Mistral AI",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-12-01T13:34:09.557+00:00",
+      "discoveredDate": "2026-12-03",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "93bc943dffe9a9246901",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 23,
+      "evidence": [
+        {
+          "keyword": "machine learning",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "applied ai",
+          "weight": 6,
+          "field": "title"
+        },
+        {
+          "keyword": "deep learning",
+          "weight": 5,
+          "field": "details"
+        },
+        {
+          "keyword": "healthcare",
+          "weight": 4,
+          "field": "details"
+        },
+        {
+          "keyword": "python",
+          "weight": 2,
+          "field": "details"
+        }
+      ],
+      "title": "Senior Applied AI Engineer",
+      "organization": "Mistral AI",
+      "location": "Paris",
+      "url": "https://jobs.ashbyhq.com/mistral.ai/8d8bfa51-122a-4a7a-bff0-197726ecfb7d",
+      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/8d8bfa51-122a-4a7a-bff0-197726ecfb7d/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-mistral",
+      "sourceLabel": "Mistral AI",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-12-01T13:33:45.935+00:00",
+      "discoveredDate": "2026-12-03",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "d760274068c317130c75",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 23,
+      "evidence": [
+        {
+          "keyword": "machine learning",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "applied ai",
+          "weight": 6,
+          "field": "title"
+        },
+        {
+          "keyword": "deep learning",
+          "weight": 5,
+          "field": "details"
+        },
+        {
+          "keyword": "healthcare",
+          "weight": 4,
+          "field": "details"
+        },
+        {
+          "keyword": "python",
+          "weight": 2,
+          "field": "details"
+        }
+      ],
+      "title": "Applied AI Engineer",
+      "organization": "Mistral AI",
+      "location": "Paris",
+      "url": "https://jobs.ashbyhq.com/mistral.ai/a993bc42-b443-48f5-ae58-f949a751a728",
+      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/a993bc42-b443-48f5-ae58-f949a751a728/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-mistral",
+      "sourceLabel": "Mistral AI",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-12-01T13:33:05.655+00:00",
+      "discoveredDate": "2026-12-03",
       "status": "unverified-lead"
     },
     {
@@ -348,51 +568,6 @@
       "sourceType": "job-board-api",
       "publishedAt": "2026-10-29T18:53:22.845+00:00",
       "discoveredDate": "2026-10-30",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "e86207ba6798372bbc70",
-      "person": "mohammad",
-      "personLabel": "محمد",
-      "score": 23,
-      "evidence": [
-        {
-          "keyword": "machine learning",
-          "weight": 6,
-          "field": "title"
-        },
-        {
-          "keyword": "applied ai",
-          "weight": 6,
-          "field": "title"
-        },
-        {
-          "keyword": "deep learning",
-          "weight": 5,
-          "field": "details"
-        },
-        {
-          "keyword": "healthcare",
-          "weight": 4,
-          "field": "details"
-        },
-        {
-          "keyword": "python",
-          "weight": 2,
-          "field": "details"
-        }
-      ],
-      "title": "Applied AI, Forward Deployed Machine Learning Engineer - London",
-      "organization": "Mistral AI",
-      "location": "London",
-      "url": "https://jobs.ashbyhq.com/mistral.ai/4c57adc5-5beb-49d2-9202-1db0807b9cb7",
-      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/4c57adc5-5beb-49d2-9202-1db0807b9cb7/application",
-      "discoveryUrl": null,
-      "sourceId": "ashby-mistral",
-      "sourceLabel": "Mistral AI",
-      "sourceType": "job-board-api",
-      "publishedAt": "2026-10-09T14:15:58.066+00:00",
-      "discoveredDate": "2026-10-12",
       "status": "unverified-lead"
     },
     {
@@ -731,7 +906,7 @@
       "status": "unverified-lead"
     },
     {
-      "candidateId": "6705cb778014e9372909",
+      "candidateId": "586757ff3f8468d406e1",
       "person": "mohammad",
       "personLabel": "محمد",
       "score": 18,
@@ -757,17 +932,57 @@
           "field": "details"
         }
       ],
-      "title": "AI Deployment Strategist, Industrial Engineering / Physics , APAC",
+      "title": "AI Deployment Strategist, Industrial Engineering / Physics, Neurips APAC",
       "organization": "Mistral AI",
       "location": "Singapore",
-      "url": "https://jobs.ashbyhq.com/mistral.ai/02872623-51af-4d91-8634-4d8abbc0694a",
-      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/02872623-51af-4d91-8634-4d8abbc0694a/application",
+      "url": "https://jobs.ashbyhq.com/mistral.ai/fc7c3170-7e5c-4c6a-bceb-b3dacb025f84",
+      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/fc7c3170-7e5c-4c6a-bceb-b3dacb025f84/application",
       "discoveryUrl": null,
       "sourceId": "ashby-mistral",
       "sourceLabel": "Mistral AI",
       "sourceType": "job-board-api",
-      "publishedAt": "2026-11-25T07:40:18.362+00:00",
-      "discoveredDate": "2026-11-25",
+      "publishedAt": "2026-12-02T06:13:23.068+00:00",
+      "discoveredDate": "2026-12-03",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "da1f33aafae4dd90e123",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 18,
+      "evidence": [
+        {
+          "keyword": "machine learning",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "applied ai",
+          "weight": 6,
+          "field": "title"
+        },
+        {
+          "keyword": "healthcare",
+          "weight": 4,
+          "field": "details"
+        },
+        {
+          "keyword": "python",
+          "weight": 2,
+          "field": "details"
+        }
+      ],
+      "title": "Applied AI, Technical Lead, Forward Deployed AI Engineer, Neurips APAC",
+      "organization": "Mistral AI",
+      "location": "Sydney",
+      "url": "https://jobs.ashbyhq.com/mistral.ai/e84a6a9e-1e0b-4e69-9a78-24211001cff9",
+      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/e84a6a9e-1e0b-4e69-9a78-24211001cff9/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-mistral",
+      "sourceLabel": "Mistral AI",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-12-02T06:11:48.061+00:00",
+      "discoveredDate": "2026-12-03",
       "status": "unverified-lead"
     },
     {
@@ -1048,46 +1263,6 @@
       "sourceType": "job-board-api",
       "publishedAt": "2026-10-13T11:32:50.884+00:00",
       "discoveredDate": "2026-11-11",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "306ef2b467e5be548a5d",
-      "person": "mohammad",
-      "personLabel": "محمد",
-      "score": 18,
-      "evidence": [
-        {
-          "keyword": "machine learning",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "applied ai",
-          "weight": 6,
-          "field": "title"
-        },
-        {
-          "keyword": "healthcare",
-          "weight": 4,
-          "field": "details"
-        },
-        {
-          "keyword": "python",
-          "weight": 2,
-          "field": "details"
-        }
-      ],
-      "title": "Applied AI, Technical Lead, Forward Deployed AI Engineer - London",
-      "organization": "Mistral AI",
-      "location": "London",
-      "url": "https://jobs.ashbyhq.com/mistral.ai/dacccac8-1603-4d10-85d4-cde19389807e",
-      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/dacccac8-1603-4d10-85d4-cde19389807e/application",
-      "discoveryUrl": null,
-      "sourceId": "ashby-mistral",
-      "sourceLabel": "Mistral AI",
-      "sourceType": "job-board-api",
-      "publishedAt": "2026-10-09T14:36:04.645+00:00",
-      "discoveredDate": "2026-10-12",
       "status": "unverified-lead"
     },
     {
@@ -1411,46 +1586,6 @@
       "status": "unverified-lead"
     },
     {
-      "candidateId": "cd908ba3c0678ff3531a",
-      "person": "mohammad",
-      "personLabel": "محمد",
-      "score": 18,
-      "evidence": [
-        {
-          "keyword": "machine learning",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "applied ai",
-          "weight": 6,
-          "field": "title"
-        },
-        {
-          "keyword": "healthcare",
-          "weight": 4,
-          "field": "details"
-        },
-        {
-          "keyword": "python",
-          "weight": 2,
-          "field": "details"
-        }
-      ],
-      "title": "Applied AI, Technical Lead, Forward Deployed AI Engineer - Paris",
-      "organization": "Mistral AI",
-      "location": "Paris",
-      "url": "https://jobs.ashbyhq.com/mistral.ai/6f5451cb-ecb6-45af-8a03-6bb658c6c5a1",
-      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/6f5451cb-ecb6-45af-8a03-6bb658c6c5a1/application",
-      "discoveryUrl": null,
-      "sourceId": "ashby-mistral",
-      "sourceLabel": "Mistral AI",
-      "sourceType": "job-board-api",
-      "publishedAt": "2026-07-03T16:48:46.674+00:00",
-      "discoveredDate": "2026-08-30",
-      "status": "unverified-lead"
-    },
-    {
       "candidateId": "5fd4a10859a6e64dff3b",
       "person": "mohammad",
       "personLabel": "محمد",
@@ -1568,6 +1703,41 @@
       "sourceType": "job-board-api",
       "publishedAt": "2025-10-30T08:48:14.190+00:00",
       "discoveredDate": "2026-08-30",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "583686fabe8fff4420c3",
+      "person": "arzoo",
+      "personLabel": "آرزو",
+      "score": 17,
+      "evidence": [
+        {
+          "keyword": "artist residency",
+          "weight": 8,
+          "field": "title"
+        },
+        {
+          "keyword": "residency",
+          "weight": 6,
+          "field": "title"
+        },
+        {
+          "keyword": "design",
+          "weight": 3,
+          "field": "details"
+        }
+      ],
+      "title": "[News] Veneto Residency Centre: Artist Residency in Performing Arts 2027 (Italy)",
+      "organization": "On the Move",
+      "location": "",
+      "url": "https://onedrive.live.com/shared?id=/personal/f23bd800f236e02e/Documents/diana/residenze/INGLESE%202026%20call%20venere.pdf&amp;listurl=/personal/f23bd800f236e02e/Documents&amp;ithint=file%2Cpdf&amp;e=lJN2v4&amp;migratedtospo=true&amp;parent=/personal/f23bd800f236e02e/Documents/diana/residenze&amp;ga=1",
+      "applyUrl": "https://onedrive.live.com/shared?id=/personal/f23bd800f236e02e/Documents/diana/residenze/INGLESE%202026%20call%20venere.pdf&amp;listurl=/personal/f23bd800f236e02e/Documents&amp;ithint=file%2Cpdf&amp;e=lJN2v4&amp;migratedtospo=true&amp;parent=/personal/f23bd800f236e02e/Documents/diana/residenze&amp;ga=1",
+      "discoveryUrl": "https://on-the-move.org/news/veneto-residency-centre-artist-residency-performing-arts-2027-italy",
+      "sourceId": "on-the-move-rss",
+      "sourceLabel": "On the Move",
+      "sourceType": "curated-rss",
+      "publishedAt": "Wed, 02 Dec 2026 10:50:38 +0000",
+      "discoveredDate": "2026-12-03",
       "status": "unverified-lead"
     },
     {
@@ -1848,6 +2018,76 @@
       "sourceType": "job-board-api",
       "publishedAt": "2026-03-05T12:46:14.432+00:00",
       "discoveredDate": "2026-11-09",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "d040a728680786aad28b",
+      "person": "arzoo",
+      "personLabel": "آرزو",
+      "score": 16,
+      "evidence": [
+        {
+          "keyword": "open call",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "residency",
+          "weight": 6,
+          "field": "title"
+        },
+        {
+          "keyword": "materials",
+          "weight": 4,
+          "field": "details"
+        }
+      ],
+      "title": "[News] Espacio MNWAL: Residency for Palestinian Artists Living in Palestine (Chile)",
+      "organization": "On the Move",
+      "location": "",
+      "url": "https://mnwal.cl/en/residencia-2027",
+      "applyUrl": "https://mnwal.cl/en/residencia-2027",
+      "discoveryUrl": "https://on-the-move.org/news/espacio-mnwal-residency-palestinian-artists-living-palestine-chile",
+      "sourceId": "on-the-move-rss",
+      "sourceLabel": "On the Move",
+      "sourceType": "curated-rss",
+      "publishedAt": "Tue, 01 Dec 2026 12:43:08 +0000",
+      "discoveredDate": "2026-12-03",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "ea7f85ff333464d55135",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 16,
+      "evidence": [
+        {
+          "keyword": "machine learning",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "applied ai",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "healthcare",
+          "weight": 4,
+          "field": "details"
+        }
+      ],
+      "title": "Talent Acquisition Specialist, Solutions",
+      "organization": "Mistral AI",
+      "location": "Amsterdam",
+      "url": "https://jobs.ashbyhq.com/mistral.ai/242a73f3-d099-4e5b-bad1-8e9cd2045713",
+      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/242a73f3-d099-4e5b-bad1-8e9cd2045713/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-mistral",
+      "sourceLabel": "Mistral AI",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-12-02T11:59:14.895+00:00",
+      "discoveredDate": "2026-12-03",
       "status": "unverified-lead"
     },
     {
@@ -2368,6 +2608,111 @@
       "sourceType": "job-board-api",
       "publishedAt": "2024-12-03T14:25:43.571+00:00",
       "discoveredDate": "2026-08-30",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "402b4caf4b3a95819275",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 12,
+      "evidence": [
+        {
+          "keyword": "machine learning",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "healthcare",
+          "weight": 4,
+          "field": "details"
+        },
+        {
+          "keyword": "python",
+          "weight": 2,
+          "field": "details"
+        }
+      ],
+      "title": "Lead Applied Scientist, Neurips APAC",
+      "organization": "Mistral AI",
+      "location": "Sydney",
+      "url": "https://jobs.ashbyhq.com/mistral.ai/0f257cf4-52de-4c35-96d6-17fe46c1bb52",
+      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/0f257cf4-52de-4c35-96d6-17fe46c1bb52/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-mistral",
+      "sourceLabel": "Mistral AI",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-12-01T07:52:09.203+00:00",
+      "discoveredDate": "2026-12-03",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "4e100e310b30af9dd24e",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 12,
+      "evidence": [
+        {
+          "keyword": "applied ai",
+          "weight": 6,
+          "field": "title"
+        },
+        {
+          "keyword": "healthcare",
+          "weight": 4,
+          "field": "details"
+        },
+        {
+          "keyword": "python",
+          "weight": 2,
+          "field": "details"
+        }
+      ],
+      "title": "Applied AI Engineer, Proof of Values, Neurips APAC",
+      "organization": "Mistral AI",
+      "location": "Sydney",
+      "url": "https://jobs.ashbyhq.com/mistral.ai/e0061bf9-af3b-4fc4-b39c-5b9928abd184",
+      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/e0061bf9-af3b-4fc4-b39c-5b9928abd184/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-mistral",
+      "sourceLabel": "Mistral AI",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-12-01T07:40:15.323+00:00",
+      "discoveredDate": "2026-12-03",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "5299b1c4ebdee80e845a",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 12,
+      "evidence": [
+        {
+          "keyword": "applied ai",
+          "weight": 6,
+          "field": "title"
+        },
+        {
+          "keyword": "healthcare",
+          "weight": 4,
+          "field": "details"
+        },
+        {
+          "keyword": "python",
+          "weight": 2,
+          "field": "details"
+        }
+      ],
+      "title": "Applied AI Engineer, Prototyping, New York",
+      "organization": "Mistral AI",
+      "location": "New York",
+      "url": "https://jobs.ashbyhq.com/mistral.ai/b7384773-a966-48ef-a92c-b64b6f70fd90",
+      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/b7384773-a966-48ef-a92c-b64b6f70fd90/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-mistral",
+      "sourceLabel": "Mistral AI",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-11-30T17:05:34.645+00:00",
+      "discoveredDate": "2026-12-03",
       "status": "unverified-lead"
     },
     {
@@ -3376,36 +3721,6 @@
       "status": "unverified-lead"
     },
     {
-      "candidateId": "2a34fc233ed2b4be91d3",
-      "person": "mohammad",
-      "personLabel": "محمد",
-      "score": 12,
-      "evidence": [
-        {
-          "keyword": "machine learning",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "applied ai",
-          "weight": 6,
-          "field": "details"
-        }
-      ],
-      "title": "Senior Director, Solutions Architecture, APAC",
-      "organization": "Cohere",
-      "location": "Singapore",
-      "url": "https://jobs.ashbyhq.com/cohere/14a286d9-e415-4198-8d3b-8e0a7882a5b6",
-      "applyUrl": "https://jobs.ashbyhq.com/cohere/14a286d9-e415-4198-8d3b-8e0a7882a5b6/application",
-      "discoveryUrl": null,
-      "sourceId": "ashby-cohere",
-      "sourceLabel": "Cohere",
-      "sourceType": "job-board-api",
-      "publishedAt": "2026-08-18T13:23:40.003+00:00",
-      "discoveredDate": "2026-08-30",
-      "status": "unverified-lead"
-    },
-    {
       "candidateId": "8bcc4b9e51eda686b62e",
       "person": "mohammad",
       "personLabel": "محمد",
@@ -4316,41 +4631,6 @@
       "status": "unverified-lead"
     },
     {
-      "candidateId": "71d6595863e476494b58",
-      "person": "arzoo",
-      "personLabel": "آرزو",
-      "score": 11,
-      "evidence": [
-        {
-          "keyword": "open call",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "design",
-          "weight": 3,
-          "field": "details"
-        },
-        {
-          "keyword": "content",
-          "weight": 2,
-          "field": "details"
-        }
-      ],
-      "title": "[Funding Guides] Mobility Funding Guide to France",
-      "organization": "On the Move",
-      "location": "",
-      "url": "https://on-the-move.org/resources/funding/mobility-funding-guide-france",
-      "applyUrl": "https://on-the-move.org/resources/funding/mobility-funding-guide-france",
-      "discoveryUrl": "https://on-the-move.org/resources/funding/mobility-funding-guide-france",
-      "sourceId": "on-the-move-rss",
-      "sourceLabel": "On the Move",
-      "sourceType": "curated-rss",
-      "publishedAt": "Thu, 26 Nov 2026 15:10:50 +0000",
-      "discoveredDate": "2026-11-30",
-      "status": "unverified-lead"
-    },
-    {
       "candidateId": "ece3a7fb22f1c507eced",
       "person": "mohammad",
       "personLabel": "محمد",
@@ -4399,7 +4679,7 @@
       ],
       "title": "Product Manager - Data Science",
       "organization": "Fundamental",
-      "location": "US (remote)",
+      "location": "Europe",
       "url": "https://jobs.ashbyhq.com/fundamental/c6e4a9a3-9f9c-4089-ad4b-9f82e9af2e28",
       "applyUrl": "https://jobs.ashbyhq.com/fundamental/c6e4a9a3-9f9c-4089-ad4b-9f82e9af2e28/application",
       "discoveryUrl": null,
@@ -4531,33 +4811,38 @@
       "status": "unverified-lead"
     },
     {
-      "candidateId": "5b8bae7b21312c18ed20",
+      "candidateId": "6407242e2232613fb3d8",
       "person": "arzoo",
       "personLabel": "آرزو",
       "score": 10,
       "evidence": [
         {
-          "keyword": "sustainable",
+          "keyword": "sustainability",
           "weight": 5,
           "field": "details"
         },
         {
-          "keyword": "sustainability",
-          "weight": 5,
+          "keyword": "social media",
+          "weight": 3,
+          "field": "details"
+        },
+        {
+          "keyword": "content",
+          "weight": 2,
           "field": "details"
         }
       ],
-      "title": "[News] European Commission: Experts for the New European Bauhaus Prizes 2027",
+      "title": "[Our News] A New Chapter for SHIFT: On the Move and Vector42 Are the New Coordinators of the SHIFT Eco-certification and Its Community",
       "organization": "On the Move",
       "location": "",
-      "url": "https://ec.europa.eu/regional_policy/whats-new/newsroom/20-11-2026-call-for-experts-new-european-bauhaus-prizes-2027-deadline-21-december-2026-at-16-00-brussels-time_en",
-      "applyUrl": "https://ec.europa.eu/regional_policy/whats-new/newsroom/20-11-2026-call-for-experts-new-european-bauhaus-prizes-2027-deadline-21-december-2026-at-16-00-brussels-time_en",
-      "discoveryUrl": "https://on-the-move.org/news/european-commission-experts-new-european-bauhaus-prizes-2027",
+      "url": "https://on-the-move.org/about/our-news/new-chapter-shift-move-and-vector42-are-new-coordinators-shift-eco-certification-and",
+      "applyUrl": "https://on-the-move.org/about/our-news/new-chapter-shift-move-and-vector42-are-new-coordinators-shift-eco-certification-and",
+      "discoveryUrl": "https://on-the-move.org/about/our-news/new-chapter-shift-move-and-vector42-are-new-coordinators-shift-eco-certification-and",
       "sourceId": "on-the-move-rss",
       "sourceLabel": "On the Move",
       "sourceType": "curated-rss",
-      "publishedAt": "Fri, 27 Nov 2026 04:15:00 +0000",
-      "discoveredDate": "2026-11-30",
+      "publishedAt": "Tue, 01 Dec 2026 09:49:40 +0000",
+      "discoveredDate": "2026-12-03",
       "status": "unverified-lead"
     },
     {
@@ -5159,216 +5444,6 @@
       "publishedAt": "2026-09-11T16:12:35.486+00:00",
       "discoveredDate": "2026-11-23",
       "status": "unverified-lead"
-    },
-    {
-      "candidateId": "337750f337f79bec9965",
-      "person": "mohammad",
-      "personLabel": "محمد",
-      "score": 10,
-      "evidence": [
-        {
-          "keyword": "applied ai",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "healthcare",
-          "weight": 4,
-          "field": "details"
-        }
-      ],
-      "title": "Head of, Finance Data & Technology",
-      "organization": "Mistral AI",
-      "location": "Paris",
-      "url": "https://jobs.ashbyhq.com/mistral.ai/5ad87243-8890-4724-b98d-5fe962840d7e",
-      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/5ad87243-8890-4724-b98d-5fe962840d7e/application",
-      "discoveryUrl": null,
-      "sourceId": "ashby-mistral",
-      "sourceLabel": "Mistral AI",
-      "sourceType": "job-board-api",
-      "publishedAt": "2026-09-08T17:25:04.519+00:00",
-      "discoveredDate": "2026-09-09",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "067fb434b5f46afb567f",
-      "person": "mohammad",
-      "personLabel": "محمد",
-      "score": 10,
-      "evidence": [
-        {
-          "keyword": "applied ai",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "healthcare",
-          "weight": 4,
-          "field": "details"
-        }
-      ],
-      "title": "Solution Operations Manager, Value & Ops Excellence",
-      "organization": "Mistral AI",
-      "location": "Paris",
-      "url": "https://jobs.ashbyhq.com/mistral.ai/2df2088b-09a8-4f0f-bc53-cca5bc031412",
-      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/2df2088b-09a8-4f0f-bc53-cca5bc031412/application",
-      "discoveryUrl": null,
-      "sourceId": "ashby-mistral",
-      "sourceLabel": "Mistral AI",
-      "sourceType": "job-board-api",
-      "publishedAt": "2026-09-07T16:10:19.891+00:00",
-      "discoveredDate": "2026-09-09",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "7e5ba21c3bc1f7e7121b",
-      "person": "mohammad",
-      "personLabel": "محمد",
-      "score": 10,
-      "evidence": [
-        {
-          "keyword": "machine learning",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "healthcare",
-          "weight": 4,
-          "field": "details"
-        }
-      ],
-      "title": "Business Development Representative",
-      "organization": "Cohere",
-      "location": "Toronto",
-      "url": "https://jobs.ashbyhq.com/cohere/e824f0bd-72e6-4a9b-aecb-e604e3ca8ac2",
-      "applyUrl": "https://jobs.ashbyhq.com/cohere/e824f0bd-72e6-4a9b-aecb-e604e3ca8ac2/application",
-      "discoveryUrl": null,
-      "sourceId": "ashby-cohere",
-      "sourceLabel": "Cohere",
-      "sourceType": "job-board-api",
-      "publishedAt": "2026-09-02T13:46:47.656+00:00",
-      "discoveredDate": "2026-08-30",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "bfad464bb72a4942b0ce",
-      "person": "mohammad",
-      "personLabel": "محمد",
-      "score": 10,
-      "evidence": [
-        {
-          "keyword": "machine learning",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "healthcare",
-          "weight": 4,
-          "field": "details"
-        }
-      ],
-      "title": "Business Development Representative",
-      "organization": "Cohere",
-      "location": "Dubai",
-      "url": "https://jobs.ashbyhq.com/cohere/dbe76343-a8ae-445c-b2f9-c5a304d54f6a",
-      "applyUrl": "https://jobs.ashbyhq.com/cohere/dbe76343-a8ae-445c-b2f9-c5a304d54f6a/application",
-      "discoveryUrl": null,
-      "sourceId": "ashby-cohere",
-      "sourceLabel": "Cohere",
-      "sourceType": "job-board-api",
-      "publishedAt": "2026-07-31T18:45:45.584+00:00",
-      "discoveredDate": "2026-08-30",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "f88d9feb9ce2f30c3eb4",
-      "person": "mohammad",
-      "personLabel": "محمد",
-      "score": 10,
-      "evidence": [
-        {
-          "keyword": "machine learning",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "healthcare",
-          "weight": 4,
-          "field": "details"
-        }
-      ],
-      "title": "Legal Counsel, Banking / Financing",
-      "organization": "Mistral AI",
-      "location": "Paris",
-      "url": "https://jobs.ashbyhq.com/mistral.ai/82b2036e-01f0-4f2b-bf15-3c713a6f00e1",
-      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/82b2036e-01f0-4f2b-bf15-3c713a6f00e1/application",
-      "discoveryUrl": null,
-      "sourceId": "ashby-mistral",
-      "sourceLabel": "Mistral AI",
-      "sourceType": "job-board-api",
-      "publishedAt": "2026-07-10T10:50:47.563+00:00",
-      "discoveredDate": "2026-08-30",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "41a340d3d41a96eb5bad",
-      "person": "mohammad",
-      "personLabel": "محمد",
-      "score": 10,
-      "evidence": [
-        {
-          "keyword": "applied ai",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "healthcare",
-          "weight": 4,
-          "field": "details"
-        }
-      ],
-      "title": "Solution Operations Manager, Scaling Capacity",
-      "organization": "Mistral AI",
-      "location": "Paris",
-      "url": "https://jobs.ashbyhq.com/mistral.ai/42d1ca33-737b-4f68-8783-acc2e4df0731",
-      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/42d1ca33-737b-4f68-8783-acc2e4df0731/application",
-      "discoveryUrl": null,
-      "sourceId": "ashby-mistral",
-      "sourceLabel": "Mistral AI",
-      "sourceType": "job-board-api",
-      "publishedAt": "2026-07-10T07:16:36.443+00:00",
-      "discoveredDate": "2026-08-30",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "907e9acfc1481fe70810",
-      "person": "mohammad",
-      "personLabel": "محمد",
-      "score": 10,
-      "evidence": [
-        {
-          "keyword": "machine learning",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "healthcare",
-          "weight": 4,
-          "field": "details"
-        }
-      ],
-      "title": "Product Manager, Studio",
-      "organization": "Mistral AI",
-      "location": "Paris",
-      "url": "https://jobs.ashbyhq.com/mistral.ai/a25b36ac-5283-49b7-b58d-482810ac0258",
-      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/a25b36ac-5283-49b7-b58d-482810ac0258/application",
-      "discoveryUrl": null,
-      "sourceId": "ashby-mistral",
-      "sourceLabel": "Mistral AI",
-      "sourceType": "job-board-api",
-      "publishedAt": "2026-07-03T16:37:23.854+00:00",
-      "discoveredDate": "2026-08-30",
-      "status": "unverified-lead"
     }
   ],
   "sources": [
@@ -5379,9 +5454,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/mistral.ai",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 271,
-      "contentHash": "9ce7563d3647d8e120c3f8ba06b552b8d033b70ca4ca2c0c9f4b1057802e87ca",
-      "lastChangedDate": "2026-11-30",
+      "itemCount": 274,
+      "contentHash": "e8920ce8498fdf791ed07d0683104b256a485957c9018f5e5f7af0c59237fdd6",
+      "lastChangedDate": "2026-12-03",
       "error": null
     },
     {
@@ -5391,9 +5466,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/cohere",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 122,
-      "contentHash": "f4c27522364f4c310d1b917aa7d0834fa40bc94d798f29b6ee88e4ce83391902",
-      "lastChangedDate": "2026-11-30",
+      "itemCount": 118,
+      "contentHash": "13410ddcfedc5d6b25f3276cab9ecbdf3c030a7dd474ff232f7e70f0ff684b4f",
+      "lastChangedDate": "2026-12-03",
       "error": null
     },
     {
@@ -5416,8 +5491,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 23,
-      "contentHash": "bd14ee00a357693962152cc909b5dfc2c32dfeae6ffae0e7be96deab3d5f3a3c",
-      "lastChangedDate": "2026-11-30",
+      "contentHash": "c4dab2911a058fcbeb3f102dd07e0b7671e56f887f1b33392fa3ae4af9b9e612",
+      "lastChangedDate": "2026-12-03",
       "error": null
     },
     {
@@ -5439,9 +5514,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/planday-from-xero",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 7,
-      "contentHash": "f06113a641e6ad43f2412b6473694f36bdc731657e5cd2b710ed1dd9d008fb49",
-      "lastChangedDate": "2026-11-27",
+      "itemCount": 9,
+      "contentHash": "24e4d49c66a690e2cb46a6dfbd41e7837ba35e276096c836c04234fdacafbf10",
+      "lastChangedDate": "2026-12-03",
       "error": null
     },
     {
@@ -5451,9 +5526,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 629,
-      "contentHash": "1a5d580afddf4e320d1b83164a67660635a83504cf9b309b44714e8ebdd3a560",
-      "lastChangedDate": "2026-11-30",
+      "itemCount": 644,
+      "contentHash": "07c3f2c65d03f4bda51a0dde4caca5b2a33bca668a2d1c9420585c39370569e1",
+      "lastChangedDate": "2026-12-03",
       "error": null
     },
     {
@@ -5463,9 +5538,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/neuralink/jobs",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 75,
-      "contentHash": "17cc974fbed29cfa09cfe2561a5c56ef9068925053d74bd32848e26e9651fb9f",
-      "lastChangedDate": "2026-11-27",
+      "itemCount": 78,
+      "contentHash": "bc09475683c8b251e9cb56f53354f3a92b6a3afadb2e7139488ca781b48bd36f",
+      "lastChangedDate": "2026-12-03",
       "error": null
     },
     {
@@ -5475,9 +5550,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/goatgroup/jobs",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 13,
-      "contentHash": "02ddc1ac87752559d4a1a7132929db430ccb0a0c5f13be4bfeda19837b317975",
-      "lastChangedDate": "2026-11-27",
+      "itemCount": 16,
+      "contentHash": "c4ed7b4c4f78988e285ea161018826ae1279d8b66168339f1b2a11195fc7974c",
+      "lastChangedDate": "2026-12-03",
       "error": null
     },
     {
@@ -5487,9 +5562,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/stitchfix/jobs",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 12,
-      "contentHash": "b8529849ba5532f14d321166c83abd1fb40b0a48a50c5c6a8d8d726ba86d07ba",
-      "lastChangedDate": "2026-11-25",
+      "itemCount": 14,
+      "contentHash": "63e252cfbf103ad7d0c30fbec150a42bc5929df22879d55a1c40e494e634faf3",
+      "lastChangedDate": "2026-12-03",
       "error": null
     },
     {
@@ -5500,8 +5575,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 10,
-      "contentHash": "a411c95a2389887101a113c79a242fcea218e88e0fe96fe5156bd7d0595fac75",
-      "lastChangedDate": "2026-11-30",
+      "contentHash": "2620f27de78c5886f39638b0701c72322583484b1d6f507cafaaaf778bb36223",
+      "lastChangedDate": "2026-12-03",
       "error": null
     },
     {
@@ -5536,8 +5611,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 0,
-      "contentHash": "3845a8d4aa6ae135f08d5e58d613711862532415407fc16a17a993150e31b934",
-      "lastChangedDate": "2026-11-30",
+      "contentHash": "b99f3c6d488472663c83ab371cebd4e9ca086bc6a446f8392b1bcab7213f1270",
+      "lastChangedDate": "2026-12-03",
       "error": null
     },
     {
