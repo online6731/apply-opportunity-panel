@@ -1,10 +1,10 @@
 {
-  "generatedDate": "2026-12-04",
+  "generatedDate": "2026-12-07",
   "schemaVersion": 1,
   "disclaimer": "Unverified discovery leads only; manual verification is required before application or promotion to the main dashboard.",
   "summary": {
-    "candidates": 65,
-    "mohammad": 57,
+    "candidates": 64,
+    "mohammad": 56,
     "arzoo": 8,
     "sourceErrors": 1,
     "excludedExisting": 3
@@ -20,6 +20,51 @@
     }
   },
   "candidates": [
+    {
+      "candidateId": "7bc249872cd53ff4b334",
+      "person": "arzoo",
+      "personLabel": "آرزو",
+      "score": 23,
+      "evidence": [
+        {
+          "keyword": "cultural heritage",
+          "weight": 8,
+          "field": "details"
+        },
+        {
+          "keyword": "sustainability",
+          "weight": 5,
+          "field": "details"
+        },
+        {
+          "keyword": "materials",
+          "weight": 4,
+          "field": "details"
+        },
+        {
+          "keyword": "creative",
+          "weight": 3,
+          "field": "details"
+        },
+        {
+          "keyword": "design",
+          "weight": 3,
+          "field": "details"
+        }
+      ],
+      "title": "[News] G. & A. Mamidakis Foundation Art Prize 2027 (Greece)",
+      "organization": "On the Move",
+      "location": "",
+      "url": "https://gnamamidakisfoundation.org/en/vraveio-technis/",
+      "applyUrl": "https://gnamamidakisfoundation.org/en/vraveio-technis/",
+      "discoveryUrl": "https://on-the-move.org/news/g-mamidakis-foundation-art-prize-2027-greece",
+      "sourceId": "on-the-move-rss",
+      "sourceLabel": "On the Move",
+      "sourceType": "curated-rss",
+      "publishedAt": "Mon, 07 Dec 2026 10:14:21 +0000",
+      "discoveredDate": "2026-12-07",
+      "status": "unverified-lead"
+    },
     {
       "candidateId": "452371c0ef49b55098e8",
       "person": "mohammad",
@@ -63,6 +108,46 @@
       "sourceType": "job-board-api",
       "publishedAt": "2026-06-22T14:09:03.192+00:00",
       "discoveredDate": "2026-08-30",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "da6f2a809be6e8be9bea",
+      "person": "arzoo",
+      "personLabel": "آرزو",
+      "score": 21,
+      "evidence": [
+        {
+          "keyword": "textile",
+          "weight": 7,
+          "field": "details"
+        },
+        {
+          "keyword": "craft",
+          "weight": 7,
+          "field": "details"
+        },
+        {
+          "keyword": "materials",
+          "weight": 4,
+          "field": "details"
+        },
+        {
+          "keyword": "creative",
+          "weight": 3,
+          "field": "details"
+        }
+      ],
+      "title": "[News] European Network of Migrant Women: Art Curator Job (Remote, Belgium)",
+      "organization": "On the Move",
+      "location": "",
+      "url": "https://www.migrantwomennetwork.org/2026/11/nawal-open-call-art-curator/",
+      "applyUrl": "https://www.migrantwomennetwork.org/2026/11/nawal-open-call-art-curator/",
+      "discoveryUrl": "https://on-the-move.org/news/european-network-migrant-women-art-curator-job-remote-belgium",
+      "sourceId": "on-the-move-rss",
+      "sourceLabel": "On the Move",
+      "sourceType": "curated-rss",
+      "publishedAt": "Fri, 04 Dec 2026 14:17:54 +0000",
+      "discoveredDate": "2026-12-07",
       "status": "unverified-lead"
     },
     {
@@ -261,38 +346,38 @@
       "status": "unverified-lead"
     },
     {
-      "candidateId": "d040a728680786aad28b",
+      "candidateId": "5c72bec3c921ff606a4d",
       "person": "arzoo",
       "personLabel": "آرزو",
-      "score": 16,
+      "score": 17,
       "evidence": [
         {
-          "keyword": "open call",
-          "weight": 6,
+          "keyword": "cultural heritage",
+          "weight": 8,
           "field": "details"
         },
         {
           "keyword": "residency",
           "weight": 6,
-          "field": "title"
+          "field": "details"
         },
         {
-          "keyword": "materials",
-          "weight": 4,
+          "keyword": "creative",
+          "weight": 3,
           "field": "details"
         }
       ],
-      "title": "[News] Espacio MNWAL: Residency for Palestinian Artists Living in Palestine (Chile)",
+      "title": "[News] Ukrainian Cultural Foundation/Cultural Vistas: Artistic Mobility for Ukrainian Arts Workers 2027",
       "organization": "On the Move",
       "location": "",
-      "url": "https://mnwal.cl/en/residencia-2027",
-      "applyUrl": "https://mnwal.cl/en/residencia-2027",
-      "discoveryUrl": "https://on-the-move.org/news/espacio-mnwal-residency-palestinian-artists-living-palestine-chile",
+      "url": "https://ucf.in.ua/en/news/mobilnist-eu",
+      "applyUrl": "https://ucf.in.ua/en/news/mobilnist-eu",
+      "discoveryUrl": "https://on-the-move.org/news/ukrainian-cultural-foundationcultural-vistas-artistic-mobility-ukrainian-arts-workers-2027",
       "sourceId": "on-the-move-rss",
       "sourceLabel": "On the Move",
       "sourceType": "curated-rss",
-      "publishedAt": "Tue, 01 Dec 2026 12:43:08 +0000",
-      "discoveredDate": "2026-12-03",
+      "publishedAt": "Mon, 07 Dec 2026 10:04:42 +0000",
+      "discoveredDate": "2026-12-07",
       "status": "unverified-lead"
     },
     {
@@ -328,36 +413,6 @@
       "sourceType": "job-board-api",
       "publishedAt": "2026-06-18T18:30:08.048+00:00",
       "discoveredDate": "2026-09-11",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "3fe2bbc0689d82237aeb",
-      "person": "arzoo",
-      "personLabel": "آرزو",
-      "score": 14,
-      "evidence": [
-        {
-          "keyword": "artist residency",
-          "weight": 8,
-          "field": "details"
-        },
-        {
-          "keyword": "residency",
-          "weight": 6,
-          "field": "title"
-        }
-      ],
-      "title": "[News] Maja Arte Contemporanea Photography Residency 2027 for Women Artists (Italy)",
-      "organization": "On the Move",
-      "location": "",
-      "url": "https://www.majartecontemporanea.com/en/artists-residency-2027/",
-      "applyUrl": "https://www.majartecontemporanea.com/en/artists-residency-2027/",
-      "discoveryUrl": "https://on-the-move.org/news/maja-arte-contemporanea-photography-residency-2027-women-artists-italy",
-      "sourceId": "on-the-move-rss",
-      "sourceLabel": "On the Move",
-      "sourceType": "curated-rss",
-      "publishedAt": "Mon, 30 Nov 2026 04:45:00 +0000",
-      "discoveredDate": "2026-11-30",
       "status": "unverified-lead"
     },
     {
@@ -498,6 +553,41 @@
       "sourceType": "job-board-api",
       "publishedAt": "2025-08-19T11:26:00.999+00:00",
       "discoveredDate": "2026-08-30",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "f97f858a41b7761e07b8",
+      "person": "arzoo",
+      "personLabel": "آرزو",
+      "score": 13,
+      "evidence": [
+        {
+          "keyword": "residency",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "materials",
+          "weight": 4,
+          "field": "details"
+        },
+        {
+          "keyword": "creative",
+          "weight": 3,
+          "field": "details"
+        }
+      ],
+      "title": "[News] Transforming Trash: 2027 Artist in Residence (USA)",
+      "organization": "On the Move",
+      "location": "",
+      "url": "https://www.transformingtrash.org/residency",
+      "applyUrl": "https://www.transformingtrash.org/residency",
+      "discoveryUrl": "https://on-the-move.org/news/transforming-trash-2027-artist-residence-usa",
+      "sourceId": "on-the-move-rss",
+      "sourceLabel": "On the Move",
+      "sourceType": "curated-rss",
+      "publishedAt": "Mon, 07 Dec 2026 10:44:18 +0000",
+      "discoveredDate": "2026-12-07",
       "status": "unverified-lead"
     },
     {
@@ -841,41 +931,6 @@
       "status": "unverified-lead"
     },
     {
-      "candidateId": "491d72b5286b73283d15",
-      "person": "mohammad",
-      "personLabel": "محمد",
-      "score": 12,
-      "evidence": [
-        {
-          "keyword": "applied ai",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "healthcare",
-          "weight": 4,
-          "field": "details"
-        },
-        {
-          "keyword": "python",
-          "weight": 2,
-          "field": "details"
-        }
-      ],
-      "title": "Forward Deployed Engineer, Agentic Platform",
-      "organization": "Cohere",
-      "location": "United States",
-      "url": "https://jobs.ashbyhq.com/cohere/b0bcef37-1d20-414f-aade-c54942d63df9",
-      "applyUrl": "https://jobs.ashbyhq.com/cohere/b0bcef37-1d20-414f-aade-c54942d63df9/application",
-      "discoveryUrl": null,
-      "sourceId": "ashby-cohere",
-      "sourceLabel": "Cohere",
-      "sourceType": "job-board-api",
-      "publishedAt": "2026-09-01T23:06:28.297+00:00",
-      "discoveredDate": "2026-08-30",
-      "status": "unverified-lead"
-    },
-    {
       "candidateId": "9d937dc59572a5ed58f2",
       "person": "mohammad",
       "personLabel": "محمد",
@@ -1196,38 +1251,33 @@
       "status": "unverified-lead"
     },
     {
-      "candidateId": "6407242e2232613fb3d8",
+      "candidateId": "3aa9d3295953dc3384ea",
       "person": "arzoo",
       "personLabel": "آرزو",
       "score": 10,
       "evidence": [
         {
-          "keyword": "sustainability",
-          "weight": 5,
+          "keyword": "residency",
+          "weight": 6,
           "field": "details"
         },
         {
-          "keyword": "social media",
-          "weight": 3,
-          "field": "details"
-        },
-        {
-          "keyword": "content",
-          "weight": 2,
+          "keyword": "materials",
+          "weight": 4,
           "field": "details"
         }
       ],
-      "title": "[Our News] A New Chapter for SHIFT: On the Move and Vector42 Are the New Coordinators of the SHIFT Eco-certification and Its Community",
+      "title": "[News] OASis In the Park 2027 in Photography and Moving Image (Italy)",
       "organization": "On the Move",
       "location": "",
-      "url": "https://on-the-move.org/about/our-news/new-chapter-shift-move-and-vector42-are-new-coordinators-shift-eco-certification-and",
-      "applyUrl": "https://on-the-move.org/about/our-news/new-chapter-shift-move-and-vector42-are-new-coordinators-shift-eco-certification-and",
-      "discoveryUrl": "https://on-the-move.org/about/our-news/new-chapter-shift-move-and-vector42-are-new-coordinators-shift-eco-certification-and",
+      "url": "https://theoasisproject.eu/fcw-third-call",
+      "applyUrl": "https://theoasisproject.eu/fcw-third-call",
+      "discoveryUrl": "https://on-the-move.org/news/oasis-park-2027-photography-and-moving-image-italy",
       "sourceId": "on-the-move-rss",
       "sourceLabel": "On the Move",
       "sourceType": "curated-rss",
-      "publishedAt": "Tue, 01 Dec 2026 09:49:40 +0000",
-      "discoveredDate": "2026-12-03",
+      "publishedAt": "Mon, 07 Dec 2026 09:10:43 +0000",
+      "discoveredDate": "2026-12-07",
       "status": "unverified-lead"
     },
     {
@@ -1377,36 +1427,6 @@
       "sourceLabel": "Cohere",
       "sourceType": "job-board-api",
       "publishedAt": "2026-07-31T18:45:45.584+00:00",
-      "discoveredDate": "2026-12-04",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "8b29838b21c8f3122f72",
-      "person": "arzoo",
-      "personLabel": "آرزو",
-      "score": 9,
-      "evidence": [
-        {
-          "keyword": "open call",
-          "weight": 6,
-          "field": "title"
-        },
-        {
-          "keyword": "creative",
-          "weight": 3,
-          "field": "details"
-        }
-      ],
-      "title": "[News] George Town Festival: 2027 International Open Call (Malaysia)",
-      "organization": "On the Move",
-      "location": "",
-      "url": "https://gtwhi.com.my/george-town-festival/",
-      "applyUrl": "https://gtwhi.com.my/george-town-festival/",
-      "discoveryUrl": "https://on-the-move.org/news/george-town-festival-2027-international-open-call-malaysia",
-      "sourceId": "on-the-move-rss",
-      "sourceLabel": "On the Move",
-      "sourceType": "curated-rss",
-      "publishedAt": "Mon, 30 Nov 2026 04:30:00 +0000",
       "discoveredDate": "2026-12-04",
       "status": "unverified-lead"
     },
@@ -2061,31 +2081,6 @@
       "status": "unverified-lead"
     },
     {
-      "candidateId": "511a22022e4547a2b23e",
-      "person": "arzoo",
-      "personLabel": "آرزو",
-      "score": 6,
-      "evidence": [
-        {
-          "keyword": "open call",
-          "weight": 6,
-          "field": "details"
-        }
-      ],
-      "title": "[News] Kuopio Dance Festival: International Performance Proposals for 2027 Gala (Finland)",
-      "organization": "On the Move",
-      "location": "",
-      "url": "https://kuopiodancefestival.fi/en/open-call-international-performance-proposals-for-gala-2027-2/",
-      "applyUrl": "https://kuopiodancefestival.fi/en/open-call-international-performance-proposals-for-gala-2027-2/",
-      "discoveryUrl": "https://on-the-move.org/news/kuopio-dance-festival-international-performance-proposals-2027-gala-finland",
-      "sourceId": "on-the-move-rss",
-      "sourceLabel": "On the Move",
-      "sourceType": "curated-rss",
-      "publishedAt": "Tue, 01 Dec 2026 12:59:49 +0000",
-      "discoveredDate": "2026-12-04",
-      "status": "unverified-lead"
-    },
-    {
       "candidateId": "a95379e3f9ea7291f71d",
       "person": "arzoo",
       "personLabel": "آرزو",
@@ -2131,9 +2126,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/cohere",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 113,
-      "contentHash": "945c4504c3934c49b9037400a417682b1d11d3eb09e28a9eaadb55caa6c9f67d",
-      "lastChangedDate": "2026-12-04",
+      "itemCount": 112,
+      "contentHash": "9ac4316cfcf49296271f3112a3a9157b5d597c555b4d62fc14c2d35be33fccd0",
+      "lastChangedDate": "2026-12-07",
       "error": null
     },
     {
@@ -2143,9 +2138,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/sona",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 15,
-      "contentHash": "c24891cd67349867da9bc48926ee0ac9415729ec4c3ac8411ce4484aa6aff18c",
-      "lastChangedDate": "2026-12-04",
+      "itemCount": 14,
+      "contentHash": "7953f529800096cdc3fd600c83a38e4320c88a8843fe31a755276c2704616d80",
+      "lastChangedDate": "2026-12-07",
       "error": null
     },
     {
@@ -2168,8 +2163,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 20,
-      "contentHash": "8874ad88f7223ab8242c4dfb2d7c9d185a464cf6444dcd1d55a73da36a685c55",
-      "lastChangedDate": "2026-12-04",
+      "contentHash": "a62652429dfad8bd74519e5203a2feb27cab6c6525de2a96d817edb73642acb1",
+      "lastChangedDate": "2026-12-07",
       "error": null
     },
     {
@@ -2179,9 +2174,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/planday-from-xero",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 9,
-      "contentHash": "9b75975b67255939947d0fb613ec2e8c8118405ca089bcb9ca5c3c78924b70fc",
-      "lastChangedDate": "2026-12-04",
+      "itemCount": 8,
+      "contentHash": "129e85149d1b2a7ce2f4d34fcf88aea09680b683ac3651b710bb60488d198ef1",
+      "lastChangedDate": "2026-12-07",
       "error": null
     },
     {
@@ -2191,9 +2186,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 652,
-      "contentHash": "36e9d8f72995616a20004cc11d4ec3dbb0a949a5fae49b3a1d0b3e96db3d3c7b",
-      "lastChangedDate": "2026-12-04",
+      "itemCount": 677,
+      "contentHash": "b08063950a52b939f89c7dcd47ca8604073684bdab35cde25a845fca3d74b690",
+      "lastChangedDate": "2026-12-07",
       "error": null
     },
     {
@@ -2203,9 +2198,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/neuralink/jobs",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 78,
-      "contentHash": "9e5cf36f08ccab46bdba709f05397f54d340d77bd164e25c06019b21fca82ebc",
-      "lastChangedDate": "2026-12-04",
+      "itemCount": 76,
+      "contentHash": "bb57a0e41346151c2da7d5aa8acac65d6381cb90e6e9be470d431d0985fc1f03",
+      "lastChangedDate": "2026-12-07",
       "error": null
     },
     {
@@ -2215,9 +2210,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/goatgroup/jobs",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 16,
-      "contentHash": "c4ed7b4c4f78988e285ea161018826ae1279d8b66168339f1b2a11195fc7974c",
-      "lastChangedDate": "2026-12-03",
+      "itemCount": 15,
+      "contentHash": "ff97169cb91a3c4735feaa9e9840c632c8e533b9705646f99c4dcad0795c31eb",
+      "lastChangedDate": "2026-12-07",
       "error": null
     },
     {
@@ -2228,8 +2223,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 13,
-      "contentHash": "dd3af1a2b5c95b55109deb4a8bf959890da4efc00de3d3da65cfeef3933b0e3d",
-      "lastChangedDate": "2026-12-04",
+      "contentHash": "4ce20c1203b83acc33fa08f83d51a7c1650952be659940790325043b0d0fc4b4",
+      "lastChangedDate": "2026-12-07",
       "error": null
     },
     {
@@ -2240,8 +2235,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 10,
-      "contentHash": "76ea593ad60d39c5c9ac010808272726aec60729abb0281364fb104561163a8d",
-      "lastChangedDate": "2026-12-04",
+      "contentHash": "72deb33c29f4c4a4ba81b43b3ed43d6d1e2dacd2db15971b1f90c28489bc324c",
+      "lastChangedDate": "2026-12-07",
       "error": null
     },
     {
@@ -2264,8 +2259,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 0,
-      "contentHash": "515f4dd74513391c74ecde4fc364d2bdacb5ce3cf44b7c53d56c667eaaf3f692",
-      "lastChangedDate": "2026-12-04",
+      "contentHash": "0b01bf781919bfb20984c9ac41949757f8ac12bcd69a8378d0286f004d708292",
+      "lastChangedDate": "2026-12-07",
       "error": null
     },
     {
@@ -2276,8 +2271,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 0,
-      "contentHash": "d2ba07a2a13fbbf1ee62fed0199694a4d93818db865424c242f6cc5ebf0dbbb0",
-      "lastChangedDate": "2026-12-04",
+      "contentHash": "110818c036beb61792436d3988d6187dc6383ed316afeb1acbf7d020f3f9a143",
+      "lastChangedDate": "2026-12-07",
       "error": null
     },
     {
