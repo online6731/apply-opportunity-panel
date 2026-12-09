@@ -1,10 +1,10 @@
 {
-  "generatedDate": "2026-12-07",
+  "generatedDate": "2026-12-09",
   "schemaVersion": 1,
   "disclaimer": "Unverified discovery leads only; manual verification is required before application or promotion to the main dashboard.",
   "summary": {
-    "candidates": 64,
-    "mohammad": 56,
+    "candidates": 60,
+    "mohammad": 52,
     "arzoo": 8,
     "sourceErrors": 1,
     "excludedExisting": 3
@@ -231,46 +231,6 @@
       "status": "unverified-lead"
     },
     {
-      "candidateId": "f18013a84c9e6472c6a5",
-      "person": "mohammad",
-      "personLabel": "محمد",
-      "score": 18,
-      "evidence": [
-        {
-          "keyword": "machine learning",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "deep learning",
-          "weight": 5,
-          "field": "details"
-        },
-        {
-          "keyword": "computer vision",
-          "weight": 5,
-          "field": "details"
-        },
-        {
-          "keyword": "python",
-          "weight": 2,
-          "field": "details"
-        }
-      ],
-      "title": "Research Internship (Winter 2027)",
-      "organization": "Cohere",
-      "location": "Canada",
-      "url": "https://jobs.ashbyhq.com/cohere/73bd3e2b-6597-4124-b64b-1e5dbc32e785",
-      "applyUrl": "https://jobs.ashbyhq.com/cohere/73bd3e2b-6597-4124-b64b-1e5dbc32e785/application",
-      "discoveryUrl": null,
-      "sourceId": "ashby-cohere",
-      "sourceLabel": "Cohere",
-      "sourceType": "job-board-api",
-      "publishedAt": "2026-05-01T20:26:46.572+00:00",
-      "discoveredDate": "2026-08-30",
-      "status": "unverified-lead"
-    },
-    {
       "candidateId": "9aa447821ee0228bcc86",
       "person": "mohammad",
       "personLabel": "محمد",
@@ -308,41 +268,6 @@
       "sourceType": "job-board-api",
       "publishedAt": "2025-10-30T08:48:14.190+00:00",
       "discoveredDate": "2026-08-30",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "583686fabe8fff4420c3",
-      "person": "arzoo",
-      "personLabel": "آرزو",
-      "score": 17,
-      "evidence": [
-        {
-          "keyword": "artist residency",
-          "weight": 8,
-          "field": "title"
-        },
-        {
-          "keyword": "residency",
-          "weight": 6,
-          "field": "title"
-        },
-        {
-          "keyword": "design",
-          "weight": 3,
-          "field": "details"
-        }
-      ],
-      "title": "[News] Veneto Residency Centre: Artist Residency in Performing Arts 2027 (Italy)",
-      "organization": "On the Move",
-      "location": "",
-      "url": "https://onedrive.live.com/shared?id=/personal/f23bd800f236e02e/Documents/diana/residenze/INGLESE%202026%20call%20venere.pdf&amp;listurl=/personal/f23bd800f236e02e/Documents&amp;ithint=file%2Cpdf&amp;e=lJN2v4&amp;migratedtospo=true&amp;parent=/personal/f23bd800f236e02e/Documents/diana/residenze&amp;ga=1",
-      "applyUrl": "https://onedrive.live.com/shared?id=/personal/f23bd800f236e02e/Documents/diana/residenze/INGLESE%202026%20call%20venere.pdf&amp;listurl=/personal/f23bd800f236e02e/Documents&amp;ithint=file%2Cpdf&amp;e=lJN2v4&amp;migratedtospo=true&amp;parent=/personal/f23bd800f236e02e/Documents/diana/residenze&amp;ga=1",
-      "discoveryUrl": "https://on-the-move.org/news/veneto-residency-centre-artist-residency-performing-arts-2027-italy",
-      "sourceId": "on-the-move-rss",
-      "sourceLabel": "On the Move",
-      "sourceType": "curated-rss",
-      "publishedAt": "Wed, 02 Dec 2026 10:50:38 +0000",
-      "discoveredDate": "2026-12-03",
       "status": "unverified-lead"
     },
     {
@@ -692,76 +617,6 @@
       "sourceLabel": "Fundamental",
       "sourceType": "job-board-api",
       "publishedAt": "2026-07-20T08:50:18.325+00:00",
-      "discoveredDate": "2026-08-30",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "85312bbb98994aca81f2",
-      "person": "mohammad",
-      "personLabel": "محمد",
-      "score": 13,
-      "evidence": [
-        {
-          "keyword": "machine learning",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "foundation model",
-          "weight": 5,
-          "field": "details"
-        },
-        {
-          "keyword": "python",
-          "weight": 2,
-          "field": "details"
-        }
-      ],
-      "title": "Solutions Architect",
-      "organization": "Fundamental",
-      "location": "US (remote)",
-      "url": "https://jobs.ashbyhq.com/fundamental/e21c7ecb-7089-432f-ba81-8acd791490fd",
-      "applyUrl": "https://jobs.ashbyhq.com/fundamental/e21c7ecb-7089-432f-ba81-8acd791490fd/application",
-      "discoveryUrl": null,
-      "sourceId": "ashby-fundamental",
-      "sourceLabel": "Fundamental",
-      "sourceType": "job-board-api",
-      "publishedAt": "2026-06-16T12:17:15.605+00:00",
-      "discoveredDate": "2026-08-30",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "99b504723eadc8ac9128",
-      "person": "mohammad",
-      "personLabel": "محمد",
-      "score": 13,
-      "evidence": [
-        {
-          "keyword": "machine learning",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "foundation model",
-          "weight": 5,
-          "field": "details"
-        },
-        {
-          "keyword": "python",
-          "weight": 2,
-          "field": "details"
-        }
-      ],
-      "title": "Solutions Architect",
-      "organization": "Fundamental",
-      "location": "Japan",
-      "url": "https://jobs.ashbyhq.com/fundamental/f9d1e809-a71d-404c-9d28-01b91916afe2",
-      "applyUrl": "https://jobs.ashbyhq.com/fundamental/f9d1e809-a71d-404c-9d28-01b91916afe2/application",
-      "discoveryUrl": null,
-      "sourceId": "ashby-fundamental",
-      "sourceLabel": "Fundamental",
-      "sourceType": "job-board-api",
-      "publishedAt": "2026-05-29T06:15:22.299+00:00",
       "discoveredDate": "2026-08-30",
       "status": "unverified-lead"
     },
@@ -1401,33 +1256,93 @@
       "status": "unverified-lead"
     },
     {
-      "candidateId": "bfad464bb72a4942b0ce",
-      "person": "mohammad",
-      "personLabel": "محمد",
-      "score": 10,
+      "candidateId": "a9b898ff37d55fecc58f",
+      "person": "arzoo",
+      "personLabel": "آرزو",
+      "score": 9,
       "evidence": [
         {
-          "keyword": "machine learning",
+          "keyword": "open call",
           "weight": 6,
           "field": "details"
         },
         {
-          "keyword": "healthcare",
-          "weight": 4,
+          "keyword": "creative",
+          "weight": 3,
           "field": "details"
         }
       ],
-      "title": "Business Development Representative",
-      "organization": "Cohere",
-      "location": "Dubai",
-      "url": "https://jobs.ashbyhq.com/cohere/dbe76343-a8ae-445c-b2f9-c5a304d54f6a",
-      "applyUrl": "https://jobs.ashbyhq.com/cohere/dbe76343-a8ae-445c-b2f9-c5a304d54f6a/application",
+      "title": "[News] 5th Dancing Routes Komotini Festival (Greece)",
+      "organization": "On the Move",
+      "location": "",
+      "url": "https://www.dancingrouteskomotini.gr/open-call/",
+      "applyUrl": "https://www.dancingrouteskomotini.gr/open-call/",
+      "discoveryUrl": "https://on-the-move.org/news/5th-dancing-routes-komotini-festival-greece",
+      "sourceId": "on-the-move-rss",
+      "sourceLabel": "On the Move",
+      "sourceType": "curated-rss",
+      "publishedAt": "Wed, 09 Dec 2026 09:04:46 +0000",
+      "discoveredDate": "2026-12-09",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "ee81bd74d1a5026c090c",
+      "person": "arzoo",
+      "personLabel": "آرزو",
+      "score": 9,
+      "evidence": [
+        {
+          "keyword": "residency",
+          "weight": 6,
+          "field": "title"
+        },
+        {
+          "keyword": "creative",
+          "weight": 3,
+          "field": "details"
+        }
+      ],
+      "title": "[News] Shotput/Cove Park: Sidekick Residency 2027 for Duos (UK)",
+      "organization": "On the Move",
+      "location": "",
+      "url": "https://www.shotput.org/sidekick",
+      "applyUrl": "https://www.shotput.org/sidekick",
+      "discoveryUrl": "https://on-the-move.org/news/shotputcove-park-sidekick-residency-2027-duos-uk",
+      "sourceId": "on-the-move-rss",
+      "sourceLabel": "On the Move",
+      "sourceType": "curated-rss",
+      "publishedAt": "Tue, 08 Dec 2026 04:00:00 +0000",
+      "discoveredDate": "2026-12-09",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "d78508171495f2b0aef3",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 8,
+      "evidence": [
+        {
+          "keyword": "machine learning",
+          "weight": 6,
+          "field": "title"
+        },
+        {
+          "keyword": "python",
+          "weight": 2,
+          "field": "details"
+        }
+      ],
+      "title": "Machine Learning Engineer",
+      "organization": "Cantina",
+      "location": "Singapore",
+      "url": "https://jobs.ashbyhq.com/cantina/f770b6c6-3781-4172-908e-32924531e5b3",
+      "applyUrl": "https://jobs.ashbyhq.com/cantina/f770b6c6-3781-4172-908e-32924531e5b3/application",
       "discoveryUrl": null,
-      "sourceId": "ashby-cohere",
-      "sourceLabel": "Cohere",
+      "sourceId": "ashby-cantina",
+      "sourceLabel": "Cantina",
       "sourceType": "job-board-api",
-      "publishedAt": "2026-07-31T18:45:45.584+00:00",
-      "discoveredDate": "2026-12-04",
+      "publishedAt": "2026-12-08T00:10:06.594+00:00",
+      "discoveredDate": "2026-12-09",
       "status": "unverified-lead"
     },
     {
@@ -1641,36 +1556,6 @@
       "status": "unverified-lead"
     },
     {
-      "candidateId": "168168481e1a94734a0d",
-      "person": "mohammad",
-      "personLabel": "محمد",
-      "score": 8,
-      "evidence": [
-        {
-          "keyword": "machine learning",
-          "weight": 6,
-          "field": "title"
-        },
-        {
-          "keyword": "python",
-          "weight": 2,
-          "field": "details"
-        }
-      ],
-      "title": "Machine Learning Intern/Co-op (Winter 2027)",
-      "organization": "Cohere",
-      "location": "Canada",
-      "url": "https://jobs.ashbyhq.com/cohere/36d1f52f-8270-4652-adf5-5303a0ff341b",
-      "applyUrl": "https://jobs.ashbyhq.com/cohere/36d1f52f-8270-4652-adf5-5303a0ff341b/application",
-      "discoveryUrl": null,
-      "sourceId": "ashby-cohere",
-      "sourceLabel": "Cohere",
-      "sourceType": "job-board-api",
-      "publishedAt": "2026-05-13T17:16:14.014+00:00",
-      "discoveredDate": "2026-12-04",
-      "status": "unverified-lead"
-    },
-    {
       "candidateId": "959c56346cc0553bb03b",
       "person": "mohammad",
       "personLabel": "محمد",
@@ -1787,36 +1672,6 @@
       "sourceLabel": "Cohere",
       "sourceType": "job-board-api",
       "publishedAt": "2025-02-20T10:45:59.057+00:00",
-      "discoveredDate": "2026-12-04",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "c299e5401aba2f0694e1",
-      "person": "arzoo",
-      "personLabel": "آرزو",
-      "score": 7,
-      "evidence": [
-        {
-          "keyword": "model",
-          "weight": 4,
-          "field": "details"
-        },
-        {
-          "keyword": "design",
-          "weight": 3,
-          "field": "details"
-        }
-      ],
-      "title": "[News] Professional Dance Education in Prison Contexts Training 2027 (Italy)",
-      "organization": "On the Move",
-      "location": "",
-      "url": "https://alphaztl.com/in-side/",
-      "applyUrl": "https://alphaztl.com/in-side/",
-      "discoveryUrl": "https://on-the-move.org/news/professional-dance-education-prison-contexts-training-2027-italy",
-      "sourceId": "on-the-move-rss",
-      "sourceLabel": "On the Move",
-      "sourceType": "curated-rss",
-      "publishedAt": "Thu, 03 Dec 2026 09:41:04 +0000",
       "discoveredDate": "2026-12-04",
       "status": "unverified-lead"
     },
@@ -2126,9 +1981,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/cohere",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 112,
-      "contentHash": "9ac4316cfcf49296271f3112a3a9157b5d597c555b4d62fc14c2d35be33fccd0",
-      "lastChangedDate": "2026-12-07",
+      "itemCount": 110,
+      "contentHash": "70b74ca8a93994bd8212330dc03d40d829c279333a33eb4c7678bd97c57556ec",
+      "lastChangedDate": "2026-12-09",
       "error": null
     },
     {
@@ -2138,9 +1993,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/sona",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 14,
-      "contentHash": "7953f529800096cdc3fd600c83a38e4320c88a8843fe31a755276c2704616d80",
-      "lastChangedDate": "2026-12-07",
+      "itemCount": 13,
+      "contentHash": "94f44764b99b5d74cc20686c5c9b3e66f3264c303ca1891eb83ef3e5daeebbb0",
+      "lastChangedDate": "2026-12-09",
       "error": null
     },
     {
@@ -2150,9 +2005,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/fundamental",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 23,
-      "contentHash": "c4dab2911a058fcbeb3f102dd07e0b7671e56f887f1b33392fa3ae4af9b9e612",
-      "lastChangedDate": "2026-12-03",
+      "itemCount": 21,
+      "contentHash": "06ffe4fc2ead800686dfd22b7e9ce527d6f7990f1972d32b316872e80a6319a6",
+      "lastChangedDate": "2026-12-09",
       "error": null
     },
     {
@@ -2162,9 +2017,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/cantina",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 20,
-      "contentHash": "a62652429dfad8bd74519e5203a2feb27cab6c6525de2a96d817edb73642acb1",
-      "lastChangedDate": "2026-12-07",
+      "itemCount": 21,
+      "contentHash": "6a60327dee21f55a709c5374bd757d481d477306d766e3c3d62ccc92552f7dda",
+      "lastChangedDate": "2026-12-09",
       "error": null
     },
     {
@@ -2174,9 +2029,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/planday-from-xero",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 8,
-      "contentHash": "129e85149d1b2a7ce2f4d34fcf88aea09680b683ac3651b710bb60488d198ef1",
-      "lastChangedDate": "2026-12-07",
+      "itemCount": 6,
+      "contentHash": "119563b16af777c21f79a8051c80ce9c50a61eedfcb77949e15bc5d830c3d6be",
+      "lastChangedDate": "2026-12-09",
       "error": null
     },
     {
@@ -2186,9 +2041,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 677,
-      "contentHash": "b08063950a52b939f89c7dcd47ca8604073684bdab35cde25a845fca3d74b690",
-      "lastChangedDate": "2026-12-07",
+      "itemCount": 682,
+      "contentHash": "1eea637c33c56100042a9ab692bcdef54a496eac8124f4affba860774f809690",
+      "lastChangedDate": "2026-12-09",
       "error": null
     },
     {
@@ -2198,9 +2053,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/neuralink/jobs",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 76,
-      "contentHash": "bb57a0e41346151c2da7d5aa8acac65d6381cb90e6e9be470d431d0985fc1f03",
-      "lastChangedDate": "2026-12-07",
+      "itemCount": 77,
+      "contentHash": "798110aaea7848d73e8cf72f40c43bd2403ab3632daeb94215cec86106144e95",
+      "lastChangedDate": "2026-12-09",
       "error": null
     },
     {
@@ -2210,9 +2065,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/goatgroup/jobs",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 15,
-      "contentHash": "ff97169cb91a3c4735feaa9e9840c632c8e533b9705646f99c4dcad0795c31eb",
-      "lastChangedDate": "2026-12-07",
+      "itemCount": 12,
+      "contentHash": "216f0f1a419d131e79a687c8c95428e038adbed45f71295db680ad6de07484f2",
+      "lastChangedDate": "2026-12-09",
       "error": null
     },
     {
@@ -2223,8 +2078,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 13,
-      "contentHash": "4ce20c1203b83acc33fa08f83d51a7c1650952be659940790325043b0d0fc4b4",
-      "lastChangedDate": "2026-12-07",
+      "contentHash": "a8dd0e941a30fb442bc4888ecc17c80f4f88059c375da5f91a3a571c7ef8e0e4",
+      "lastChangedDate": "2026-12-09",
       "error": null
     },
     {
@@ -2235,8 +2090,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 10,
-      "contentHash": "72deb33c29f4c4a4ba81b43b3ed43d6d1e2dacd2db15971b1f90c28489bc324c",
-      "lastChangedDate": "2026-12-07",
+      "contentHash": "5619bfa5c9e3b2032aeb81ea6635b8085b5e1eec73aa5969528e2bda2221b4a6",
+      "lastChangedDate": "2026-12-09",
       "error": null
     },
     {
@@ -2259,8 +2114,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 0,
-      "contentHash": "0b01bf781919bfb20984c9ac41949757f8ac12bcd69a8378d0286f004d708292",
-      "lastChangedDate": "2026-12-07",
+      "contentHash": "2ab3f8c62619c53e0d2a88a740d55a894947319feaf4747c4c6b3e30fc48ae6f",
+      "lastChangedDate": "2026-12-09",
       "error": null
     },
     {
@@ -2271,8 +2126,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 0,
-      "contentHash": "110818c036beb61792436d3988d6187dc6383ed316afeb1acbf7d020f3f9a143",
-      "lastChangedDate": "2026-12-07",
+      "contentHash": "3b5fdac9d7459ff53636c31c262d2ace8bc41edfea51ca0b3a9fee023f90b6df",
+      "lastChangedDate": "2026-12-09",
       "error": null
     },
     {

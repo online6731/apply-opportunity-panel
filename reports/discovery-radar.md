@@ -1,12 +1,12 @@
 # Discovery radar
 
-Generated after a semantic change: **2026-12-07**  
+Generated after a semantic change: **2026-12-09**  
 **Unverified leads only.** A human must verify eligibility, deadline, funding, visa rules, fees and the real official application destination before adding anything to the main dashboard.
 
 ## Summary
 
-- Candidates: 64
-- Mohammad: 56
+- Candidates: 60
+- Mohammad: 52
 - Arzoo: 8
 - Source errors: 1
 - Existing opportunities excluded: 3
@@ -20,9 +20,7 @@ Generated after a semantic change: **2026-12-07**
 | آرزو | 21 | [News] European Network of Migrant Women: Art Curator Job (Remote, Belgium) | On the Move | textile (+7), craft (+7), materials (+4), creative (+3) | [official](https://www.migrantwomennetwork.org/2026/11/nawal-open-call-art-curator/) |
 | محمد | 19 | Research Scientist | Cantina | machine learning (+6), research scientist (+6), foundation model (+5), python (+2) | [official](https://jobs.ashbyhq.com/cantina/7053d1d4-a19b-44c6-9327-cc95cbedfb3b) |
 | محمد | 18 | ML Researcher (remote) | Fundamental | machine learning (+6), deep learning (+5), foundation model (+5), python (+2) | [official](https://jobs.ashbyhq.com/fundamental/b42fadd0-d460-4e9b-9185-90eebc2706d2) |
-| محمد | 18 | Research Internship (Winter 2027) | Cohere | machine learning (+6), deep learning (+5), computer vision (+5), python (+2) | [official](https://jobs.ashbyhq.com/cohere/73bd3e2b-6597-4124-b64b-1e5dbc32e785) |
 | محمد | 18 | ML Researcher | Fundamental | machine learning (+6), deep learning (+5), foundation model (+5), python (+2) | [official](https://jobs.ashbyhq.com/fundamental/d8a40a07-9a78-43dd-a93f-52148dc45b2c) |
-| آرزو | 17 | [News] Veneto Residency Centre: Artist Residency in Performing Arts 2027 (Italy) | On the Move | artist residency (+8), residency (+6), design (+3) | [official](https://onedrive.live.com/shared?id=/personal/f23bd800f236e02e/Documents/diana/residenze/INGLESE%202026%20call%20venere.pdf&amp;listurl=/personal/f23bd800f236e02e/Documents&amp;ithint=file%2Cpdf&amp;e=lJN2v4&amp;migratedtospo=true&amp;parent=/personal/f23bd800f236e02e/Documents/diana/residenze&amp;ga=1) |
 | آرزو | 17 | [News] Ukrainian Cultural Foundation/Cultural Vistas: Artistic Mobility for Ukrainian Arts Workers 2027 | On the Move | cultural heritage (+8), residency (+6), creative (+3) | [official](https://ucf.in.ua/en/news/mobilnist-eu) |
 | محمد | 16 | Research Scientist, Video Foundation Models | Cantina | research scientist (+6), deep learning (+5), foundation model (+5) | [official](https://jobs.ashbyhq.com/cantina/5411c47f-57d3-4e81-a9f6-71859adc15b6) |
 | محمد | 14 | Member of Technical Staff, Video Data & Model Evaluation | Cantina | machine learning (+6), research scientist (+6), python (+2) | [official](https://jobs.ashbyhq.com/cantina/152cf203-779e-46d0-9e64-60a64e5524ce) |
@@ -33,8 +31,6 @@ Generated after a semantic change: **2026-12-07**
 | محمد | 13 | Evaluations Team Lead | Fundamental | applied ai (+6), foundation model (+5), python (+2) | [official](https://jobs.ashbyhq.com/fundamental/f0e27c50-261a-42cb-9fe7-b3b2e9d6a2ce) |
 | محمد | 13 | Research Intern | Cantina | machine learning (+6), computer vision (+5), python (+2) | [official](https://jobs.ashbyhq.com/cantina/4af0a727-71de-4553-aaca-d86bca524c58) |
 | محمد | 13 | MLOps Engineer | Fundamental | machine learning (+6), foundation model (+5), python (+2) | [official](https://jobs.ashbyhq.com/fundamental/f66822a3-fd9f-438b-8532-e996e3932e3c) |
-| محمد | 13 | Solutions Architect | Fundamental | machine learning (+6), foundation model (+5), python (+2) | [official](https://jobs.ashbyhq.com/fundamental/e21c7ecb-7089-432f-ba81-8acd791490fd) |
-| محمد | 13 | Solutions Architect | Fundamental | machine learning (+6), foundation model (+5), python (+2) | [official](https://jobs.ashbyhq.com/fundamental/f9d1e809-a71d-404c-9d28-01b91916afe2) |
 | محمد | 13 | Senior Applied Research Engineer | Fundamental | research engineer (+6), foundation model (+5), python (+2) | [official](https://jobs.ashbyhq.com/fundamental/9e40b619-8257-4dd9-a9b4-02ccdfd3c6db) |
 | محمد | 13 | Member of Technical Staff, Multimodal AI | Cohere | machine learning (+6), deep learning (+5), python (+2) | [official](https://jobs.ashbyhq.com/cohere/443368a3-6276-4b90-9671-27fed40fd6d2) |
 | محمد | 12 | Senior Technical Program Manager | Fundamental | machine learning (+6), applied ai (+6) | [official](https://jobs.ashbyhq.com/fundamental/4026d498-640b-43c8-a1b1-c6bf5100290d) |
@@ -55,7 +51,9 @@ Generated after a semantic change: **2026-12-07**
 | محمد | 10 | Applied AI Engineer, Startups (Life Sciences) | Anthropic | applied ai (+6), life science (+4) | [official](https://job-boards.greenhouse.io/anthropic/jobs/5454650008) |
 | محمد | 10 | Applied AI Engineer, Beneficial Deployments, Life Sciences (Molecular Design) | Anthropic | applied ai (+6), life science (+4) | [official](https://job-boards.greenhouse.io/anthropic/jobs/5437172008) |
 | محمد | 10 | Business Development Representative | Cohere | machine learning (+6), healthcare (+4) | [official](https://jobs.ashbyhq.com/cohere/e824f0bd-72e6-4a9b-aecb-e604e3ca8ac2) |
-| محمد | 10 | Business Development Representative | Cohere | machine learning (+6), healthcare (+4) | [official](https://jobs.ashbyhq.com/cohere/dbe76343-a8ae-445c-b2f9-c5a304d54f6a) |
+| آرزو | 9 | [News] 5th Dancing Routes Komotini Festival (Greece) | On the Move | open call (+6), creative (+3) | [official](https://www.dancingrouteskomotini.gr/open-call/) |
+| آرزو | 9 | [News] Shotput/Cove Park: Sidekick Residency 2027 for Duos (UK) | On the Move | residency (+6), creative (+3) | [official](https://www.shotput.org/sidekick) |
+| محمد | 8 | Machine Learning Engineer | Cantina | machine learning (+6), python (+2) | [official](https://jobs.ashbyhq.com/cantina/f770b6c6-3781-4172-908e-32924531e5b3) |
 | محمد | 8 | Enterprise Account Executive, Pharma, Healthcare & Life Science | Anthropic | life science (+4), healthcare (+4) | [official](https://job-boards.greenhouse.io/anthropic/jobs/5497703008) |
 | محمد | 8 | Adoption Specialist - Infrastructure & Agentic | Cohere | applied ai (+6), python (+2) | [official](https://jobs.ashbyhq.com/cohere/dc881634-ca66-46e5-90ff-43ad83080de2) |
 | محمد | 8 | Enterprise Account Executive - Healthcare & Life Science | Anthropic | life science (+4), healthcare (+4) | [official](https://job-boards.greenhouse.io/anthropic/jobs/5470906008) |
@@ -63,12 +61,10 @@ Generated after a semantic change: **2026-12-07**
 | محمد | 8 | Senior Account Executive | Cohere | life science (+4), healthcare (+4) | [official](https://jobs.ashbyhq.com/cohere/bdcdc6d1-2379-40fe-bfb6-d61768043b37) |
 | محمد | 8 | Senior Account Executive | Cohere | life science (+4), healthcare (+4) | [official](https://jobs.ashbyhq.com/cohere/fd92000d-241c-4cf6-86b1-2d9ab796bcbf) |
 | محمد | 8 | Solutions Architect - Nordics | Cohere | applied ai (+6), python (+2) | [official](https://jobs.ashbyhq.com/cohere/a42976d7-0ae5-4892-b3ba-bf5510c6cecd) |
-| محمد | 8 | Machine Learning Intern/Co-op (Winter 2027) | Cohere | machine learning (+6), python (+2) | [official](https://jobs.ashbyhq.com/cohere/36d1f52f-8270-4652-adf5-5303a0ff341b) |
 | محمد | 8 | Senior Member of Technical Staff, Safety and Security for Agents | Cohere | machine learning (+6), python (+2) | [official](https://jobs.ashbyhq.com/cohere/1f7cc5e6-5f31-40d8-ad49-fe22c98a3ea4) |
 | محمد | 8 | Member of Technical Staff, Agent Code | Cohere | machine learning (+6), python (+2) | [official](https://jobs.ashbyhq.com/cohere/70a8dc77-ac84-4790-aff6-13b4dcd4554a) |
 | محمد | 8 | Member of Technical Staff, Pre-Training Data | Cohere | machine learning (+6), python (+2) | [official](https://jobs.ashbyhq.com/cohere/859e2e47-02fb-4afe-bb8a-e83bf4d8c265) |
 | محمد | 8 | Member of Technical Staff, Training Performance Engineer | Cohere | machine learning (+6), python (+2) | [official](https://jobs.ashbyhq.com/cohere/d42f5fd4-1ffc-45b9-957c-f09862db6af6) |
-| آرزو | 7 | [News] Professional Dance Education in Prison Contexts Training 2027 (Italy) | On the Move | model (+4), design (+3) | [official](https://alphaztl.com/in-side/) |
 | محمد | 7 | Software Engineer, ML Ops | Cohere | foundation model (+5), python (+2) | [official](https://jobs.ashbyhq.com/cohere/2a9a9b65-4f1b-4387-aa7f-d58c78e738c4) |
 | محمد | 7 | Software Engineer, ML Workload Platform | Cohere | foundation model (+5), python (+2) | [official](https://jobs.ashbyhq.com/cohere/8f60b8e2-55b9-4258-a4cc-813273161f97) |
 | محمد | 7 | Software Engineer, GPU Infrastructure | Cohere | foundation model (+5), python (+2) | [official](https://jobs.ashbyhq.com/cohere/735f26a3-9456-49e2-8f84-23804534cfe4) |
@@ -85,17 +81,17 @@ Generated after a semantic change: **2026-12-07**
 | Source | Kind | Status | Items | Last change | Error |
 |---|---|---|---:|---|---|
 | Mistral AI | ashby | error | 0 | 2026-12-03 | response exceeds 3500000 bytes |
-| Cohere | ashby | ok | 112 | 2026-12-07 | — |
-| Sona | ashby | ok | 14 | 2026-12-07 | — |
-| Fundamental | ashby | ok | 23 | 2026-12-03 | — |
-| Cantina | ashby | ok | 20 | 2026-12-07 | — |
-| Planday / Xero | ashby | ok | 8 | 2026-12-07 | — |
-| Anthropic | greenhouse | ok | 677 | 2026-12-07 | — |
-| Neuralink | greenhouse | ok | 76 | 2026-12-07 | — |
-| GOAT Group | greenhouse | ok | 15 | 2026-12-07 | — |
-| Stitch Fix | greenhouse | ok | 13 | 2026-12-07 | — |
-| On the Move | rss | ok | 10 | 2026-12-07 | — |
+| Cohere | ashby | ok | 110 | 2026-12-09 | — |
+| Sona | ashby | ok | 13 | 2026-12-09 | — |
+| Fundamental | ashby | ok | 21 | 2026-12-09 | — |
+| Cantina | ashby | ok | 21 | 2026-12-09 | — |
+| Planday / Xero | ashby | ok | 6 | 2026-12-09 | — |
+| Anthropic | greenhouse | ok | 682 | 2026-12-09 | — |
+| Neuralink | greenhouse | ok | 77 | 2026-12-09 | — |
+| GOAT Group | greenhouse | ok | 12 | 2026-12-09 | — |
+| Stitch Fix | greenhouse | ok | 13 | 2026-12-09 | — |
+| On the Move | rss | ok | 10 | 2026-12-09 | — |
 | LOEWE Craft Prize | watch | ok | 0 | 2026-10-16 | — |
-| EACEA Erasmus Mundus Catalogue | watch | ok | 0 | 2026-12-07 | — |
-| EURAXESS Jobs | watch | ok | 0 | 2026-12-07 | — |
+| EACEA Erasmus Mundus Catalogue | watch | ok | 0 | 2026-12-09 | — |
+| EURAXESS Jobs | watch | ok | 0 | 2026-12-09 | — |
 | Rijksakademie Open Calls | watch | ok | 0 | 2026-11-25 | — |
