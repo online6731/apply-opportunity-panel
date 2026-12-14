@@ -1,12 +1,12 @@
 {
-  "generatedDate": "2026-12-11",
+  "generatedDate": "2026-12-14",
   "schemaVersion": 1,
   "disclaimer": "Unverified discovery leads only; manual verification is required before application or promotion to the main dashboard.",
   "summary": {
-    "candidates": 56,
+    "candidates": 51,
     "mohammad": 51,
-    "arzoo": 5,
-    "sourceErrors": 1,
+    "arzoo": 0,
+    "sourceErrors": 2,
     "excludedExisting": 3
   },
   "profiles": {
@@ -63,46 +63,6 @@
       "sourceType": "job-board-api",
       "publishedAt": "2026-06-22T14:09:03.192+00:00",
       "discoveredDate": "2026-08-30",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "40ee8ba80f23945ed3f4",
-      "person": "arzoo",
-      "personLabel": "آرزو",
-      "score": 19,
-      "evidence": [
-        {
-          "keyword": "craft",
-          "weight": 7,
-          "field": "details"
-        },
-        {
-          "keyword": "residency",
-          "weight": 6,
-          "field": "title"
-        },
-        {
-          "keyword": "creative",
-          "weight": 3,
-          "field": "details"
-        },
-        {
-          "keyword": "design",
-          "weight": 3,
-          "field": "details"
-        }
-      ],
-      "title": "[News] Ren AiR 2027 Digital Residency (Online)",
-      "organization": "On the Move",
-      "location": "",
-      "url": "https://www.ren.global/air",
-      "applyUrl": "https://www.ren.global/air",
-      "discoveryUrl": "https://on-the-move.org/news/ren-air-2027-digital-residency-online",
-      "sourceId": "on-the-move-rss",
-      "sourceLabel": "On the Move",
-      "sourceType": "curated-rss",
-      "publishedAt": "Thu, 10 Dec 2026 04:00:00 +0000",
-      "discoveredDate": "2026-12-11",
       "status": "unverified-lead"
     },
     {
@@ -226,41 +186,6 @@
       "status": "unverified-lead"
     },
     {
-      "candidateId": "ba9f1471ce8b135ec4c1",
-      "person": "arzoo",
-      "personLabel": "آرزو",
-      "score": 16,
-      "evidence": [
-        {
-          "keyword": "cultural heritage",
-          "weight": 8,
-          "field": "details"
-        },
-        {
-          "keyword": "sustainable",
-          "weight": 5,
-          "field": "details"
-        },
-        {
-          "keyword": "creative",
-          "weight": 3,
-          "field": "details"
-        }
-      ],
-      "title": "[News] EUNIC: European Spaces of Culture Worldwide International Cultural Relations Projects",
-      "organization": "On the Move",
-      "location": "",
-      "url": "https://europeanspacesofculture.eu/news/european-spaces-of-culture-2027",
-      "applyUrl": "https://europeanspacesofculture.eu/news/european-spaces-of-culture-2027",
-      "discoveryUrl": "https://on-the-move.org/news/eunic-european-spaces-culture-worldwide-international-cultural-relations-projects",
-      "sourceId": "on-the-move-rss",
-      "sourceLabel": "On the Move",
-      "sourceType": "curated-rss",
-      "publishedAt": "Fri, 11 Dec 2026 04:15:00 +0000",
-      "discoveredDate": "2026-12-11",
-      "status": "unverified-lead"
-    },
-    {
       "candidateId": "9a35e3b5e60fe8f884dd",
       "person": "mohammad",
       "personLabel": "محمد",
@@ -293,36 +218,6 @@
       "sourceType": "job-board-api",
       "publishedAt": "2026-06-18T18:30:08.048+00:00",
       "discoveredDate": "2026-09-11",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "3cea7004516bfdd605d3",
-      "person": "arzoo",
-      "personLabel": "آرزو",
-      "score": 14,
-      "evidence": [
-        {
-          "keyword": "cultural heritage",
-          "weight": 8,
-          "field": "details"
-        },
-        {
-          "keyword": "residency",
-          "weight": 6,
-          "field": "details"
-        }
-      ],
-      "title": "[News] Villa Karo: Peer Mentoring in Music and Visual Art (Benin)",
-      "organization": "On the Move",
-      "location": "",
-      "url": "https://apply.villakaro.org/apply/pm-sv",
-      "applyUrl": "https://apply.villakaro.org/apply/pm-sv",
-      "discoveryUrl": "https://on-the-move.org/news/villa-karo-peer-mentoring-music-and-visual-art-benin",
-      "sourceId": "on-the-move-rss",
-      "sourceLabel": "On the Move",
-      "sourceType": "curated-rss",
-      "publishedAt": "Fri, 11 Dec 2026 04:30:00 +0000",
-      "discoveredDate": "2026-12-11",
       "status": "unverified-lead"
     },
     {
@@ -606,41 +501,6 @@
       "status": "unverified-lead"
     },
     {
-      "candidateId": "475f49ca716ed0135e3e",
-      "person": "mohammad",
-      "personLabel": "محمد",
-      "score": 12,
-      "evidence": [
-        {
-          "keyword": "applied ai",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "healthcare",
-          "weight": 4,
-          "field": "details"
-        },
-        {
-          "keyword": "python",
-          "weight": 2,
-          "field": "details"
-        }
-      ],
-      "title": "Forward Deployed Engineer, Agentic Platform",
-      "organization": "Cohere",
-      "location": "San Francisco",
-      "url": "https://jobs.ashbyhq.com/cohere/1fa01a03-9253-4f62-8f10-0fe368b38cb9",
-      "applyUrl": "https://jobs.ashbyhq.com/cohere/1fa01a03-9253-4f62-8f10-0fe368b38cb9/application",
-      "discoveryUrl": null,
-      "sourceId": "ashby-cohere",
-      "sourceLabel": "Cohere",
-      "sourceType": "job-board-api",
-      "publishedAt": "2026-12-11T17:01:52.500+00:00",
-      "discoveredDate": "2026-12-11",
-      "status": "unverified-lead"
-    },
-    {
       "candidateId": "de61b9af1c6b1ef73e52",
       "person": "mohammad",
       "personLabel": "محمد",
@@ -876,6 +736,36 @@
       "status": "unverified-lead"
     },
     {
+      "candidateId": "465692b07d00066453d7",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 11,
+      "evidence": [
+        {
+          "keyword": "applied ai",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "foundation model",
+          "weight": 5,
+          "field": "details"
+        }
+      ],
+      "title": "Product Marketing Manager",
+      "organization": "Fundamental",
+      "location": "Europe",
+      "url": "https://jobs.ashbyhq.com/fundamental/9eadafed-0ea4-4c70-acc4-6a660e660363",
+      "applyUrl": "https://jobs.ashbyhq.com/fundamental/9eadafed-0ea4-4c70-acc4-6a660e660363/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-fundamental",
+      "sourceLabel": "Fundamental",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-12-14T12:05:59.250+00:00",
+      "discoveredDate": "2026-12-14",
+      "status": "unverified-lead"
+    },
+    {
       "candidateId": "ece3a7fb22f1c507eced",
       "person": "mohammad",
       "personLabel": "محمد",
@@ -993,36 +883,6 @@
       "sourceType": "job-board-api",
       "publishedAt": "2026-06-16T12:16:27.535+00:00",
       "discoveredDate": "2026-08-30",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "bd44f6ff95916fb94edf",
-      "person": "arzoo",
-      "personLabel": "آرزو",
-      "score": 10,
-      "evidence": [
-        {
-          "keyword": "open call",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "materials",
-          "weight": 4,
-          "field": "details"
-        }
-      ],
-      "title": "[News] Prince Claus Seed Awards for Emerging Artists and Cultural Practitioners 2027",
-      "organization": "On the Move",
-      "location": "",
-      "url": "https://princeclausfund.nl/awards-and-programmes/seed-award/2027-call-for-applications",
-      "applyUrl": "https://princeclausfund.nl/awards-and-programmes/seed-award/2027-call-for-applications",
-      "discoveryUrl": "https://on-the-move.org/news/prince-claus-seed-awards-emerging-artists-and-cultural-practitioners-2027",
-      "sourceId": "on-the-move-rss",
-      "sourceLabel": "On the Move",
-      "sourceType": "curated-rss",
-      "publishedAt": "Fri, 11 Dec 2026 11:15:19 +0000",
-      "discoveredDate": "2026-12-11",
       "status": "unverified-lead"
     },
     {
@@ -1789,36 +1649,6 @@
       "publishedAt": "2025-01-31T20:16:41-05:00",
       "discoveredDate": "2026-12-11",
       "status": "unverified-lead"
-    },
-    {
-      "candidateId": "39fbe30e960831d29782",
-      "person": "arzoo",
-      "personLabel": "آرزو",
-      "score": 6,
-      "evidence": [
-        {
-          "keyword": "creative",
-          "weight": 3,
-          "field": "details"
-        },
-        {
-          "keyword": "design",
-          "weight": 3,
-          "field": "details"
-        }
-      ],
-      "title": "[News] EIT Culture & Creativity: Resilience Roadmaps Funding for Pilot Projects with Communities",
-      "organization": "On the Move",
-      "location": "",
-      "url": "https://eit-culture-creativity.eu/your-opportunities/calls-funding/resilience-roadmaps",
-      "applyUrl": "https://eit-culture-creativity.eu/your-opportunities/calls-funding/resilience-roadmaps",
-      "discoveryUrl": "https://on-the-move.org/news/eit-culture-creativity-resilience-roadmaps-funding-pilot-projects-communities",
-      "sourceId": "on-the-move-rss",
-      "sourceLabel": "On the Move",
-      "sourceType": "curated-rss",
-      "publishedAt": "Fri, 11 Dec 2026 04:00:00 +0000",
-      "discoveredDate": "2026-12-11",
-      "status": "unverified-lead"
     }
   ],
   "sources": [
@@ -1842,8 +1672,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 114,
-      "contentHash": "e7175ec3261c1fa8d4601850720a29a07bbea457b373a70e9f1f0275750a72ca",
-      "lastChangedDate": "2026-12-11",
+      "contentHash": "1aa371673d60d1a1c7272126962c8d560e0581294e9bd5070665d7923f46e455",
+      "lastChangedDate": "2026-12-14",
       "error": null
     },
     {
@@ -1853,9 +1683,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/sona",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 13,
-      "contentHash": "b93a0605761c7daff16638f7e1fc99231390a1d0b6fbf6274751f99e7514ec96",
-      "lastChangedDate": "2026-12-11",
+      "itemCount": 12,
+      "contentHash": "e177521f549f523aa6ee5a62db85f625e9d210549514ecd9da0db0500dc8e347",
+      "lastChangedDate": "2026-12-14",
       "error": null
     },
     {
@@ -1865,9 +1695,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/fundamental",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 19,
-      "contentHash": "3d24d5fdb80f86cb4d717d9e3f764dac94ade17966bd931491ebde1bb0a7ca5f",
-      "lastChangedDate": "2026-12-11",
+      "itemCount": 20,
+      "contentHash": "93ecc26143c18aad588a08a4e9651087306ab1005fb3205f5c69d8794cfeb14c",
+      "lastChangedDate": "2026-12-14",
       "error": null
     },
     {
@@ -1901,9 +1731,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 714,
-      "contentHash": "87c1bfc44e75812e4a98b687d96b334c9a56cd9cf4681c8f4ba66894ae5730f5",
-      "lastChangedDate": "2026-12-11",
+      "itemCount": 716,
+      "contentHash": "c9ee20fa6f12de98f5a42a67a60d58c6bea6c461cf3b057da97144428373c80b",
+      "lastChangedDate": "2026-12-14",
       "error": null
     },
     {
@@ -1913,9 +1743,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/neuralink/jobs",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 79,
-      "contentHash": "3f5545abb9e76e5495f854314175d54705f1240afc2102aeafb21cf6b8afdaf0",
-      "lastChangedDate": "2026-12-11",
+      "itemCount": 81,
+      "contentHash": "3064c06d6c114a97ec715deaa28e04e99560b7cbbae7e4bf9ba73a037f262861",
+      "lastChangedDate": "2026-12-14",
       "error": null
     },
     {
@@ -1926,8 +1756,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 10,
-      "contentHash": "1b7ebd74bf17adc2ab4cc70fd950616ab5677e356d5539fa00141e8400f38802",
-      "lastChangedDate": "2026-12-11",
+      "contentHash": "df2b79029c0246e614c2ef86360ecf1df2b09c912d4676a298940a6c150a6fdb",
+      "lastChangedDate": "2026-12-14",
       "error": null
     },
     {
@@ -1938,8 +1768,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 12,
-      "contentHash": "19c16afc1fa6d737117a6ee10dbb447a6dd7ec7efd84240070d8e1c353566014",
-      "lastChangedDate": "2026-12-11",
+      "contentHash": "c776cd9a76533dbe703b3f6ff3e32210dcb7fe0c2ae4915a9d14d80927c4cc30",
+      "lastChangedDate": "2026-12-14",
       "error": null
     },
     {
@@ -1947,12 +1777,12 @@
       "label": "On the Move",
       "kind": "rss",
       "url": "https://on-the-move.org/feed",
-      "status": "ok",
-      "httpStatus": 200,
-      "itemCount": 10,
+      "status": "error",
+      "httpStatus": null,
+      "itemCount": 0,
       "contentHash": "3e799802ddc106d80ca1d126b37ab3ba44455aa578359f333d044e73454e25d1",
       "lastChangedDate": "2026-12-11",
-      "error": null
+      "error": "HTTP 403"
     },
     {
       "id": "watch-loewe-craft",
@@ -1986,8 +1816,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 0,
-      "contentHash": "846bb1e4fa6b053751e8125e4fb087e79bfdd07a8c459725e1e890622edc7bda",
-      "lastChangedDate": "2026-12-11",
+      "contentHash": "4ba9eee9d1430ce4f8063647ab17ea9836f7a6af7525fa531185cb23488790cc",
+      "lastChangedDate": "2026-12-14",
       "error": null
     },
     {
