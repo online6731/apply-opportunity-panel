@@ -1,12 +1,12 @@
 {
-  "generatedDate": "2026-12-14",
+  "generatedDate": "2026-12-16",
   "schemaVersion": 1,
   "disclaimer": "Unverified discovery leads only; manual verification is required before application or promotion to the main dashboard.",
   "summary": {
-    "candidates": 51,
-    "mohammad": 51,
-    "arzoo": 0,
-    "sourceErrors": 2,
+    "candidates": 67,
+    "mohammad": 58,
+    "arzoo": 9,
+    "sourceErrors": 1,
     "excludedExisting": 3
   },
   "profiles": {
@@ -20,6 +20,136 @@
     }
   },
   "candidates": [
+    {
+      "candidateId": "a0ccd13d32dce9022f8e",
+      "person": "arzoo",
+      "personLabel": "آرزو",
+      "score": 23,
+      "evidence": [
+        {
+          "keyword": "artist residency",
+          "weight": 8,
+          "field": "details"
+        },
+        {
+          "keyword": "open call",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "residency",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "creative",
+          "weight": 3,
+          "field": "details"
+        }
+      ],
+      "title": "[News] European Alliance of Academies: Re:Create Europe Residencies 2027 ‘Recovery from War and Aggression’ (Bulgaria, Poland)",
+      "organization": "On the Move",
+      "location": "",
+      "url": "https://allianceofacademies.eu/open-calls/",
+      "applyUrl": "https://allianceofacademies.eu/open-calls/",
+      "discoveryUrl": "https://on-the-move.org/news/european-alliance-academies-recreate-europe-residencies-2027-recovery-war-and-aggression",
+      "sourceId": "on-the-move-rss",
+      "sourceLabel": "On the Move",
+      "sourceType": "curated-rss",
+      "publishedAt": "Wed, 16 Dec 2026 04:00:00 +0000",
+      "discoveredDate": "2026-12-16",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "98b95b72a4fa1fb77d35",
+      "person": "arzoo",
+      "personLabel": "آرزو",
+      "score": 23,
+      "evidence": [
+        {
+          "keyword": "open call",
+          "weight": 6,
+          "field": "title"
+        },
+        {
+          "keyword": "sustainable",
+          "weight": 5,
+          "field": "details"
+        },
+        {
+          "keyword": "sustainability",
+          "weight": 5,
+          "field": "details"
+        },
+        {
+          "keyword": "model",
+          "weight": 4,
+          "field": "details"
+        },
+        {
+          "keyword": "creative",
+          "weight": 3,
+          "field": "details"
+        }
+      ],
+      "title": "[News] GreenBeat Nexus: Supporting the Green Transition of the European Music Sector Open Call #1",
+      "organization": "On the Move",
+      "location": "",
+      "url": "https://greenbeatnexus.eu/open-call/#opencall",
+      "applyUrl": "https://greenbeatnexus.eu/open-call/#opencall",
+      "discoveryUrl": "https://on-the-move.org/news/greenbeat-nexus-supporting-green-transition-european-music-sector-open-call-1",
+      "sourceId": "on-the-move-rss",
+      "sourceLabel": "On the Move",
+      "sourceType": "curated-rss",
+      "publishedAt": "Tue, 15 Dec 2026 12:19:07 +0000",
+      "discoveredDate": "2026-12-16",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "d24bbb66d3ab88182c7f",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 23,
+      "evidence": [
+        {
+          "keyword": "machine learning",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "research scientist",
+          "weight": 6,
+          "field": "title"
+        },
+        {
+          "keyword": "foundation model",
+          "weight": 5,
+          "field": "details"
+        },
+        {
+          "keyword": "healthcare",
+          "weight": 4,
+          "field": "details"
+        },
+        {
+          "keyword": "python",
+          "weight": 2,
+          "field": "details"
+        }
+      ],
+      "title": "Research Scientist",
+      "organization": "Cantina",
+      "location": "Singapore",
+      "url": "https://jobs.ashbyhq.com/cantina/7053d1d4-a19b-44c6-9327-cc95cbedfb3b",
+      "applyUrl": "https://jobs.ashbyhq.com/cantina/7053d1d4-a19b-44c6-9327-cc95cbedfb3b/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-cantina",
+      "sourceLabel": "Cantina",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-10-22T06:52:45.306+00:00",
+      "discoveredDate": "2026-08-30",
+      "status": "unverified-lead"
+    },
     {
       "candidateId": "452371c0ef49b55098e8",
       "person": "mohammad",
@@ -66,10 +196,10 @@
       "status": "unverified-lead"
     },
     {
-      "candidateId": "d24bbb66d3ab88182c7f",
+      "candidateId": "7348b708769604671580",
       "person": "mohammad",
       "personLabel": "محمد",
-      "score": 19,
+      "score": 18,
       "evidence": [
         {
           "keyword": "machine learning",
@@ -79,11 +209,11 @@
         {
           "keyword": "research scientist",
           "weight": 6,
-          "field": "title"
+          "field": "details"
         },
         {
-          "keyword": "foundation model",
-          "weight": 5,
+          "keyword": "healthcare",
+          "weight": 4,
           "field": "details"
         },
         {
@@ -92,17 +222,17 @@
           "field": "details"
         }
       ],
-      "title": "Research Scientist",
+      "title": "Member of Technical Staff, Video Data & Model Evaluation",
       "organization": "Cantina",
       "location": "Singapore",
-      "url": "https://jobs.ashbyhq.com/cantina/7053d1d4-a19b-44c6-9327-cc95cbedfb3b",
-      "applyUrl": "https://jobs.ashbyhq.com/cantina/7053d1d4-a19b-44c6-9327-cc95cbedfb3b/application",
+      "url": "https://jobs.ashbyhq.com/cantina/152cf203-779e-46d0-9e64-60a64e5524ce",
+      "applyUrl": "https://jobs.ashbyhq.com/cantina/152cf203-779e-46d0-9e64-60a64e5524ce/application",
       "discoveryUrl": null,
       "sourceId": "ashby-cantina",
       "sourceLabel": "Cantina",
       "sourceType": "job-board-api",
-      "publishedAt": "2026-10-22T06:52:45.306+00:00",
-      "discoveredDate": "2026-08-30",
+      "publishedAt": "2026-10-22T06:50:42.288+00:00",
+      "discoveredDate": "2026-10-23",
       "status": "unverified-lead"
     },
     {
@@ -221,38 +351,43 @@
       "status": "unverified-lead"
     },
     {
-      "candidateId": "7348b708769604671580",
-      "person": "mohammad",
-      "personLabel": "محمد",
+      "candidateId": "bf1a254da6b27eb2fc51",
+      "person": "arzoo",
+      "personLabel": "آرزو",
       "score": 14,
       "evidence": [
         {
-          "keyword": "machine learning",
-          "weight": 6,
+          "keyword": "materials",
+          "weight": 4,
           "field": "details"
         },
         {
-          "keyword": "research scientist",
-          "weight": 6,
+          "keyword": "model",
+          "weight": 4,
           "field": "details"
         },
         {
-          "keyword": "python",
-          "weight": 2,
+          "keyword": "creative",
+          "weight": 3,
+          "field": "details"
+        },
+        {
+          "keyword": "design",
+          "weight": 3,
           "field": "details"
         }
       ],
-      "title": "Member of Technical Staff, Video Data & Model Evaluation",
-      "organization": "Cantina",
-      "location": "Singapore",
-      "url": "https://jobs.ashbyhq.com/cantina/152cf203-779e-46d0-9e64-60a64e5524ce",
-      "applyUrl": "https://jobs.ashbyhq.com/cantina/152cf203-779e-46d0-9e64-60a64e5524ce/application",
-      "discoveryUrl": null,
-      "sourceId": "ashby-cantina",
-      "sourceLabel": "Cantina",
-      "sourceType": "job-board-api",
-      "publishedAt": "2026-10-22T06:50:42.288+00:00",
-      "discoveredDate": "2026-10-23",
+      "title": "[News] St. Regis Venice/Artelier: Pop-up Installation during the Venice Architecture Biennale 2027 (Italy)",
+      "organization": "On the Move",
+      "location": "",
+      "url": "https://www.artelier.com/st-regis-open-call",
+      "applyUrl": "https://www.artelier.com/st-regis-open-call",
+      "discoveryUrl": "https://on-the-move.org/news/st-regis-veniceartelier-pop-installation-during-venice-architecture-biennale-2027-italy",
+      "sourceId": "on-the-move-rss",
+      "sourceLabel": "On the Move",
+      "sourceType": "curated-rss",
+      "publishedAt": "Tue, 15 Dec 2026 04:15:00 +0000",
+      "discoveredDate": "2026-12-16",
       "status": "unverified-lead"
     },
     {
@@ -498,6 +633,76 @@
       "sourceType": "job-board-api",
       "publishedAt": "2024-12-03T14:25:43.571+00:00",
       "discoveredDate": "2026-08-30",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "475f49ca716ed0135e3e",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 12,
+      "evidence": [
+        {
+          "keyword": "applied ai",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "healthcare",
+          "weight": 4,
+          "field": "details"
+        },
+        {
+          "keyword": "python",
+          "weight": 2,
+          "field": "details"
+        }
+      ],
+      "title": "Forward Deployed Engineer, Agentic Platform",
+      "organization": "Cohere",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/cohere/1fa01a03-9253-4f62-8f10-0fe368b38cb9",
+      "applyUrl": "https://jobs.ashbyhq.com/cohere/1fa01a03-9253-4f62-8f10-0fe368b38cb9/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-cohere",
+      "sourceLabel": "Cohere",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-12-15T21:48:45.875+00:00",
+      "discoveredDate": "2026-12-16",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "d78508171495f2b0aef3",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 12,
+      "evidence": [
+        {
+          "keyword": "machine learning",
+          "weight": 6,
+          "field": "title"
+        },
+        {
+          "keyword": "healthcare",
+          "weight": 4,
+          "field": "details"
+        },
+        {
+          "keyword": "python",
+          "weight": 2,
+          "field": "details"
+        }
+      ],
+      "title": "Machine Learning Engineer",
+      "organization": "Cantina",
+      "location": "Singapore",
+      "url": "https://jobs.ashbyhq.com/cantina/f770b6c6-3781-4172-908e-32924531e5b3",
+      "applyUrl": "https://jobs.ashbyhq.com/cantina/f770b6c6-3781-4172-908e-32924531e5b3/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-cantina",
+      "sourceLabel": "Cantina",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-12-08T00:10:06.594+00:00",
+      "discoveredDate": "2026-12-09",
       "status": "unverified-lead"
     },
     {
@@ -886,6 +1091,66 @@
       "status": "unverified-lead"
     },
     {
+      "candidateId": "bd44f6ff95916fb94edf",
+      "person": "arzoo",
+      "personLabel": "آرزو",
+      "score": 10,
+      "evidence": [
+        {
+          "keyword": "open call",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "materials",
+          "weight": 4,
+          "field": "details"
+        }
+      ],
+      "title": "[News] Prince Claus Seed Awards for Emerging Artists and Cultural Practitioners 2027",
+      "organization": "On the Move",
+      "location": "",
+      "url": "https://princeclausfund.nl/awards-and-programmes/seed-award/2027-call-for-applications",
+      "applyUrl": "https://princeclausfund.nl/awards-and-programmes/seed-award/2027-call-for-applications",
+      "discoveryUrl": "https://on-the-move.org/news/prince-claus-seed-awards-emerging-artists-and-cultural-practitioners-2027",
+      "sourceId": "on-the-move-rss",
+      "sourceLabel": "On the Move",
+      "sourceType": "curated-rss",
+      "publishedAt": "Fri, 11 Dec 2026 11:15:19 +0000",
+      "discoveredDate": "2026-12-16",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "23a6dda4994859ca8870",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 10,
+      "evidence": [
+        {
+          "keyword": "machine learning",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "healthcare",
+          "weight": 4,
+          "field": "details"
+        }
+      ],
+      "title": "Business Development Representative Japan",
+      "organization": "Cohere",
+      "location": "Japan",
+      "url": "https://jobs.ashbyhq.com/cohere/7494b3e3-eaee-444c-9775-11fa402b0e48",
+      "applyUrl": "https://jobs.ashbyhq.com/cohere/7494b3e3-eaee-444c-9775-11fa402b0e48/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-cohere",
+      "sourceLabel": "Cohere",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-12-15T13:58:37.692+00:00",
+      "discoveredDate": "2026-12-16",
+      "status": "unverified-lead"
+    },
+    {
       "candidateId": "f7802463aa80d2642293",
       "person": "mohammad",
       "personLabel": "محمد",
@@ -976,6 +1241,66 @@
       "status": "unverified-lead"
     },
     {
+      "candidateId": "e8ad8f8ae0cc200c6432",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 10,
+      "evidence": [
+        {
+          "keyword": "machine learning",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "healthcare",
+          "weight": 4,
+          "field": "details"
+        }
+      ],
+      "title": "Visual Data Curation Specialist",
+      "organization": "Cantina",
+      "location": "Singapore",
+      "url": "https://jobs.ashbyhq.com/cantina/3dfcb55d-dec9-482f-ae03-e4a264606761",
+      "applyUrl": "https://jobs.ashbyhq.com/cantina/3dfcb55d-dec9-482f-ae03-e4a264606761/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-cantina",
+      "sourceLabel": "Cantina",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-10-22T06:46:41.391+00:00",
+      "discoveredDate": "2026-12-16",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "97cc3262d7765dcee1a7",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 10,
+      "evidence": [
+        {
+          "keyword": "research scientist",
+          "weight": 6,
+          "field": "title"
+        },
+        {
+          "keyword": "healthcare",
+          "weight": 4,
+          "field": "details"
+        }
+      ],
+      "title": "Research Scientist, Real-Time Video Generation",
+      "organization": "Cantina",
+      "location": "Europe",
+      "url": "https://jobs.ashbyhq.com/cantina/20449e9f-3b1b-4f35-8d05-756b11e6c191",
+      "applyUrl": "https://jobs.ashbyhq.com/cantina/20449e9f-3b1b-4f35-8d05-756b11e6c191/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-cantina",
+      "sourceLabel": "Cantina",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-10-13T16:06:20.653+00:00",
+      "discoveredDate": "2026-12-16",
+      "status": "unverified-lead"
+    },
+    {
       "candidateId": "a3a3b15e3fe78e6c5daf",
       "person": "mohammad",
       "personLabel": "محمد",
@@ -1006,7 +1331,7 @@
       "status": "unverified-lead"
     },
     {
-      "candidateId": "7e5ba21c3bc1f7e7121b",
+      "candidateId": "8de8a32783b5a853961f",
       "person": "mohammad",
       "personLabel": "محمد",
       "score": 10,
@@ -1014,6 +1339,186 @@
         {
           "keyword": "machine learning",
           "weight": 6,
+          "field": "title"
+        },
+        {
+          "keyword": "healthcare",
+          "weight": 4,
+          "field": "details"
+        }
+      ],
+      "title": "Machine Learning Engineer, Voice Conversion",
+      "organization": "Cantina",
+      "location": "Europe",
+      "url": "https://jobs.ashbyhq.com/cantina/395712e5-eff6-4b04-aaec-00fbd819547c",
+      "applyUrl": "https://jobs.ashbyhq.com/cantina/395712e5-eff6-4b04-aaec-00fbd819547c/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-cantina",
+      "sourceLabel": "Cantina",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-08-04T23:27:48.136+00:00",
+      "discoveredDate": "2026-12-16",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "55e1f6b8de1923b32145",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 10,
+      "evidence": [
+        {
+          "keyword": "machine learning",
+          "weight": 6,
+          "field": "title"
+        },
+        {
+          "keyword": "healthcare",
+          "weight": 4,
+          "field": "details"
+        }
+      ],
+      "title": "Machine Learning Engineer, TTS",
+      "organization": "Cantina",
+      "location": "Europe",
+      "url": "https://jobs.ashbyhq.com/cantina/d25a9497-c9e8-4f2e-84fd-087b46a49957",
+      "applyUrl": "https://jobs.ashbyhq.com/cantina/d25a9497-c9e8-4f2e-84fd-087b46a49957/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-cantina",
+      "sourceLabel": "Cantina",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-04-29T23:19:06.954+00:00",
+      "discoveredDate": "2026-12-16",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "1fe1ca87e805503a0b67",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 10,
+      "evidence": [
+        {
+          "keyword": "machine learning",
+          "weight": 6,
+          "field": "title"
+        },
+        {
+          "keyword": "healthcare",
+          "weight": 4,
+          "field": "details"
+        }
+      ],
+      "title": "Machine Learning Engineer, Core Evaluations",
+      "organization": "Cantina",
+      "location": "Europe",
+      "url": "https://jobs.ashbyhq.com/cantina/7be9f110-9fc9-47ff-84e8-d3869ff76f73",
+      "applyUrl": "https://jobs.ashbyhq.com/cantina/7be9f110-9fc9-47ff-84e8-d3869ff76f73/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-cantina",
+      "sourceLabel": "Cantina",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-04-29T15:47:28.750+00:00",
+      "discoveredDate": "2026-12-16",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "ff35004639d6006f0dd4",
+      "person": "arzoo",
+      "personLabel": "آرزو",
+      "score": 9,
+      "evidence": [
+        {
+          "keyword": "open call",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "design",
+          "weight": 3,
+          "field": "details"
+        }
+      ],
+      "title": "[News] Rencontres Audiovisuelles: Video Mapping Awards 2027 (France)",
+      "organization": "On the Move",
+      "location": "",
+      "url": "https://videomappingfestival.com/en/video-mapping-festival-2027-call-for-entries/",
+      "applyUrl": "https://videomappingfestival.com/en/video-mapping-festival-2027-call-for-entries/",
+      "discoveryUrl": "https://on-the-move.org/news/rencontres-audiovisuelles-video-mapping-awards-2027-france",
+      "sourceId": "on-the-move-rss",
+      "sourceLabel": "On the Move",
+      "sourceType": "curated-rss",
+      "publishedAt": "Tue, 15 Dec 2026 04:00:00 +0000",
+      "discoveredDate": "2026-12-16",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "e915d0223e19dfda1796",
+      "person": "arzoo",
+      "personLabel": "آرزو",
+      "score": 9,
+      "evidence": [
+        {
+          "keyword": "residency",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "creative",
+          "weight": 3,
+          "field": "details"
+        }
+      ],
+      "title": "[News] Yves Klein Foundation: Research Grant 2027 (Switzerland)",
+      "organization": "On the Move",
+      "location": "",
+      "url": "https://www.yvesklein.com/en/fondation/",
+      "applyUrl": "https://www.yvesklein.com/en/fondation/",
+      "discoveryUrl": "https://on-the-move.org/news/yves-klein-foundation-research-grant-2027-switzerland",
+      "sourceId": "on-the-move-rss",
+      "sourceLabel": "On the Move",
+      "sourceType": "curated-rss",
+      "publishedAt": "Mon, 14 Dec 2026 11:14:44 +0000",
+      "discoveredDate": "2026-12-16",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "7a9248017b1c87a5e25c",
+      "person": "arzoo",
+      "personLabel": "آرزو",
+      "score": 9,
+      "evidence": [
+        {
+          "keyword": "residency",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "creative",
+          "weight": 3,
+          "field": "details"
+        }
+      ],
+      "title": "[News] TEJA: 2027 Emergency Residencies Programme for Visual Artists and Cultural Practitioners living in Palestine (Spain)",
+      "organization": "On the Move",
+      "location": "",
+      "url": "https://redteja.org/en/open-calls/",
+      "applyUrl": "https://redteja.org/en/open-calls/",
+      "discoveryUrl": "https://on-the-move.org/news/teja-2027-emergency-residencies-programme-visual-artists-and-cultural-practitioners-living",
+      "sourceId": "on-the-move-rss",
+      "sourceLabel": "On the Move",
+      "sourceType": "curated-rss",
+      "publishedAt": "Mon, 14 Dec 2026 04:15:00 +0000",
+      "discoveredDate": "2026-12-16",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "345e343d8e64f43cb0ed",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 8,
+      "evidence": [
+        {
+          "keyword": "life science",
+          "weight": 4,
           "field": "details"
         },
         {
@@ -1022,47 +1527,17 @@
           "field": "details"
         }
       ],
-      "title": "Business Development Representative",
+      "title": "Senior Account Executive - Benelux",
       "organization": "Cohere",
-      "location": "Toronto",
-      "url": "https://jobs.ashbyhq.com/cohere/e824f0bd-72e6-4a9b-aecb-e604e3ca8ac2",
-      "applyUrl": "https://jobs.ashbyhq.com/cohere/e824f0bd-72e6-4a9b-aecb-e604e3ca8ac2/application",
+      "location": "Netherlands",
+      "url": "https://jobs.ashbyhq.com/cohere/f9316921-8507-45c8-bdb4-c46bf8833154",
+      "applyUrl": "https://jobs.ashbyhq.com/cohere/f9316921-8507-45c8-bdb4-c46bf8833154/application",
       "discoveryUrl": null,
       "sourceId": "ashby-cohere",
       "sourceLabel": "Cohere",
       "sourceType": "job-board-api",
-      "publishedAt": "2026-09-02T13:46:47.656+00:00",
-      "discoveredDate": "2026-12-04",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "d78508171495f2b0aef3",
-      "person": "mohammad",
-      "personLabel": "محمد",
-      "score": 8,
-      "evidence": [
-        {
-          "keyword": "machine learning",
-          "weight": 6,
-          "field": "title"
-        },
-        {
-          "keyword": "python",
-          "weight": 2,
-          "field": "details"
-        }
-      ],
-      "title": "Machine Learning Engineer",
-      "organization": "Cantina",
-      "location": "Singapore",
-      "url": "https://jobs.ashbyhq.com/cantina/f770b6c6-3781-4172-908e-32924531e5b3",
-      "applyUrl": "https://jobs.ashbyhq.com/cantina/f770b6c6-3781-4172-908e-32924531e5b3/application",
-      "discoveryUrl": null,
-      "sourceId": "ashby-cantina",
-      "sourceLabel": "Cantina",
-      "sourceType": "job-board-api",
-      "publishedAt": "2026-12-08T00:10:06.594+00:00",
-      "discoveredDate": "2026-12-09",
+      "publishedAt": "2026-12-15T16:41:43.859+00:00",
+      "discoveredDate": "2026-12-16",
       "status": "unverified-lead"
     },
     {
@@ -1366,6 +1841,36 @@
       "status": "unverified-lead"
     },
     {
+      "candidateId": "7fcdbbdf46d534539b00",
+      "person": "arzoo",
+      "personLabel": "آرزو",
+      "score": 7,
+      "evidence": [
+        {
+          "keyword": "materials",
+          "weight": 4,
+          "field": "details"
+        },
+        {
+          "keyword": "design",
+          "weight": 3,
+          "field": "details"
+        }
+      ],
+      "title": "[News] Olbrich Botanical Gardens: 2027 GLEAM Light-based Installations (USA)",
+      "organization": "On the Move",
+      "location": "",
+      "url": "https://www.olbrichgleam.org/submit-a-proposal",
+      "applyUrl": "https://www.olbrichgleam.org/submit-a-proposal",
+      "discoveryUrl": "https://on-the-move.org/news/olbrich-botanical-gardens-2027-gleam-light-based-installations-usa",
+      "sourceId": "on-the-move-rss",
+      "sourceLabel": "On the Move",
+      "sourceType": "curated-rss",
+      "publishedAt": "Wed, 16 Dec 2026 04:15:00 +0000",
+      "discoveredDate": "2026-12-16",
+      "status": "unverified-lead"
+    },
+    {
       "candidateId": "b389d5837b603909beb1",
       "person": "mohammad",
       "personLabel": "محمد",
@@ -1649,6 +2154,31 @@
       "publishedAt": "2025-01-31T20:16:41-05:00",
       "discoveredDate": "2026-12-11",
       "status": "unverified-lead"
+    },
+    {
+      "candidateId": "858103bd0318fde6e365",
+      "person": "arzoo",
+      "personLabel": "آرزو",
+      "score": 6,
+      "evidence": [
+        {
+          "keyword": "open call",
+          "weight": 6,
+          "field": "details"
+        }
+      ],
+      "title": "[News] AOYF/Centre de la photographie Genève: 7th AOYF Human Rights Photography Prize (Switzerland)",
+      "organization": "On the Move",
+      "location": "",
+      "url": "https://site.picter.com/aoyf-prize-2027",
+      "applyUrl": "https://site.picter.com/aoyf-prize-2027",
+      "discoveryUrl": "https://on-the-move.org/news/aoyfcentre-de-la-photographie-geneve-7th-aoyf-human-rights-photography-prize-switzerland",
+      "sourceId": "on-the-move-rss",
+      "sourceLabel": "On the Move",
+      "sourceType": "curated-rss",
+      "publishedAt": "Tue, 15 Dec 2026 11:22:50 +0000",
+      "discoveredDate": "2026-12-16",
+      "status": "unverified-lead"
     }
   ],
   "sources": [
@@ -1671,9 +2201,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/cohere",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 114,
-      "contentHash": "1aa371673d60d1a1c7272126962c8d560e0581294e9bd5070665d7923f46e455",
-      "lastChangedDate": "2026-12-14",
+      "itemCount": 125,
+      "contentHash": "6d3a2e8d4678e190007f950fe973dcd5b7c00e5293f31b8464b2ebc9ce915a2e",
+      "lastChangedDate": "2026-12-16",
       "error": null
     },
     {
@@ -1684,8 +2214,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 12,
-      "contentHash": "e177521f549f523aa6ee5a62db85f625e9d210549514ecd9da0db0500dc8e347",
-      "lastChangedDate": "2026-12-14",
+      "contentHash": "b8d0b3ed975ab69ea272c53f91f4613390cf59fb18ba8e3798e5d424dc8c7abc",
+      "lastChangedDate": "2026-12-16",
       "error": null
     },
     {
@@ -1695,9 +2225,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/fundamental",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 20,
-      "contentHash": "93ecc26143c18aad588a08a4e9651087306ab1005fb3205f5c69d8794cfeb14c",
-      "lastChangedDate": "2026-12-14",
+      "itemCount": 19,
+      "contentHash": "328086a5b6769432eb4fb0f1c8f6917b5c72b5be44bbaeeedde459b9f107bf8f",
+      "lastChangedDate": "2026-12-16",
       "error": null
     },
     {
@@ -1707,9 +2237,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/cantina",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 21,
-      "contentHash": "2a85f9ffab726e3de4401ca8771179f76a689cde6f29206f7ab7390bfe2c825c",
-      "lastChangedDate": "2026-12-11",
+      "itemCount": 22,
+      "contentHash": "0f96ebe2f7b17af245d9a433263edaccc91720f442b7f0239ef2be52f04d80cb",
+      "lastChangedDate": "2026-12-16",
       "error": null
     },
     {
@@ -1719,9 +2249,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/planday-from-xero",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 4,
-      "contentHash": "bef7e8dd407155092fa12dbfe6bfc1704a76d4c196a46af51e78c9305a5757f5",
-      "lastChangedDate": "2026-12-11",
+      "itemCount": 5,
+      "contentHash": "6228a6f644ebf0d13e9a88e18bb862d18a8ba3322e90b965707b507d40549de6",
+      "lastChangedDate": "2026-12-16",
       "error": null
     },
     {
@@ -1731,9 +2261,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 716,
-      "contentHash": "c9ee20fa6f12de98f5a42a67a60d58c6bea6c461cf3b057da97144428373c80b",
-      "lastChangedDate": "2026-12-14",
+      "itemCount": 713,
+      "contentHash": "c09af11eb379a94e9da65f69c8f951189dd9d844cdf717cef73194028db76932",
+      "lastChangedDate": "2026-12-16",
       "error": null
     },
     {
@@ -1743,9 +2273,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/neuralink/jobs",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 81,
-      "contentHash": "3064c06d6c114a97ec715deaa28e04e99560b7cbbae7e4bf9ba73a037f262861",
-      "lastChangedDate": "2026-12-14",
+      "itemCount": 80,
+      "contentHash": "3ef1fba2da09c54f95a590e763bf8f015326a4651f4b531e6d2f30d8bb1ea470",
+      "lastChangedDate": "2026-12-16",
       "error": null
     },
     {
@@ -1767,9 +2297,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/stitchfix/jobs",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 12,
-      "contentHash": "c776cd9a76533dbe703b3f6ff3e32210dcb7fe0c2ae4915a9d14d80927c4cc30",
-      "lastChangedDate": "2026-12-14",
+      "itemCount": 11,
+      "contentHash": "fae23dd3ede53d204993f1cc2c2a2b71665a250245530c719cc5327f721ca481",
+      "lastChangedDate": "2026-12-16",
       "error": null
     },
     {
@@ -1777,12 +2307,12 @@
       "label": "On the Move",
       "kind": "rss",
       "url": "https://on-the-move.org/feed",
-      "status": "error",
-      "httpStatus": null,
-      "itemCount": 0,
-      "contentHash": "3e799802ddc106d80ca1d126b37ab3ba44455aa578359f333d044e73454e25d1",
-      "lastChangedDate": "2026-12-11",
-      "error": "HTTP 403"
+      "status": "ok",
+      "httpStatus": 200,
+      "itemCount": 10,
+      "contentHash": "536a523ec3ec1468306bd2e99c493f277b971bd28f6089c990e398fea72d3e92",
+      "lastChangedDate": "2026-12-16",
+      "error": null
     },
     {
       "id": "watch-loewe-craft",
@@ -1816,8 +2346,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 0,
-      "contentHash": "4ba9eee9d1430ce4f8063647ab17ea9836f7a6af7525fa531185cb23488790cc",
-      "lastChangedDate": "2026-12-14",
+      "contentHash": "d95b58da3a6439feb0d2ef9f2ea4b8de733faf7014cf8b21aa4400437c6ccc02",
+      "lastChangedDate": "2026-12-16",
       "error": null
     },
     {
