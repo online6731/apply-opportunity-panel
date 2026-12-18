@@ -1,11 +1,11 @@
 {
-  "generatedDate": "2026-12-16",
+  "generatedDate": "2026-12-18",
   "schemaVersion": 1,
   "disclaimer": "Unverified discovery leads only; manual verification is required before application or promotion to the main dashboard.",
   "summary": {
-    "candidates": 67,
+    "candidates": 68,
     "mohammad": 58,
-    "arzoo": 9,
+    "arzoo": 10,
     "sourceErrors": 1,
     "excludedExisting": 3
   },
@@ -20,6 +20,51 @@
     }
   },
   "candidates": [
+    {
+      "candidateId": "bffb3bceca6ac9f3e7ad",
+      "person": "arzoo",
+      "personLabel": "آرزو",
+      "score": 24,
+      "evidence": [
+        {
+          "keyword": "artist residency",
+          "weight": 8,
+          "field": "details"
+        },
+        {
+          "keyword": "residency",
+          "weight": 6,
+          "field": "title"
+        },
+        {
+          "keyword": "materials",
+          "weight": 4,
+          "field": "details"
+        },
+        {
+          "keyword": "creative",
+          "weight": 3,
+          "field": "details"
+        },
+        {
+          "keyword": "design",
+          "weight": 3,
+          "field": "details"
+        }
+      ],
+      "title": "[News] Invisible Cartographies: 2027 Residency on Neurodivergence and the Sensory Experience of Space (Serbia)",
+      "organization": "On the Move",
+      "location": "",
+      "url": "https://www.invisiblecartographies.eu/apply/belgrade-2027",
+      "applyUrl": "https://www.invisiblecartographies.eu/apply/belgrade-2027",
+      "discoveryUrl": "https://on-the-move.org/news/invisible-cartographies-2027-residency-neurodivergence-and-sensory-experience-space-serbia",
+      "sourceId": "on-the-move-rss",
+      "sourceLabel": "On the Move",
+      "sourceType": "curated-rss",
+      "publishedAt": "Thu, 17 Dec 2026 04:00:00 +0000",
+      "discoveredDate": "2026-12-18",
+      "status": "unverified-lead"
+    },
     {
       "candidateId": "a0ccd13d32dce9022f8e",
       "person": "arzoo",
@@ -391,6 +436,36 @@
       "status": "unverified-lead"
     },
     {
+      "candidateId": "c16cb5509bde3422e3ea",
+      "person": "arzoo",
+      "personLabel": "آرزو",
+      "score": 14,
+      "evidence": [
+        {
+          "keyword": "cultural heritage",
+          "weight": 8,
+          "field": "details"
+        },
+        {
+          "keyword": "open call",
+          "weight": 6,
+          "field": "details"
+        }
+      ],
+      "title": "[News] POLARIS Call for Evaluators (Remote)",
+      "organization": "On the Move",
+      "location": "",
+      "url": "https://polaris-eccch.eu/open-call-evaluators",
+      "applyUrl": "https://polaris-eccch.eu/open-call-evaluators",
+      "discoveryUrl": "https://on-the-move.org/news/polaris-call-evaluators-remote",
+      "sourceId": "on-the-move-rss",
+      "sourceLabel": "On the Move",
+      "sourceType": "curated-rss",
+      "publishedAt": "Thu, 17 Dec 2026 04:15:00 +0000",
+      "discoveredDate": "2026-12-18",
+      "status": "unverified-lead"
+    },
+    {
       "candidateId": "50671a01dbbc3fabdc41",
       "person": "mohammad",
       "personLabel": "محمد",
@@ -458,6 +533,41 @@
       "sourceType": "job-board-api",
       "publishedAt": "2025-08-19T11:26:00.999+00:00",
       "discoveredDate": "2026-08-30",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "909616d7a032c543ef40",
+      "person": "arzoo",
+      "personLabel": "آرزو",
+      "score": 13,
+      "evidence": [
+        {
+          "keyword": "residency",
+          "weight": 6,
+          "field": "title"
+        },
+        {
+          "keyword": "materials",
+          "weight": 4,
+          "field": "details"
+        },
+        {
+          "keyword": "design",
+          "weight": 3,
+          "field": "title"
+        }
+      ],
+      "title": "[News] British Council/Villa Karo: Design for Climate 2027 Residency for UK and West African-based Designers (Benin)",
+      "organization": "On the Move",
+      "location": "",
+      "url": "https://apply.villakaro.org/apply/design4climate",
+      "applyUrl": "https://apply.villakaro.org/apply/design4climate",
+      "discoveryUrl": "https://on-the-move.org/news/british-councilvilla-karo-design-climate-2027-residency-uk-and-west-african-based-designers",
+      "sourceId": "on-the-move-rss",
+      "sourceLabel": "On the Move",
+      "sourceType": "curated-rss",
+      "publishedAt": "Fri, 18 Dec 2026 04:00:00 +0000",
+      "discoveredDate": "2026-12-18",
       "status": "unverified-lead"
     },
     {
@@ -706,36 +816,6 @@
       "status": "unverified-lead"
     },
     {
-      "candidateId": "de61b9af1c6b1ef73e52",
-      "person": "mohammad",
-      "personLabel": "محمد",
-      "score": 12,
-      "evidence": [
-        {
-          "keyword": "machine learning",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "applied ai",
-          "weight": 6,
-          "field": "details"
-        }
-      ],
-      "title": "Senior Technical Program Manager",
-      "organization": "Fundamental",
-      "location": "EU, Remote",
-      "url": "https://jobs.ashbyhq.com/fundamental/4026d498-640b-43c8-a1b1-c6bf5100290d",
-      "applyUrl": "https://jobs.ashbyhq.com/fundamental/4026d498-640b-43c8-a1b1-c6bf5100290d/application",
-      "discoveryUrl": null,
-      "sourceId": "ashby-fundamental",
-      "sourceLabel": "Fundamental",
-      "sourceType": "job-board-api",
-      "publishedAt": "2026-11-04T13:54:20.173+00:00",
-      "discoveredDate": "2026-11-06",
-      "status": "unverified-lead"
-    },
-    {
       "candidateId": "1a89e2db0e22a072020a",
       "person": "mohammad",
       "personLabel": "محمد",
@@ -941,6 +1021,36 @@
       "status": "unverified-lead"
     },
     {
+      "candidateId": "e81a5375945e88a9e06f",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 11,
+      "evidence": [
+        {
+          "keyword": "machine learning",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "deep learning",
+          "weight": 5,
+          "field": "details"
+        }
+      ],
+      "title": "Analyst Relations Manager",
+      "organization": "Cohere",
+      "location": "Toronto",
+      "url": "https://jobs.ashbyhq.com/cohere/9a0abb63-0d77-404c-b6f5-1a7dec9944f1",
+      "applyUrl": "https://jobs.ashbyhq.com/cohere/9a0abb63-0d77-404c-b6f5-1a7dec9944f1/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-cohere",
+      "sourceLabel": "Cohere",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-12-17T14:25:07.284+00:00",
+      "discoveredDate": "2026-12-18",
+      "status": "unverified-lead"
+    },
+    {
       "candidateId": "465692b07d00066453d7",
       "person": "mohammad",
       "personLabel": "محمد",
@@ -1088,36 +1198,6 @@
       "sourceType": "job-board-api",
       "publishedAt": "2026-06-16T12:16:27.535+00:00",
       "discoveredDate": "2026-08-30",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "bd44f6ff95916fb94edf",
-      "person": "arzoo",
-      "personLabel": "آرزو",
-      "score": 10,
-      "evidence": [
-        {
-          "keyword": "open call",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "materials",
-          "weight": 4,
-          "field": "details"
-        }
-      ],
-      "title": "[News] Prince Claus Seed Awards for Emerging Artists and Cultural Practitioners 2027",
-      "organization": "On the Move",
-      "location": "",
-      "url": "https://princeclausfund.nl/awards-and-programmes/seed-award/2027-call-for-applications",
-      "applyUrl": "https://princeclausfund.nl/awards-and-programmes/seed-award/2027-call-for-applications",
-      "discoveryUrl": "https://on-the-move.org/news/prince-claus-seed-awards-emerging-artists-and-cultural-practitioners-2027",
-      "sourceId": "on-the-move-rss",
-      "sourceLabel": "On the Move",
-      "sourceType": "curated-rss",
-      "publishedAt": "Fri, 11 Dec 2026 11:15:19 +0000",
-      "discoveredDate": "2026-12-16",
       "status": "unverified-lead"
     },
     {
@@ -1477,36 +1557,6 @@
       "sourceLabel": "On the Move",
       "sourceType": "curated-rss",
       "publishedAt": "Mon, 14 Dec 2026 11:14:44 +0000",
-      "discoveredDate": "2026-12-16",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "7a9248017b1c87a5e25c",
-      "person": "arzoo",
-      "personLabel": "آرزو",
-      "score": 9,
-      "evidence": [
-        {
-          "keyword": "residency",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "creative",
-          "weight": 3,
-          "field": "details"
-        }
-      ],
-      "title": "[News] TEJA: 2027 Emergency Residencies Programme for Visual Artists and Cultural Practitioners living in Palestine (Spain)",
-      "organization": "On the Move",
-      "location": "",
-      "url": "https://redteja.org/en/open-calls/",
-      "applyUrl": "https://redteja.org/en/open-calls/",
-      "discoveryUrl": "https://on-the-move.org/news/teja-2027-emergency-residencies-programme-visual-artists-and-cultural-practitioners-living",
-      "sourceId": "on-the-move-rss",
-      "sourceLabel": "On the Move",
-      "sourceType": "curated-rss",
-      "publishedAt": "Mon, 14 Dec 2026 04:15:00 +0000",
       "discoveredDate": "2026-12-16",
       "status": "unverified-lead"
     },
@@ -2201,9 +2251,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/cohere",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 125,
-      "contentHash": "6d3a2e8d4678e190007f950fe973dcd5b7c00e5293f31b8464b2ebc9ce915a2e",
-      "lastChangedDate": "2026-12-16",
+      "itemCount": 130,
+      "contentHash": "bdd1f91871e960d8354081e0b201e3d8649cc6e5936c4afedfbc2348127878b0",
+      "lastChangedDate": "2026-12-18",
       "error": null
     },
     {
@@ -2213,9 +2263,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/sona",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 12,
-      "contentHash": "b8d0b3ed975ab69ea272c53f91f4613390cf59fb18ba8e3798e5d424dc8c7abc",
-      "lastChangedDate": "2026-12-16",
+      "itemCount": 14,
+      "contentHash": "c8a2bd794ec6896d4eedeb4774b52ed330cb0a4e0e5e8124cb1ac2a099922f36",
+      "lastChangedDate": "2026-12-18",
       "error": null
     },
     {
@@ -2225,9 +2275,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/fundamental",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 19,
-      "contentHash": "328086a5b6769432eb4fb0f1c8f6917b5c72b5be44bbaeeedde459b9f107bf8f",
-      "lastChangedDate": "2026-12-16",
+      "itemCount": 18,
+      "contentHash": "ff2ad9a485f14849428daa6ae8a1c9d10013a6b76aa6dae9d15a67da78d93344",
+      "lastChangedDate": "2026-12-18",
       "error": null
     },
     {
@@ -2238,8 +2288,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 22,
-      "contentHash": "0f96ebe2f7b17af245d9a433263edaccc91720f442b7f0239ef2be52f04d80cb",
-      "lastChangedDate": "2026-12-16",
+      "contentHash": "cc2381fbea7e0e193711652c1428b42d4e297585760440544efb9ef134c3c90a",
+      "lastChangedDate": "2026-12-18",
       "error": null
     },
     {
@@ -2261,9 +2311,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 713,
-      "contentHash": "c09af11eb379a94e9da65f69c8f951189dd9d844cdf717cef73194028db76932",
-      "lastChangedDate": "2026-12-16",
+      "itemCount": 719,
+      "contentHash": "b38c1673634f75799bc4d0aaa79e526eb3ba7fd7b6507da19461d06802034176",
+      "lastChangedDate": "2026-12-18",
       "error": null
     },
     {
@@ -2273,9 +2323,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/neuralink/jobs",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 80,
-      "contentHash": "3ef1fba2da09c54f95a590e763bf8f015326a4651f4b531e6d2f30d8bb1ea470",
-      "lastChangedDate": "2026-12-16",
+      "itemCount": 79,
+      "contentHash": "807b07d3998df5c925335868e06c1f3d3d5b9139f00b30eb27a95425cc2fbccc",
+      "lastChangedDate": "2026-12-18",
       "error": null
     },
     {
@@ -2297,9 +2347,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/stitchfix/jobs",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 11,
-      "contentHash": "fae23dd3ede53d204993f1cc2c2a2b71665a250245530c719cc5327f721ca481",
-      "lastChangedDate": "2026-12-16",
+      "itemCount": 10,
+      "contentHash": "a9177112a2300e1e4f9911f7762e2292c1fb27db417b90f9ab51e603a6641d12",
+      "lastChangedDate": "2026-12-18",
       "error": null
     },
     {
@@ -2310,8 +2360,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 10,
-      "contentHash": "536a523ec3ec1468306bd2e99c493f277b971bd28f6089c990e398fea72d3e92",
-      "lastChangedDate": "2026-12-16",
+      "contentHash": "f1dc609d887b4a2ba65f5651fae542a256ad47ed41d047c2d6c1946c8d8db679",
+      "lastChangedDate": "2026-12-18",
       "error": null
     },
     {
@@ -2334,8 +2384,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 0,
-      "contentHash": "f8f3f86a69764dae76c3c396ea6728f9a9576443f701967fa360d515323c54fc",
-      "lastChangedDate": "2026-12-11",
+      "contentHash": "a4b4477e6dec2df635e5450b41d93ced1f1a0399a4374751dc8f00ea1f14f4c8",
+      "lastChangedDate": "2026-12-18",
       "error": null
     },
     {
@@ -2346,8 +2396,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 0,
-      "contentHash": "d95b58da3a6439feb0d2ef9f2ea4b8de733faf7014cf8b21aa4400437c6ccc02",
-      "lastChangedDate": "2026-12-16",
+      "contentHash": "3f695adeed4355e3e176391295dc847613abf4a6660dc5415ca0c23d48b5ee49",
+      "lastChangedDate": "2026-12-18",
       "error": null
     },
     {
