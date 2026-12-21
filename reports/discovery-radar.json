@@ -1,10 +1,10 @@
 {
-  "generatedDate": "2026-12-18",
+  "generatedDate": "2026-12-21",
   "schemaVersion": 1,
   "disclaimer": "Unverified discovery leads only; manual verification is required before application or promotion to the main dashboard.",
   "summary": {
-    "candidates": 68,
-    "mohammad": 58,
+    "candidates": 69,
+    "mohammad": 59,
     "arzoo": 10,
     "sourceErrors": 1,
     "excludedExisting": 3
@@ -536,6 +536,41 @@
       "status": "unverified-lead"
     },
     {
+      "candidateId": "719312ea929bbe72bb2f",
+      "person": "arzoo",
+      "personLabel": "آرزو",
+      "score": 13,
+      "evidence": [
+        {
+          "keyword": "craft",
+          "weight": 7,
+          "field": "details"
+        },
+        {
+          "keyword": "creative",
+          "weight": 3,
+          "field": "details"
+        },
+        {
+          "keyword": "design",
+          "weight": 3,
+          "field": "details"
+        }
+      ],
+      "title": "[News] EU-COM-E: Call for Participatory Art Projects (Germany, France, Italy)",
+      "organization": "On the Move",
+      "location": "",
+      "url": "https://circularmuseum.eu/",
+      "applyUrl": "https://circularmuseum.eu/",
+      "discoveryUrl": "https://on-the-move.org/news/eu-com-e-call-participatory-art-projects-germany-france-italy",
+      "sourceId": "on-the-move-rss",
+      "sourceLabel": "On the Move",
+      "sourceType": "curated-rss",
+      "publishedAt": "Mon, 21 Dec 2026 04:00:00 +0000",
+      "discoveredDate": "2026-12-21",
+      "status": "unverified-lead"
+    },
+    {
       "candidateId": "909616d7a032c543ef40",
       "person": "arzoo",
       "personLabel": "آرزو",
@@ -743,6 +778,41 @@
       "sourceType": "job-board-api",
       "publishedAt": "2024-12-03T14:25:43.571+00:00",
       "discoveredDate": "2026-08-30",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "68bf618673eaa4c6caf8",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 12,
+      "evidence": [
+        {
+          "keyword": "applied ai",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "healthcare",
+          "weight": 4,
+          "field": "details"
+        },
+        {
+          "keyword": "python",
+          "weight": 2,
+          "field": "details"
+        }
+      ],
+      "title": "Forward Deployed Engineer, Agentic Platform Japan",
+      "organization": "Cohere",
+      "location": "Japan",
+      "url": "https://jobs.ashbyhq.com/cohere/5fbbddd8-3eb1-484e-8bf5-9c2a3f42606d",
+      "applyUrl": "https://jobs.ashbyhq.com/cohere/5fbbddd8-3eb1-484e-8bf5-9c2a3f42606d/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-cohere",
+      "sourceLabel": "Cohere",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-12-21T11:18:00.780+00:00",
+      "discoveredDate": "2026-12-21",
       "status": "unverified-lead"
     },
     {
@@ -1531,36 +1601,6 @@
       "status": "unverified-lead"
     },
     {
-      "candidateId": "e915d0223e19dfda1796",
-      "person": "arzoo",
-      "personLabel": "آرزو",
-      "score": 9,
-      "evidence": [
-        {
-          "keyword": "residency",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "creative",
-          "weight": 3,
-          "field": "details"
-        }
-      ],
-      "title": "[News] Yves Klein Foundation: Research Grant 2027 (Switzerland)",
-      "organization": "On the Move",
-      "location": "",
-      "url": "https://www.yvesklein.com/en/fondation/",
-      "applyUrl": "https://www.yvesklein.com/en/fondation/",
-      "discoveryUrl": "https://on-the-move.org/news/yves-klein-foundation-research-grant-2027-switzerland",
-      "sourceId": "on-the-move-rss",
-      "sourceLabel": "On the Move",
-      "sourceType": "curated-rss",
-      "publishedAt": "Mon, 14 Dec 2026 11:14:44 +0000",
-      "discoveredDate": "2026-12-16",
-      "status": "unverified-lead"
-    },
-    {
       "candidateId": "345e343d8e64f43cb0ed",
       "person": "mohammad",
       "personLabel": "محمد",
@@ -2251,9 +2291,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/cohere",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 130,
-      "contentHash": "bdd1f91871e960d8354081e0b201e3d8649cc6e5936c4afedfbc2348127878b0",
-      "lastChangedDate": "2026-12-18",
+      "itemCount": 136,
+      "contentHash": "3f5828521ee3c546e0d375114b3575ea4a10f1e22446eaaf918da4a97564f3f1",
+      "lastChangedDate": "2026-12-21",
       "error": null
     },
     {
@@ -2263,9 +2303,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/sona",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 14,
-      "contentHash": "c8a2bd794ec6896d4eedeb4774b52ed330cb0a4e0e5e8124cb1ac2a099922f36",
-      "lastChangedDate": "2026-12-18",
+      "itemCount": 13,
+      "contentHash": "8d356077db9d65d78ca4d21c5cc3f30e39e3bcaea5c068d3de6598a515da4ef4",
+      "lastChangedDate": "2026-12-21",
       "error": null
     },
     {
@@ -2288,8 +2328,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 22,
-      "contentHash": "cc2381fbea7e0e193711652c1428b42d4e297585760440544efb9ef134c3c90a",
-      "lastChangedDate": "2026-12-18",
+      "contentHash": "04b492f2cd982b040542a595cee9948dc947ac3e362480270964107b6263f0e5",
+      "lastChangedDate": "2026-12-21",
       "error": null
     },
     {
@@ -2311,9 +2351,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 719,
-      "contentHash": "b38c1673634f75799bc4d0aaa79e526eb3ba7fd7b6507da19461d06802034176",
-      "lastChangedDate": "2026-12-18",
+      "itemCount": 722,
+      "contentHash": "48f8a08dba1d423abe7862d26d274d642b85120a8ca38c4756b0fd39a4c65841",
+      "lastChangedDate": "2026-12-21",
       "error": null
     },
     {
@@ -2323,9 +2363,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/neuralink/jobs",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 79,
-      "contentHash": "807b07d3998df5c925335868e06c1f3d3d5b9139f00b30eb27a95425cc2fbccc",
-      "lastChangedDate": "2026-12-18",
+      "itemCount": 78,
+      "contentHash": "c3c3b74db5faa9a059788d8e31d691225ab5e9a4c8047005f8c16296d1a9138a",
+      "lastChangedDate": "2026-12-21",
       "error": null
     },
     {
@@ -2360,8 +2400,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 10,
-      "contentHash": "f1dc609d887b4a2ba65f5651fae542a256ad47ed41d047c2d6c1946c8d8db679",
-      "lastChangedDate": "2026-12-18",
+      "contentHash": "f9a9c6df0e7489150cfb6e54b3facfb4b321da9266d85f6dc2f15a5f8bf2fcfe",
+      "lastChangedDate": "2026-12-21",
       "error": null
     },
     {
@@ -2396,8 +2436,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 0,
-      "contentHash": "3f695adeed4355e3e176391295dc847613abf4a6660dc5415ca0c23d48b5ee49",
-      "lastChangedDate": "2026-12-18",
+      "contentHash": "af0c866743bbe8e9743cef765109bfee7ce66d1c05b2e5ae060504b8272db353",
+      "lastChangedDate": "2026-12-21",
       "error": null
     },
     {
