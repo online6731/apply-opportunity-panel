@@ -1,11 +1,11 @@
 {
-  "generatedDate": "2026-12-21",
+  "generatedDate": "2026-12-23",
   "schemaVersion": 1,
   "disclaimer": "Unverified discovery leads only; manual verification is required before application or promotion to the main dashboard.",
   "summary": {
-    "candidates": 69,
+    "candidates": 68,
     "mohammad": 59,
-    "arzoo": 10,
+    "arzoo": 9,
     "sourceErrors": 1,
     "excludedExisting": 3
   },
@@ -241,6 +241,46 @@
       "status": "unverified-lead"
     },
     {
+      "candidateId": "6164cf052e0e9bc1bda5",
+      "person": "arzoo",
+      "personLabel": "آرزو",
+      "score": 19,
+      "evidence": [
+        {
+          "keyword": "open call",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "residency",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "materials",
+          "weight": 4,
+          "field": "details"
+        },
+        {
+          "keyword": "creative",
+          "weight": 3,
+          "field": "details"
+        }
+      ],
+      "title": "[News] Kucku Residence 2027 on ‘Kucku Sapiens’ (Finland)",
+      "organization": "On the Move",
+      "location": "",
+      "url": "https://kucku.fi/english/kucku-residence-open-call-2027-2028/",
+      "applyUrl": "https://kucku.fi/english/kucku-residence-open-call-2027-2028/",
+      "discoveryUrl": "https://on-the-move.org/news/kucku-residence-2027-kucku-sapiens-finland",
+      "sourceId": "on-the-move-rss",
+      "sourceLabel": "On the Move",
+      "sourceType": "curated-rss",
+      "publishedAt": "Tue, 22 Dec 2026 04:00:00 +0000",
+      "discoveredDate": "2026-12-23",
+      "status": "unverified-lead"
+    },
+    {
       "candidateId": "7348b708769604671580",
       "person": "mohammad",
       "personLabel": "محمد",
@@ -396,46 +436,6 @@
       "status": "unverified-lead"
     },
     {
-      "candidateId": "bf1a254da6b27eb2fc51",
-      "person": "arzoo",
-      "personLabel": "آرزو",
-      "score": 14,
-      "evidence": [
-        {
-          "keyword": "materials",
-          "weight": 4,
-          "field": "details"
-        },
-        {
-          "keyword": "model",
-          "weight": 4,
-          "field": "details"
-        },
-        {
-          "keyword": "creative",
-          "weight": 3,
-          "field": "details"
-        },
-        {
-          "keyword": "design",
-          "weight": 3,
-          "field": "details"
-        }
-      ],
-      "title": "[News] St. Regis Venice/Artelier: Pop-up Installation during the Venice Architecture Biennale 2027 (Italy)",
-      "organization": "On the Move",
-      "location": "",
-      "url": "https://www.artelier.com/st-regis-open-call",
-      "applyUrl": "https://www.artelier.com/st-regis-open-call",
-      "discoveryUrl": "https://on-the-move.org/news/st-regis-veniceartelier-pop-installation-during-venice-architecture-biennale-2027-italy",
-      "sourceId": "on-the-move-rss",
-      "sourceLabel": "On the Move",
-      "sourceType": "curated-rss",
-      "publishedAt": "Tue, 15 Dec 2026 04:15:00 +0000",
-      "discoveredDate": "2026-12-16",
-      "status": "unverified-lead"
-    },
-    {
       "candidateId": "c16cb5509bde3422e3ea",
       "person": "arzoo",
       "personLabel": "آرزو",
@@ -463,6 +463,41 @@
       "sourceType": "curated-rss",
       "publishedAt": "Thu, 17 Dec 2026 04:15:00 +0000",
       "discoveredDate": "2026-12-18",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "f3dacad63da8caf65db4",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 14,
+      "evidence": [
+        {
+          "keyword": "applied ai",
+          "weight": 6,
+          "field": "title"
+        },
+        {
+          "keyword": "life science",
+          "weight": 4,
+          "field": "title"
+        },
+        {
+          "keyword": "healthcare",
+          "weight": 4,
+          "field": "title"
+        }
+      ],
+      "title": "Applied AI Architect, Healthcare & Life Sciences",
+      "organization": "Anthropic",
+      "location": "Boston, MA; New York City, NY; San Francisco, CA | New York City, NY; Seattle, WA; Washington, DC",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5345085008",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5345085008",
+      "discoveryUrl": null,
+      "sourceId": "greenhouse-anthropic",
+      "sourceLabel": "Anthropic",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-12-21T16:10:49-05:00",
+      "discoveredDate": "2026-12-23",
       "status": "unverified-lead"
     },
     {
@@ -778,6 +813,36 @@
       "sourceType": "job-board-api",
       "publishedAt": "2024-12-03T14:25:43.571+00:00",
       "discoveredDate": "2026-08-30",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "3cba3942b02d28bbc1fe",
+      "person": "arzoo",
+      "personLabel": "آرزو",
+      "score": 12,
+      "evidence": [
+        {
+          "keyword": "open call",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "residency",
+          "weight": 6,
+          "field": "title"
+        }
+      ],
+      "title": "[News] Gnration/Teatro das Figuras: Performance Work in Media Art Residency and Presentation 2027 (Portugal)",
+      "organization": "On the Move",
+      "location": "",
+      "url": "https://teatrodasfiguras.pt/teatro/iniciativas-e-projetos/binario",
+      "applyUrl": "https://teatrodasfiguras.pt/teatro/iniciativas-e-projetos/binario",
+      "discoveryUrl": "https://on-the-move.org/news/gnrationteatro-das-figuras-performance-work-media-art-residency-and-presentation-2027-portugal",
+      "sourceId": "on-the-move-rss",
+      "sourceLabel": "On the Move",
+      "sourceType": "curated-rss",
+      "publishedAt": "Tue, 22 Dec 2026 23:25:58 +0000",
+      "discoveredDate": "2026-12-23",
       "status": "unverified-lead"
     },
     {
@@ -1571,36 +1636,6 @@
       "status": "unverified-lead"
     },
     {
-      "candidateId": "ff35004639d6006f0dd4",
-      "person": "arzoo",
-      "personLabel": "آرزو",
-      "score": 9,
-      "evidence": [
-        {
-          "keyword": "open call",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "design",
-          "weight": 3,
-          "field": "details"
-        }
-      ],
-      "title": "[News] Rencontres Audiovisuelles: Video Mapping Awards 2027 (France)",
-      "organization": "On the Move",
-      "location": "",
-      "url": "https://videomappingfestival.com/en/video-mapping-festival-2027-call-for-entries/",
-      "applyUrl": "https://videomappingfestival.com/en/video-mapping-festival-2027-call-for-entries/",
-      "discoveryUrl": "https://on-the-move.org/news/rencontres-audiovisuelles-video-mapping-awards-2027-france",
-      "sourceId": "on-the-move-rss",
-      "sourceLabel": "On the Move",
-      "sourceType": "curated-rss",
-      "publishedAt": "Tue, 15 Dec 2026 04:00:00 +0000",
-      "discoveredDate": "2026-12-16",
-      "status": "unverified-lead"
-    },
-    {
       "candidateId": "345e343d8e64f43cb0ed",
       "person": "mohammad",
       "personLabel": "محمد",
@@ -2219,56 +2254,6 @@
       "publishedAt": "2025-05-30T19:47:45-04:00",
       "discoveredDate": "2026-12-04",
       "status": "unverified-lead"
-    },
-    {
-      "candidateId": "e8459fed043c6b667fb5",
-      "person": "mohammad",
-      "personLabel": "محمد",
-      "score": 7,
-      "evidence": [
-        {
-          "keyword": "bci",
-          "weight": 7,
-          "field": "title"
-        }
-      ],
-      "title": "BCI Field Engineer",
-      "organization": "Neuralink",
-      "location": "Austin, Texas, United States; South San Francisco, California, United States",
-      "url": "https://boards.greenhouse.io/neuralink/jobs/6348008003?gh_jid=6348008003",
-      "applyUrl": "https://boards.greenhouse.io/neuralink/jobs/6348008003?gh_jid=6348008003",
-      "discoveryUrl": null,
-      "sourceId": "greenhouse-neuralink",
-      "sourceLabel": "Neuralink",
-      "sourceType": "job-board-api",
-      "publishedAt": "2025-01-31T20:16:41-05:00",
-      "discoveredDate": "2026-12-11",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "858103bd0318fde6e365",
-      "person": "arzoo",
-      "personLabel": "آرزو",
-      "score": 6,
-      "evidence": [
-        {
-          "keyword": "open call",
-          "weight": 6,
-          "field": "details"
-        }
-      ],
-      "title": "[News] AOYF/Centre de la photographie Genève: 7th AOYF Human Rights Photography Prize (Switzerland)",
-      "organization": "On the Move",
-      "location": "",
-      "url": "https://site.picter.com/aoyf-prize-2027",
-      "applyUrl": "https://site.picter.com/aoyf-prize-2027",
-      "discoveryUrl": "https://on-the-move.org/news/aoyfcentre-de-la-photographie-geneve-7th-aoyf-human-rights-photography-prize-switzerland",
-      "sourceId": "on-the-move-rss",
-      "sourceLabel": "On the Move",
-      "sourceType": "curated-rss",
-      "publishedAt": "Tue, 15 Dec 2026 11:22:50 +0000",
-      "discoveredDate": "2026-12-16",
-      "status": "unverified-lead"
     }
   ],
   "sources": [
@@ -2291,9 +2276,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/cohere",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 136,
-      "contentHash": "3f5828521ee3c546e0d375114b3575ea4a10f1e22446eaaf918da4a97564f3f1",
-      "lastChangedDate": "2026-12-21",
+      "itemCount": 137,
+      "contentHash": "2868e01252a4b8ce6d3d8511cd851f48498b441026bb92704c2467233859c867",
+      "lastChangedDate": "2026-12-23",
       "error": null
     },
     {
@@ -2351,9 +2336,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 722,
-      "contentHash": "48f8a08dba1d423abe7862d26d274d642b85120a8ca38c4756b0fd39a4c65841",
-      "lastChangedDate": "2026-12-21",
+      "itemCount": 737,
+      "contentHash": "aa8c31607f71f5ad3c8479bef82ac5f6a383b0c61038a2539b4b2ad0799a0a67",
+      "lastChangedDate": "2026-12-23",
       "error": null
     },
     {
@@ -2363,9 +2348,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/neuralink/jobs",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 78,
-      "contentHash": "c3c3b74db5faa9a059788d8e31d691225ab5e9a4c8047005f8c16296d1a9138a",
-      "lastChangedDate": "2026-12-21",
+      "itemCount": 77,
+      "contentHash": "f0beaef2c20fb809a5fe95f643fdf4adbea1f8f8151fd67c63ed28e445473ad8",
+      "lastChangedDate": "2026-12-23",
       "error": null
     },
     {
@@ -2376,8 +2361,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 10,
-      "contentHash": "df2b79029c0246e614c2ef86360ecf1df2b09c912d4676a298940a6c150a6fdb",
-      "lastChangedDate": "2026-12-14",
+      "contentHash": "0f0044b4fe85c29e443138b7718e2615d29fae116726a3d450e944e29ae95813",
+      "lastChangedDate": "2026-12-23",
       "error": null
     },
     {
@@ -2388,8 +2373,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 10,
-      "contentHash": "a9177112a2300e1e4f9911f7762e2292c1fb27db417b90f9ab51e603a6641d12",
-      "lastChangedDate": "2026-12-18",
+      "contentHash": "25ad73107627ffaec70b1e2883b09a71ccd63001dbe94e5369485837c4707343",
+      "lastChangedDate": "2026-12-23",
       "error": null
     },
     {
@@ -2400,8 +2385,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 10,
-      "contentHash": "f9a9c6df0e7489150cfb6e54b3facfb4b321da9266d85f6dc2f15a5f8bf2fcfe",
-      "lastChangedDate": "2026-12-21",
+      "contentHash": "d4b5734d18df7fa12bf445149693ba37af25ac8b13dbeb192c4e40ea78a58d02",
+      "lastChangedDate": "2026-12-23",
       "error": null
     },
     {
@@ -2424,8 +2409,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 0,
-      "contentHash": "a4b4477e6dec2df635e5450b41d93ced1f1a0399a4374751dc8f00ea1f14f4c8",
-      "lastChangedDate": "2026-12-18",
+      "contentHash": "f8f3f86a69764dae76c3c396ea6728f9a9576443f701967fa360d515323c54fc",
+      "lastChangedDate": "2026-12-23",
       "error": null
     },
     {
@@ -2436,8 +2421,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 0,
-      "contentHash": "af0c866743bbe8e9743cef765109bfee7ce66d1c05b2e5ae060504b8272db353",
-      "lastChangedDate": "2026-12-21",
+      "contentHash": "a2bd83e1eb8c02b0eae28ccf4d017e7df2be52fefa763391bdb2058c399817f6",
+      "lastChangedDate": "2026-12-23",
       "error": null
     },
     {
