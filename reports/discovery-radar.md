@@ -1,13 +1,13 @@
 # Discovery radar
 
-Generated after a semantic change: **2026-12-23**  
+Generated after a semantic change: **2026-12-25**  
 **Unverified leads only.** A human must verify eligibility, deadline, funding, visa rules, fees and the real official application destination before adding anything to the main dashboard.
 
 ## Summary
 
 - Candidates: 68
-- Mohammad: 59
-- Arzoo: 9
+- Mohammad: 60
+- Arzoo: 8
 - Source errors: 1
 - Existing opportunities excluded: 3
 
@@ -16,11 +16,10 @@ Generated after a semantic change: **2026-12-23**
 | Person | Score | Title | Organization | Keyword evidence | Link |
 |---|---:|---|---|---|---|
 | آرزو | 24 | [News] Invisible Cartographies: 2027 Residency on Neurodivergence and the Sensory Experience of Space (Serbia) | On the Move | artist residency (+8), residency (+6), materials (+4), creative (+3), design (+3) | [official](https://www.invisiblecartographies.eu/apply/belgrade-2027) |
-| آرزو | 23 | [News] European Alliance of Academies: Re:Create Europe Residencies 2027 ‘Recovery from War and Aggression’ (Bulgaria, Poland) | On the Move | artist residency (+8), open call (+6), residency (+6), creative (+3) | [official](https://allianceofacademies.eu/open-calls/) |
-| آرزو | 23 | [News] GreenBeat Nexus: Supporting the Green Transition of the European Music Sector Open Call #1 | On the Move | open call (+6), sustainable (+5), sustainability (+5), model (+4), creative (+3) | [official](https://greenbeatnexus.eu/open-call/#opencall) |
 | محمد | 23 | Research Scientist | Cantina | machine learning (+6), research scientist (+6), foundation model (+5), healthcare (+4), python (+2) | [official](https://jobs.ashbyhq.com/cantina/7053d1d4-a19b-44c6-9327-cc95cbedfb3b) |
 | محمد | 23 | Data Scientist - Extensions | Fundamental | machine learning (+6), applied ai (+6), foundation model (+5), healthcare (+4), python (+2) | [official](https://jobs.ashbyhq.com/fundamental/11f7810f-926f-4f9a-b59f-2a7542169cde) |
 | آرزو | 19 | [News] Kucku Residence 2027 on ‘Kucku Sapiens’ (Finland) | On the Move | open call (+6), residency (+6), materials (+4), creative (+3) | [official](https://kucku.fi/english/kucku-residence-open-call-2027-2028/) |
+| محمد | 19 | Software Engineer, ML | Fundamental | machine learning (+6), research scientist (+6), foundation model (+5), python (+2) | [official](https://jobs.ashbyhq.com/fundamental/55d5992b-a51d-46a8-b872-a3c00a9bba9b) |
 | محمد | 18 | Member of Technical Staff, Video Data & Model Evaluation | Cantina | machine learning (+6), research scientist (+6), healthcare (+4), python (+2) | [official](https://jobs.ashbyhq.com/cantina/152cf203-779e-46d0-9e64-60a64e5524ce) |
 | محمد | 18 | ML Researcher (remote) | Fundamental | machine learning (+6), deep learning (+5), foundation model (+5), python (+2) | [official](https://jobs.ashbyhq.com/fundamental/b42fadd0-d460-4e9b-9185-90eebc2706d2) |
 | محمد | 18 | ML Researcher | Fundamental | machine learning (+6), deep learning (+5), foundation model (+5), python (+2) | [official](https://jobs.ashbyhq.com/fundamental/d8a40a07-9a78-43dd-a93f-52148dc45b2c) |
@@ -37,6 +36,7 @@ Generated after a semantic change: **2026-12-23**
 | محمد | 13 | Senior Applied Research Engineer | Fundamental | research engineer (+6), foundation model (+5), python (+2) | [official](https://jobs.ashbyhq.com/fundamental/9e40b619-8257-4dd9-a9b4-02ccdfd3c6db) |
 | محمد | 13 | Member of Technical Staff, Multimodal AI | Cohere | machine learning (+6), deep learning (+5), python (+2) | [official](https://jobs.ashbyhq.com/cohere/443368a3-6276-4b90-9671-27fed40fd6d2) |
 | آرزو | 12 | [News] Gnration/Teatro das Figuras: Performance Work in Media Art Residency and Presentation 2027 (Portugal) | On the Move | open call (+6), residency (+6) | [official](https://teatrodasfiguras.pt/teatro/iniciativas-e-projetos/binario) |
+| آرزو | 12 | [News] 421: Residency for Artists in West Asia, North Africa and South Asia 2027 (UAE) | On the Move | residency (+6), creative (+3), design (+3) | [official](https://www.421.online/opportunities/residency-program-2026/) |
 | محمد | 12 | Forward Deployed Engineer, Agentic Platform Japan | Cohere | applied ai (+6), healthcare (+4), python (+2) | [official](https://jobs.ashbyhq.com/cohere/5fbbddd8-3eb1-484e-8bf5-9c2a3f42606d) |
 | محمد | 12 | Forward Deployed Engineer, Agentic Platform | Cohere | applied ai (+6), healthcare (+4), python (+2) | [official](https://jobs.ashbyhq.com/cohere/1fa01a03-9253-4f62-8f10-0fe368b38cb9) |
 | محمد | 12 | Machine Learning Engineer | Cantina | machine learning (+6), healthcare (+4), python (+2) | [official](https://jobs.ashbyhq.com/cantina/f770b6c6-3781-4172-908e-32924531e5b3) |
@@ -89,17 +89,17 @@ Generated after a semantic change: **2026-12-23**
 | Source | Kind | Status | Items | Last change | Error |
 |---|---|---|---:|---|---|
 | Mistral AI | ashby | error | 0 | 2026-12-03 | response exceeds 3500000 bytes |
-| Cohere | ashby | ok | 137 | 2026-12-23 | — |
-| Sona | ashby | ok | 13 | 2026-12-21 | — |
-| Fundamental | ashby | ok | 18 | 2026-12-18 | — |
+| Cohere | ashby | ok | 141 | 2026-12-25 | — |
+| Sona | ashby | ok | 13 | 2026-12-25 | — |
+| Fundamental | ashby | ok | 18 | 2026-12-25 | — |
 | Cantina | ashby | ok | 22 | 2026-12-21 | — |
 | Planday / Xero | ashby | ok | 5 | 2026-12-16 | — |
-| Anthropic | greenhouse | ok | 737 | 2026-12-23 | — |
-| Neuralink | greenhouse | ok | 77 | 2026-12-23 | — |
-| GOAT Group | greenhouse | ok | 10 | 2026-12-23 | — |
-| Stitch Fix | greenhouse | ok | 10 | 2026-12-23 | — |
-| On the Move | rss | ok | 10 | 2026-12-23 | — |
+| Anthropic | greenhouse | ok | 736 | 2026-12-25 | — |
+| Neuralink | greenhouse | ok | 78 | 2026-12-25 | — |
+| GOAT Group | greenhouse | ok | 9 | 2026-12-25 | — |
+| Stitch Fix | greenhouse | ok | 9 | 2026-12-25 | — |
+| On the Move | rss | ok | 10 | 2026-12-25 | — |
 | LOEWE Craft Prize | watch | ok | 0 | 2026-10-16 | — |
 | EACEA Erasmus Mundus Catalogue | watch | ok | 0 | 2026-12-23 | — |
-| EURAXESS Jobs | watch | ok | 0 | 2026-12-23 | — |
+| EURAXESS Jobs | watch | ok | 0 | 2026-12-25 | — |
 | Rijksakademie Open Calls | watch | ok | 0 | 2026-11-25 | — |

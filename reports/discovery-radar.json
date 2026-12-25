@@ -1,11 +1,11 @@
 {
-  "generatedDate": "2026-12-23",
+  "generatedDate": "2026-12-25",
   "schemaVersion": 1,
   "disclaimer": "Unverified discovery leads only; manual verification is required before application or promotion to the main dashboard.",
   "summary": {
     "candidates": 68,
-    "mohammad": 59,
-    "arzoo": 9,
+    "mohammad": 60,
+    "arzoo": 8,
     "sourceErrors": 1,
     "excludedExisting": 3
   },
@@ -63,91 +63,6 @@
       "sourceType": "curated-rss",
       "publishedAt": "Thu, 17 Dec 2026 04:00:00 +0000",
       "discoveredDate": "2026-12-18",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "a0ccd13d32dce9022f8e",
-      "person": "arzoo",
-      "personLabel": "آرزو",
-      "score": 23,
-      "evidence": [
-        {
-          "keyword": "artist residency",
-          "weight": 8,
-          "field": "details"
-        },
-        {
-          "keyword": "open call",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "residency",
-          "weight": 6,
-          "field": "details"
-        },
-        {
-          "keyword": "creative",
-          "weight": 3,
-          "field": "details"
-        }
-      ],
-      "title": "[News] European Alliance of Academies: Re:Create Europe Residencies 2027 ‘Recovery from War and Aggression’ (Bulgaria, Poland)",
-      "organization": "On the Move",
-      "location": "",
-      "url": "https://allianceofacademies.eu/open-calls/",
-      "applyUrl": "https://allianceofacademies.eu/open-calls/",
-      "discoveryUrl": "https://on-the-move.org/news/european-alliance-academies-recreate-europe-residencies-2027-recovery-war-and-aggression",
-      "sourceId": "on-the-move-rss",
-      "sourceLabel": "On the Move",
-      "sourceType": "curated-rss",
-      "publishedAt": "Wed, 16 Dec 2026 04:00:00 +0000",
-      "discoveredDate": "2026-12-16",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "98b95b72a4fa1fb77d35",
-      "person": "arzoo",
-      "personLabel": "آرزو",
-      "score": 23,
-      "evidence": [
-        {
-          "keyword": "open call",
-          "weight": 6,
-          "field": "title"
-        },
-        {
-          "keyword": "sustainable",
-          "weight": 5,
-          "field": "details"
-        },
-        {
-          "keyword": "sustainability",
-          "weight": 5,
-          "field": "details"
-        },
-        {
-          "keyword": "model",
-          "weight": 4,
-          "field": "details"
-        },
-        {
-          "keyword": "creative",
-          "weight": 3,
-          "field": "details"
-        }
-      ],
-      "title": "[News] GreenBeat Nexus: Supporting the Green Transition of the European Music Sector Open Call #1",
-      "organization": "On the Move",
-      "location": "",
-      "url": "https://greenbeatnexus.eu/open-call/#opencall",
-      "applyUrl": "https://greenbeatnexus.eu/open-call/#opencall",
-      "discoveryUrl": "https://on-the-move.org/news/greenbeat-nexus-supporting-green-transition-european-music-sector-open-call-1",
-      "sourceId": "on-the-move-rss",
-      "sourceLabel": "On the Move",
-      "sourceType": "curated-rss",
-      "publishedAt": "Tue, 15 Dec 2026 12:19:07 +0000",
-      "discoveredDate": "2026-12-16",
       "status": "unverified-lead"
     },
     {
@@ -278,6 +193,46 @@
       "sourceType": "curated-rss",
       "publishedAt": "Tue, 22 Dec 2026 04:00:00 +0000",
       "discoveredDate": "2026-12-23",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "8dc96ff134e69df489d5",
+      "person": "mohammad",
+      "personLabel": "محمد",
+      "score": 19,
+      "evidence": [
+        {
+          "keyword": "machine learning",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "research scientist",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "foundation model",
+          "weight": 5,
+          "field": "details"
+        },
+        {
+          "keyword": "python",
+          "weight": 2,
+          "field": "details"
+        }
+      ],
+      "title": "Software Engineer, ML",
+      "organization": "Fundamental",
+      "location": "Barcelona, Spain",
+      "url": "https://jobs.ashbyhq.com/fundamental/55d5992b-a51d-46a8-b872-a3c00a9bba9b",
+      "applyUrl": "https://jobs.ashbyhq.com/fundamental/55d5992b-a51d-46a8-b872-a3c00a9bba9b/application",
+      "discoveryUrl": null,
+      "sourceId": "ashby-fundamental",
+      "sourceLabel": "Fundamental",
+      "sourceType": "job-board-api",
+      "publishedAt": "2026-12-24T15:45:07.589+00:00",
+      "discoveredDate": "2026-12-25",
       "status": "unverified-lead"
     },
     {
@@ -843,6 +798,41 @@
       "sourceType": "curated-rss",
       "publishedAt": "Tue, 22 Dec 2026 23:25:58 +0000",
       "discoveredDate": "2026-12-23",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "069ee7f18b79e156f348",
+      "person": "arzoo",
+      "personLabel": "آرزو",
+      "score": 12,
+      "evidence": [
+        {
+          "keyword": "residency",
+          "weight": 6,
+          "field": "title"
+        },
+        {
+          "keyword": "creative",
+          "weight": 3,
+          "field": "details"
+        },
+        {
+          "keyword": "design",
+          "weight": 3,
+          "field": "details"
+        }
+      ],
+      "title": "[News] 421: Residency for Artists in West Asia, North Africa and South Asia 2027 (UAE)",
+      "organization": "On the Move",
+      "location": "",
+      "url": "https://www.421.online/opportunities/residency-program-2026/",
+      "applyUrl": "https://www.421.online/opportunities/residency-program-2026/",
+      "discoveryUrl": "https://on-the-move.org/news/421-residency-artists-west-asia-north-africa-and-south-asia-2027-uae",
+      "sourceId": "on-the-move-rss",
+      "sourceLabel": "On the Move",
+      "sourceType": "curated-rss",
+      "publishedAt": "Fri, 25 Dec 2026 04:30:00 +0000",
+      "discoveredDate": "2026-12-25",
       "status": "unverified-lead"
     },
     {
@@ -2276,9 +2266,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/cohere",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 137,
-      "contentHash": "2868e01252a4b8ce6d3d8511cd851f48498b441026bb92704c2467233859c867",
-      "lastChangedDate": "2026-12-23",
+      "itemCount": 141,
+      "contentHash": "3b2600ec93c7ced061e28229791f54ee22882941eeed27139390d82ba8ed0b84",
+      "lastChangedDate": "2026-12-25",
       "error": null
     },
     {
@@ -2289,8 +2279,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 13,
-      "contentHash": "8d356077db9d65d78ca4d21c5cc3f30e39e3bcaea5c068d3de6598a515da4ef4",
-      "lastChangedDate": "2026-12-21",
+      "contentHash": "df1c57831e94116597d80e0d4e6ab272bc6cc41d12162d1310c9c492974aaa5d",
+      "lastChangedDate": "2026-12-25",
       "error": null
     },
     {
@@ -2301,8 +2291,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 18,
-      "contentHash": "ff2ad9a485f14849428daa6ae8a1c9d10013a6b76aa6dae9d15a67da78d93344",
-      "lastChangedDate": "2026-12-18",
+      "contentHash": "fce648926c260c780fa1d85c0c222b1b3243606ae5d191efd55289449e4cb789",
+      "lastChangedDate": "2026-12-25",
       "error": null
     },
     {
@@ -2336,9 +2326,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 737,
-      "contentHash": "aa8c31607f71f5ad3c8479bef82ac5f6a383b0c61038a2539b4b2ad0799a0a67",
-      "lastChangedDate": "2026-12-23",
+      "itemCount": 736,
+      "contentHash": "d6769abf591eec9d8f08c82381e5bbaf4dfc1f3221d5433a88e66cab0c5b3243",
+      "lastChangedDate": "2026-12-25",
       "error": null
     },
     {
@@ -2348,9 +2338,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/neuralink/jobs",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 77,
-      "contentHash": "f0beaef2c20fb809a5fe95f643fdf4adbea1f8f8151fd67c63ed28e445473ad8",
-      "lastChangedDate": "2026-12-23",
+      "itemCount": 78,
+      "contentHash": "22097e841cba60a564602c8a907cf68cc1e7df788c5da53a698f8ec29cef6d6c",
+      "lastChangedDate": "2026-12-25",
       "error": null
     },
     {
@@ -2360,9 +2350,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/goatgroup/jobs",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 10,
-      "contentHash": "0f0044b4fe85c29e443138b7718e2615d29fae116726a3d450e944e29ae95813",
-      "lastChangedDate": "2026-12-23",
+      "itemCount": 9,
+      "contentHash": "7cc05942af0777d6ce145e3f353c3e8408864450c2aa7c0129b59ff8772a144b",
+      "lastChangedDate": "2026-12-25",
       "error": null
     },
     {
@@ -2372,9 +2362,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/stitchfix/jobs",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 10,
-      "contentHash": "25ad73107627ffaec70b1e2883b09a71ccd63001dbe94e5369485837c4707343",
-      "lastChangedDate": "2026-12-23",
+      "itemCount": 9,
+      "contentHash": "c43792821d405b37faa6380b788a660ee5b981bc15bdb3039f52a0a118f8e856",
+      "lastChangedDate": "2026-12-25",
       "error": null
     },
     {
@@ -2385,8 +2375,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 10,
-      "contentHash": "d4b5734d18df7fa12bf445149693ba37af25ac8b13dbeb192c4e40ea78a58d02",
-      "lastChangedDate": "2026-12-23",
+      "contentHash": "ad4cf683b071c02985fb8a94838010af8eb2c244d243520707918800072a7a34",
+      "lastChangedDate": "2026-12-25",
       "error": null
     },
     {
@@ -2421,8 +2411,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 0,
-      "contentHash": "a2bd83e1eb8c02b0eae28ccf4d017e7df2be52fefa763391bdb2058c399817f6",
-      "lastChangedDate": "2026-12-23",
+      "contentHash": "406a3f2794d4bfbded97262571c0b96c176a8f6fde059fd1ef65fe89cc30d292",
+      "lastChangedDate": "2026-12-25",
       "error": null
     },
     {
