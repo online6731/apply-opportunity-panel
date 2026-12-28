@@ -1,5 +1,5 @@
 {
-  "generatedDate": "2026-12-25",
+  "generatedDate": "2026-12-28",
   "schemaVersion": 1,
   "disclaimer": "Unverified discovery leads only; manual verification is required before application or promotion to the main dashboard.",
   "summary": {
@@ -353,6 +353,41 @@
       "sourceType": "job-board-api",
       "publishedAt": "2025-10-30T08:48:14.190+00:00",
       "discoveredDate": "2026-08-30",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "eff1eca4e8f239a4bc08",
+      "person": "arzoo",
+      "personLabel": "آرزو",
+      "score": 17,
+      "evidence": [
+        {
+          "keyword": "open call",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "residency",
+          "weight": 6,
+          "field": "title"
+        },
+        {
+          "keyword": "sustainability",
+          "weight": 5,
+          "field": "details"
+        }
+      ],
+      "title": "[News] SAC International Curatorial Residency Programme 2027 (Spain, Remote)",
+      "organization": "On the Move",
+      "location": "",
+      "url": "https://santandreucontemporani.org/es/convocatorias-es/open-call-sac-international-curatorial-residency-program-2027/",
+      "applyUrl": "https://santandreucontemporani.org/es/convocatorias-es/open-call-sac-international-curatorial-residency-program-2027/",
+      "discoveryUrl": "https://on-the-move.org/news/sac-international-curatorial-residency-programme-2027-spain-remote",
+      "sourceId": "on-the-move-rss",
+      "sourceLabel": "On the Move",
+      "sourceType": "curated-rss",
+      "publishedAt": "Mon, 28 Dec 2026 04:00:00 +0000",
+      "discoveredDate": "2026-12-28",
       "status": "unverified-lead"
     },
     {
@@ -1956,36 +1991,6 @@
       "status": "unverified-lead"
     },
     {
-      "candidateId": "7fcdbbdf46d534539b00",
-      "person": "arzoo",
-      "personLabel": "آرزو",
-      "score": 7,
-      "evidence": [
-        {
-          "keyword": "materials",
-          "weight": 4,
-          "field": "details"
-        },
-        {
-          "keyword": "design",
-          "weight": 3,
-          "field": "details"
-        }
-      ],
-      "title": "[News] Olbrich Botanical Gardens: 2027 GLEAM Light-based Installations (USA)",
-      "organization": "On the Move",
-      "location": "",
-      "url": "https://www.olbrichgleam.org/submit-a-proposal",
-      "applyUrl": "https://www.olbrichgleam.org/submit-a-proposal",
-      "discoveryUrl": "https://on-the-move.org/news/olbrich-botanical-gardens-2027-gleam-light-based-installations-usa",
-      "sourceId": "on-the-move-rss",
-      "sourceLabel": "On the Move",
-      "sourceType": "curated-rss",
-      "publishedAt": "Wed, 16 Dec 2026 04:15:00 +0000",
-      "discoveredDate": "2026-12-16",
-      "status": "unverified-lead"
-    },
-    {
       "candidateId": "b389d5837b603909beb1",
       "person": "mohammad",
       "personLabel": "محمد",
@@ -2267,8 +2272,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 141,
-      "contentHash": "3b2600ec93c7ced061e28229791f54ee22882941eeed27139390d82ba8ed0b84",
-      "lastChangedDate": "2026-12-25",
+      "contentHash": "1802f1a7a64b2705105d8cc192d1adb19fe36470dec8bb95a4402cef215f82cd",
+      "lastChangedDate": "2026-12-28",
       "error": null
     },
     {
@@ -2278,9 +2283,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/sona",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 13,
-      "contentHash": "df1c57831e94116597d80e0d4e6ab272bc6cc41d12162d1310c9c492974aaa5d",
-      "lastChangedDate": "2026-12-25",
+      "itemCount": 14,
+      "contentHash": "36d31b17910bc609f6bab8f44f77dd5298deedba160d94411cfb36092ee5d5ed",
+      "lastChangedDate": "2026-12-28",
       "error": null
     },
     {
@@ -2326,9 +2331,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 736,
-      "contentHash": "d6769abf591eec9d8f08c82381e5bbaf4dfc1f3221d5433a88e66cab0c5b3243",
-      "lastChangedDate": "2026-12-25",
+      "itemCount": 737,
+      "contentHash": "295bc4552ce897f7f9f2157df69ce7b70fd46901bf7cd0103a1a25fd8738b09a",
+      "lastChangedDate": "2026-12-28",
       "error": null
     },
     {
@@ -2375,8 +2380,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 10,
-      "contentHash": "ad4cf683b071c02985fb8a94838010af8eb2c244d243520707918800072a7a34",
-      "lastChangedDate": "2026-12-25",
+      "contentHash": "ad8aa74030fd255e62270a5bedb3a61148272b88699105f222141bb2b828dac2",
+      "lastChangedDate": "2026-12-28",
       "error": null
     },
     {
@@ -2411,8 +2416,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 0,
-      "contentHash": "406a3f2794d4bfbded97262571c0b96c176a8f6fde059fd1ef65fe89cc30d292",
-      "lastChangedDate": "2026-12-25",
+      "contentHash": "7dd4a04a575e02dbf017c9fe3c9fa07e54c4dfbec1d105fe49fd760fa907944b",
+      "lastChangedDate": "2026-12-28",
       "error": null
     },
     {

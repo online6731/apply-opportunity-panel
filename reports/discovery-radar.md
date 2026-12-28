@@ -1,6 +1,6 @@
 # Discovery radar
 
-Generated after a semantic change: **2026-12-25**  
+Generated after a semantic change: **2026-12-28**  
 **Unverified leads only.** A human must verify eligibility, deadline, funding, visa rules, fees and the real official application destination before adding anything to the main dashboard.
 
 ## Summary
@@ -23,6 +23,7 @@ Generated after a semantic change: **2026-12-25**
 | محمد | 18 | Member of Technical Staff, Video Data & Model Evaluation | Cantina | machine learning (+6), research scientist (+6), healthcare (+4), python (+2) | [official](https://jobs.ashbyhq.com/cantina/152cf203-779e-46d0-9e64-60a64e5524ce) |
 | محمد | 18 | ML Researcher (remote) | Fundamental | machine learning (+6), deep learning (+5), foundation model (+5), python (+2) | [official](https://jobs.ashbyhq.com/fundamental/b42fadd0-d460-4e9b-9185-90eebc2706d2) |
 | محمد | 18 | ML Researcher | Fundamental | machine learning (+6), deep learning (+5), foundation model (+5), python (+2) | [official](https://jobs.ashbyhq.com/fundamental/d8a40a07-9a78-43dd-a93f-52148dc45b2c) |
+| آرزو | 17 | [News] SAC International Curatorial Residency Programme 2027 (Spain, Remote) | On the Move | open call (+6), residency (+6), sustainability (+5) | [official](https://santandreucontemporani.org/es/convocatorias-es/open-call-sac-international-curatorial-residency-program-2027/) |
 | محمد | 16 | Research Scientist, Video Foundation Models | Cantina | research scientist (+6), deep learning (+5), foundation model (+5) | [official](https://jobs.ashbyhq.com/cantina/5411c47f-57d3-4e81-a9f6-71859adc15b6) |
 | آرزو | 14 | [News] POLARIS Call for Evaluators (Remote) | On the Move | cultural heritage (+8), open call (+6) | [official](https://polaris-eccch.eu/open-call-evaluators) |
 | محمد | 14 | Applied AI Architect, Healthcare & Life Sciences | Anthropic | applied ai (+6), life science (+4), healthcare (+4) | [official](https://job-boards.greenhouse.io/anthropic/jobs/5345085008) |
@@ -73,7 +74,6 @@ Generated after a semantic change: **2026-12-25**
 | محمد | 8 | Senior Member of Technical Staff, Safety and Security for Agents | Cohere | machine learning (+6), python (+2) | [official](https://jobs.ashbyhq.com/cohere/1f7cc5e6-5f31-40d8-ad49-fe22c98a3ea4) |
 | محمد | 8 | Member of Technical Staff, Agent Code | Cohere | machine learning (+6), python (+2) | [official](https://jobs.ashbyhq.com/cohere/70a8dc77-ac84-4790-aff6-13b4dcd4554a) |
 | محمد | 8 | Member of Technical Staff, Training Performance Engineer | Cohere | machine learning (+6), python (+2) | [official](https://jobs.ashbyhq.com/cohere/d42f5fd4-1ffc-45b9-957c-f09862db6af6) |
-| آرزو | 7 | [News] Olbrich Botanical Gardens: 2027 GLEAM Light-based Installations (USA) | On the Move | materials (+4), design (+3) | [official](https://www.olbrichgleam.org/submit-a-proposal) |
 | محمد | 7 | Software Engineer, ML Ops | Cohere | foundation model (+5), python (+2) | [official](https://jobs.ashbyhq.com/cohere/2a9a9b65-4f1b-4387-aa7f-d58c78e738c4) |
 | محمد | 7 | Software Engineer, ML Workload Platform | Cohere | foundation model (+5), python (+2) | [official](https://jobs.ashbyhq.com/cohere/8f60b8e2-55b9-4258-a4cc-813273161f97) |
 | محمد | 7 | Software Engineer, GPU Infrastructure | Cohere | foundation model (+5), python (+2) | [official](https://jobs.ashbyhq.com/cohere/735f26a3-9456-49e2-8f84-23804534cfe4) |
@@ -89,17 +89,17 @@ Generated after a semantic change: **2026-12-25**
 | Source | Kind | Status | Items | Last change | Error |
 |---|---|---|---:|---|---|
 | Mistral AI | ashby | error | 0 | 2026-12-03 | response exceeds 3500000 bytes |
-| Cohere | ashby | ok | 141 | 2026-12-25 | — |
-| Sona | ashby | ok | 13 | 2026-12-25 | — |
+| Cohere | ashby | ok | 141 | 2026-12-28 | — |
+| Sona | ashby | ok | 14 | 2026-12-28 | — |
 | Fundamental | ashby | ok | 18 | 2026-12-25 | — |
 | Cantina | ashby | ok | 22 | 2026-12-21 | — |
 | Planday / Xero | ashby | ok | 5 | 2026-12-16 | — |
-| Anthropic | greenhouse | ok | 736 | 2026-12-25 | — |
+| Anthropic | greenhouse | ok | 737 | 2026-12-28 | — |
 | Neuralink | greenhouse | ok | 78 | 2026-12-25 | — |
 | GOAT Group | greenhouse | ok | 9 | 2026-12-25 | — |
 | Stitch Fix | greenhouse | ok | 9 | 2026-12-25 | — |
-| On the Move | rss | ok | 10 | 2026-12-25 | — |
+| On the Move | rss | ok | 10 | 2026-12-28 | — |
 | LOEWE Craft Prize | watch | ok | 0 | 2026-10-16 | — |
 | EACEA Erasmus Mundus Catalogue | watch | ok | 0 | 2026-12-23 | — |
-| EURAXESS Jobs | watch | ok | 0 | 2026-12-25 | — |
+| EURAXESS Jobs | watch | ok | 0 | 2026-12-28 | — |
 | Rijksakademie Open Calls | watch | ok | 0 | 2026-11-25 | — |
