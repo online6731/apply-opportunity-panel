@@ -1,11 +1,11 @@
 {
-  "generatedDate": "2026-12-28",
+  "generatedDate": "2026-12-30",
   "schemaVersion": 1,
   "disclaimer": "Unverified discovery leads only; manual verification is required before application or promotion to the main dashboard.",
   "summary": {
-    "candidates": 68,
+    "candidates": 67,
     "mohammad": 60,
-    "arzoo": 8,
+    "arzoo": 7,
     "sourceErrors": 1,
     "excludedExisting": 3
   },
@@ -20,51 +20,6 @@
     }
   },
   "candidates": [
-    {
-      "candidateId": "bffb3bceca6ac9f3e7ad",
-      "person": "arzoo",
-      "personLabel": "آرزو",
-      "score": 24,
-      "evidence": [
-        {
-          "keyword": "artist residency",
-          "weight": 8,
-          "field": "details"
-        },
-        {
-          "keyword": "residency",
-          "weight": 6,
-          "field": "title"
-        },
-        {
-          "keyword": "materials",
-          "weight": 4,
-          "field": "details"
-        },
-        {
-          "keyword": "creative",
-          "weight": 3,
-          "field": "details"
-        },
-        {
-          "keyword": "design",
-          "weight": 3,
-          "field": "details"
-        }
-      ],
-      "title": "[News] Invisible Cartographies: 2027 Residency on Neurodivergence and the Sensory Experience of Space (Serbia)",
-      "organization": "On the Move",
-      "location": "",
-      "url": "https://www.invisiblecartographies.eu/apply/belgrade-2027",
-      "applyUrl": "https://www.invisiblecartographies.eu/apply/belgrade-2027",
-      "discoveryUrl": "https://on-the-move.org/news/invisible-cartographies-2027-residency-neurodivergence-and-sensory-experience-space-serbia",
-      "sourceId": "on-the-move-rss",
-      "sourceLabel": "On the Move",
-      "sourceType": "curated-rss",
-      "publishedAt": "Thu, 17 Dec 2026 04:00:00 +0000",
-      "discoveredDate": "2026-12-18",
-      "status": "unverified-lead"
-    },
     {
       "candidateId": "d24bbb66d3ab88182c7f",
       "person": "mohammad",
@@ -423,36 +378,6 @@
       "sourceType": "job-board-api",
       "publishedAt": "2026-06-18T18:30:08.048+00:00",
       "discoveredDate": "2026-09-11",
-      "status": "unverified-lead"
-    },
-    {
-      "candidateId": "c16cb5509bde3422e3ea",
-      "person": "arzoo",
-      "personLabel": "آرزو",
-      "score": 14,
-      "evidence": [
-        {
-          "keyword": "cultural heritage",
-          "weight": 8,
-          "field": "details"
-        },
-        {
-          "keyword": "open call",
-          "weight": 6,
-          "field": "details"
-        }
-      ],
-      "title": "[News] POLARIS Call for Evaluators (Remote)",
-      "organization": "On the Move",
-      "location": "",
-      "url": "https://polaris-eccch.eu/open-call-evaluators",
-      "applyUrl": "https://polaris-eccch.eu/open-call-evaluators",
-      "discoveryUrl": "https://on-the-move.org/news/polaris-call-evaluators-remote",
-      "sourceId": "on-the-move-rss",
-      "sourceLabel": "On the Move",
-      "sourceType": "curated-rss",
-      "publishedAt": "Thu, 17 Dec 2026 04:15:00 +0000",
-      "discoveredDate": "2026-12-18",
       "status": "unverified-lead"
     },
     {
@@ -1358,6 +1283,36 @@
       "sourceType": "job-board-api",
       "publishedAt": "2026-06-16T12:16:27.535+00:00",
       "discoveredDate": "2026-08-30",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "e7cc6894d8f764fa2294",
+      "person": "arzoo",
+      "personLabel": "آرزو",
+      "score": 10,
+      "evidence": [
+        {
+          "keyword": "residency",
+          "weight": 6,
+          "field": "title"
+        },
+        {
+          "keyword": "materials",
+          "weight": 4,
+          "field": "details"
+        }
+      ],
+      "title": "[News] Gasworks/Upė Foundation: 2027 Residency for Artists in the Baltics (UK)",
+      "organization": "On the Move",
+      "location": "",
+      "url": "https://www.gasworks.org.uk/opportunities/residency-open-call-for-artists-based-in-the-baltics-2027",
+      "applyUrl": "https://www.gasworks.org.uk/opportunities/residency-open-call-for-artists-based-in-the-baltics-2027",
+      "discoveryUrl": "https://on-the-move.org/news/gasworksupe-foundation-2027-residency-artists-baltics-uk",
+      "sourceId": "on-the-move-rss",
+      "sourceLabel": "On the Move",
+      "sourceType": "curated-rss",
+      "publishedAt": "Tue, 29 Dec 2026 04:15:00 +0000",
+      "discoveredDate": "2026-12-30",
       "status": "unverified-lead"
     },
     {
@@ -2271,9 +2226,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/cohere",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 141,
-      "contentHash": "1802f1a7a64b2705105d8cc192d1adb19fe36470dec8bb95a4402cef215f82cd",
-      "lastChangedDate": "2026-12-28",
+      "itemCount": 140,
+      "contentHash": "03d73cac1699720b3890db098727c2badd968c884c34d90ad015967c588753c1",
+      "lastChangedDate": "2026-12-30",
       "error": null
     },
     {
@@ -2331,9 +2286,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 737,
-      "contentHash": "295bc4552ce897f7f9f2157df69ce7b70fd46901bf7cd0103a1a25fd8738b09a",
-      "lastChangedDate": "2026-12-28",
+      "itemCount": 735,
+      "contentHash": "f62f0ea43406c213d98d964539f56aee8aa2ed8e98ea5d91538fb057c9f2c9f6",
+      "lastChangedDate": "2026-12-30",
       "error": null
     },
     {
@@ -2343,9 +2298,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/neuralink/jobs",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 78,
-      "contentHash": "22097e841cba60a564602c8a907cf68cc1e7df788c5da53a698f8ec29cef6d6c",
-      "lastChangedDate": "2026-12-25",
+      "itemCount": 76,
+      "contentHash": "e29d16c418fcce73817dafb7ab84d4fda5cc1407ff67ef797a089547766f606d",
+      "lastChangedDate": "2026-12-30",
       "error": null
     },
     {
@@ -2355,9 +2310,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/goatgroup/jobs",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 9,
-      "contentHash": "7cc05942af0777d6ce145e3f353c3e8408864450c2aa7c0129b59ff8772a144b",
-      "lastChangedDate": "2026-12-25",
+      "itemCount": 7,
+      "contentHash": "19c4cc4e1d33e8b4b14976ffe327ba8cb11fd447081a3c26179df2a8e1c44193",
+      "lastChangedDate": "2026-12-30",
       "error": null
     },
     {
@@ -2367,9 +2322,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/stitchfix/jobs",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 9,
-      "contentHash": "c43792821d405b37faa6380b788a660ee5b981bc15bdb3039f52a0a118f8e856",
-      "lastChangedDate": "2026-12-25",
+      "itemCount": 7,
+      "contentHash": "d887655ef5c70f6296f55c47b53478ec268ab660163ec9d6809e448b10e56de1",
+      "lastChangedDate": "2026-12-30",
       "error": null
     },
     {
@@ -2380,8 +2335,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 10,
-      "contentHash": "ad8aa74030fd255e62270a5bedb3a61148272b88699105f222141bb2b828dac2",
-      "lastChangedDate": "2026-12-28",
+      "contentHash": "c088ec4f653e32bc727d0d8b593a0b308854de6fdf2ad2f306a40fa70bf886e2",
+      "lastChangedDate": "2026-12-30",
       "error": null
     },
     {
@@ -2416,8 +2371,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 0,
-      "contentHash": "7dd4a04a575e02dbf017c9fe3c9fa07e54c4dfbec1d105fe49fd760fa907944b",
-      "lastChangedDate": "2026-12-28",
+      "contentHash": "86f4158307c898623907d2a92dd2d024c52134ad81fec8791cecca3ea4919841",
+      "lastChangedDate": "2026-12-30",
       "error": null
     },
     {
@@ -2428,8 +2383,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 0,
-      "contentHash": "95c6c094fa38765361db245e4f6db897270cb10376d14469ef07f09f6773ca17",
-      "lastChangedDate": "2026-11-25",
+      "contentHash": "d65510dd7a6f0bee9dd79210ae38a3a0e6a09dbb636a8170e4a3be45f0e9903b",
+      "lastChangedDate": "2026-12-30",
       "error": null
     }
   ]

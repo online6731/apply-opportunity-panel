@@ -1,13 +1,13 @@
 # Discovery radar
 
-Generated after a semantic change: **2026-12-28**  
+Generated after a semantic change: **2026-12-30**  
 **Unverified leads only.** A human must verify eligibility, deadline, funding, visa rules, fees and the real official application destination before adding anything to the main dashboard.
 
 ## Summary
 
-- Candidates: 68
+- Candidates: 67
 - Mohammad: 60
-- Arzoo: 8
+- Arzoo: 7
 - Source errors: 1
 - Existing opportunities excluded: 3
 
@@ -15,7 +15,6 @@ Generated after a semantic change: **2026-12-28**
 
 | Person | Score | Title | Organization | Keyword evidence | Link |
 |---|---:|---|---|---|---|
-| آرزو | 24 | [News] Invisible Cartographies: 2027 Residency on Neurodivergence and the Sensory Experience of Space (Serbia) | On the Move | artist residency (+8), residency (+6), materials (+4), creative (+3), design (+3) | [official](https://www.invisiblecartographies.eu/apply/belgrade-2027) |
 | محمد | 23 | Research Scientist | Cantina | machine learning (+6), research scientist (+6), foundation model (+5), healthcare (+4), python (+2) | [official](https://jobs.ashbyhq.com/cantina/7053d1d4-a19b-44c6-9327-cc95cbedfb3b) |
 | محمد | 23 | Data Scientist - Extensions | Fundamental | machine learning (+6), applied ai (+6), foundation model (+5), healthcare (+4), python (+2) | [official](https://jobs.ashbyhq.com/fundamental/11f7810f-926f-4f9a-b59f-2a7542169cde) |
 | آرزو | 19 | [News] Kucku Residence 2027 on ‘Kucku Sapiens’ (Finland) | On the Move | open call (+6), residency (+6), materials (+4), creative (+3) | [official](https://kucku.fi/english/kucku-residence-open-call-2027-2028/) |
@@ -25,7 +24,6 @@ Generated after a semantic change: **2026-12-28**
 | محمد | 18 | ML Researcher | Fundamental | machine learning (+6), deep learning (+5), foundation model (+5), python (+2) | [official](https://jobs.ashbyhq.com/fundamental/d8a40a07-9a78-43dd-a93f-52148dc45b2c) |
 | آرزو | 17 | [News] SAC International Curatorial Residency Programme 2027 (Spain, Remote) | On the Move | open call (+6), residency (+6), sustainability (+5) | [official](https://santandreucontemporani.org/es/convocatorias-es/open-call-sac-international-curatorial-residency-program-2027/) |
 | محمد | 16 | Research Scientist, Video Foundation Models | Cantina | research scientist (+6), deep learning (+5), foundation model (+5) | [official](https://jobs.ashbyhq.com/cantina/5411c47f-57d3-4e81-a9f6-71859adc15b6) |
-| آرزو | 14 | [News] POLARIS Call for Evaluators (Remote) | On the Move | cultural heritage (+8), open call (+6) | [official](https://polaris-eccch.eu/open-call-evaluators) |
 | محمد | 14 | Applied AI Architect, Healthcare & Life Sciences | Anthropic | applied ai (+6), life science (+4), healthcare (+4) | [official](https://job-boards.greenhouse.io/anthropic/jobs/5345085008) |
 | محمد | 14 | Senior Research Engineer - Safety Tooling and Data | Cohere | research engineer (+6), research scientist (+6), python (+2) | [official](https://jobs.ashbyhq.com/cohere/2d4d224f-94d4-40ce-88d5-5d340bc0da4e) |
 | محمد | 14 | Member of Technical Staff, Integration/RL Team (Research Engineer) | Cohere | machine learning (+6), research engineer (+6), python (+2) | [official](https://jobs.ashbyhq.com/cohere/e9ef9420-88e5-403b-82e8-1c36fa010d4d) |
@@ -53,6 +51,7 @@ Generated after a semantic change: **2026-12-28**
 | محمد | 11 | Product Manager - Data Science | Fundamental | applied ai (+6), foundation model (+5) | [official](https://jobs.ashbyhq.com/fundamental/c6e4a9a3-9f9c-4089-ad4b-9f82e9af2e28) |
 | محمد | 11 | Staff Technical Program Manager, Machine Learning | Cohere | machine learning (+6), foundation model (+5) | [official](https://jobs.ashbyhq.com/cohere/582c4a60-14a2-49d5-b4d3-24c4ec50508d) |
 | محمد | 11 | Forward Deployed - Data Scientist | Fundamental | machine learning (+6), foundation model (+5) | [official](https://jobs.ashbyhq.com/fundamental/cc862e89-7d13-4a6d-b15d-21703e44b7dd) |
+| آرزو | 10 | [News] Gasworks/Upė Foundation: 2027 Residency for Artists in the Baltics (UK) | On the Move | residency (+6), materials (+4) | [official](https://www.gasworks.org.uk/opportunities/residency-open-call-for-artists-based-in-the-baltics-2027) |
 | محمد | 10 | Business Development Representative Japan | Cohere | machine learning (+6), healthcare (+4) | [official](https://jobs.ashbyhq.com/cohere/7494b3e3-eaee-444c-9775-11fa402b0e48) |
 | محمد | 10 | Business Development Representative | Cohere | machine learning (+6), healthcare (+4) | [official](https://jobs.ashbyhq.com/cohere/0a177813-45f4-4c72-82f5-50ffe69af39d) |
 | محمد | 10 | Applied AI Engineering Manager, Beneficial Deployments, Life Sciences (AI in Molecular Design) | Anthropic | applied ai (+6), life science (+4) | [official](https://job-boards.greenhouse.io/anthropic/jobs/5506988008) |
@@ -89,17 +88,17 @@ Generated after a semantic change: **2026-12-28**
 | Source | Kind | Status | Items | Last change | Error |
 |---|---|---|---:|---|---|
 | Mistral AI | ashby | error | 0 | 2026-12-03 | response exceeds 3500000 bytes |
-| Cohere | ashby | ok | 141 | 2026-12-28 | — |
+| Cohere | ashby | ok | 140 | 2026-12-30 | — |
 | Sona | ashby | ok | 14 | 2026-12-28 | — |
 | Fundamental | ashby | ok | 18 | 2026-12-25 | — |
 | Cantina | ashby | ok | 22 | 2026-12-21 | — |
 | Planday / Xero | ashby | ok | 5 | 2026-12-16 | — |
-| Anthropic | greenhouse | ok | 737 | 2026-12-28 | — |
-| Neuralink | greenhouse | ok | 78 | 2026-12-25 | — |
-| GOAT Group | greenhouse | ok | 9 | 2026-12-25 | — |
-| Stitch Fix | greenhouse | ok | 9 | 2026-12-25 | — |
-| On the Move | rss | ok | 10 | 2026-12-28 | — |
+| Anthropic | greenhouse | ok | 735 | 2026-12-30 | — |
+| Neuralink | greenhouse | ok | 76 | 2026-12-30 | — |
+| GOAT Group | greenhouse | ok | 7 | 2026-12-30 | — |
+| Stitch Fix | greenhouse | ok | 7 | 2026-12-30 | — |
+| On the Move | rss | ok | 10 | 2026-12-30 | — |
 | LOEWE Craft Prize | watch | ok | 0 | 2026-10-16 | — |
 | EACEA Erasmus Mundus Catalogue | watch | ok | 0 | 2026-12-23 | — |
-| EURAXESS Jobs | watch | ok | 0 | 2026-12-28 | — |
-| Rijksakademie Open Calls | watch | ok | 0 | 2026-11-25 | — |
+| EURAXESS Jobs | watch | ok | 0 | 2026-12-30 | — |
+| Rijksakademie Open Calls | watch | ok | 0 | 2026-12-30 | — |
