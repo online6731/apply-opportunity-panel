@@ -1,10 +1,10 @@
 {
-  "generatedDate": "2026-12-30",
+  "generatedDate": "2027-01-01",
   "schemaVersion": 1,
   "disclaimer": "Unverified discovery leads only; manual verification is required before application or promotion to the main dashboard.",
   "summary": {
-    "candidates": 67,
-    "mohammad": 60,
+    "candidates": 66,
+    "mohammad": 59,
     "arzoo": 7,
     "sourceErrors": 1,
     "excludedExisting": 3
@@ -521,41 +521,6 @@
       "status": "unverified-lead"
     },
     {
-      "candidateId": "909616d7a032c543ef40",
-      "person": "arzoo",
-      "personLabel": "آرزو",
-      "score": 13,
-      "evidence": [
-        {
-          "keyword": "residency",
-          "weight": 6,
-          "field": "title"
-        },
-        {
-          "keyword": "materials",
-          "weight": 4,
-          "field": "details"
-        },
-        {
-          "keyword": "design",
-          "weight": 3,
-          "field": "title"
-        }
-      ],
-      "title": "[News] British Council/Villa Karo: Design for Climate 2027 Residency for UK and West African-based Designers (Benin)",
-      "organization": "On the Move",
-      "location": "",
-      "url": "https://apply.villakaro.org/apply/design4climate",
-      "applyUrl": "https://apply.villakaro.org/apply/design4climate",
-      "discoveryUrl": "https://on-the-move.org/news/british-councilvilla-karo-design-climate-2027-residency-uk-and-west-african-based-designers",
-      "sourceId": "on-the-move-rss",
-      "sourceLabel": "On the Move",
-      "sourceType": "curated-rss",
-      "publishedAt": "Fri, 18 Dec 2026 04:00:00 +0000",
-      "discoveredDate": "2026-12-18",
-      "status": "unverified-lead"
-    },
-    {
       "candidateId": "05b871a6d5895f155a11",
       "person": "mohammad",
       "personLabel": "محمد",
@@ -758,6 +723,36 @@
       "sourceType": "curated-rss",
       "publishedAt": "Tue, 22 Dec 2026 23:25:58 +0000",
       "discoveredDate": "2026-12-23",
+      "status": "unverified-lead"
+    },
+    {
+      "candidateId": "498d854418dc72c3e42b",
+      "person": "arzoo",
+      "personLabel": "آرزو",
+      "score": 12,
+      "evidence": [
+        {
+          "keyword": "open call",
+          "weight": 6,
+          "field": "details"
+        },
+        {
+          "keyword": "residency",
+          "weight": 6,
+          "field": "title"
+        }
+      ],
+      "title": "[News] Snark: Research Residency 2027 (Italy)",
+      "organization": "On the Move",
+      "location": "",
+      "url": "https://drive.google.com/file/d/1GQ2WLl-GiMF6TAHRSdbQ12cCokAvRj4Y/view",
+      "applyUrl": "https://drive.google.com/file/d/1GQ2WLl-GiMF6TAHRSdbQ12cCokAvRj4Y/view",
+      "discoveryUrl": "https://on-the-move.org/news/snark-research-residency-2027-italy",
+      "sourceId": "on-the-move-rss",
+      "sourceLabel": "On the Move",
+      "sourceType": "curated-rss",
+      "publishedAt": "Thu, 31 Dec 2026 04:00:00 +0000",
+      "discoveredDate": "2027-01-01",
       "status": "unverified-lead"
     },
     {
@@ -1766,36 +1761,6 @@
       "status": "unverified-lead"
     },
     {
-      "candidateId": "a157cc1f9e6c0fed6252",
-      "person": "mohammad",
-      "personLabel": "محمد",
-      "score": 8,
-      "evidence": [
-        {
-          "keyword": "life science",
-          "weight": 4,
-          "field": "details"
-        },
-        {
-          "keyword": "healthcare",
-          "weight": 4,
-          "field": "details"
-        }
-      ],
-      "title": "Senior Account Executive",
-      "organization": "Cohere",
-      "location": "United Kingdom",
-      "url": "https://jobs.ashbyhq.com/cohere/bdcdc6d1-2379-40fe-bfb6-d61768043b37",
-      "applyUrl": "https://jobs.ashbyhq.com/cohere/bdcdc6d1-2379-40fe-bfb6-d61768043b37/application",
-      "discoveryUrl": null,
-      "sourceId": "ashby-cohere",
-      "sourceLabel": "Cohere",
-      "sourceType": "job-board-api",
-      "publishedAt": "2026-10-02T12:06:39.216+00:00",
-      "discoveredDate": "2026-12-04",
-      "status": "unverified-lead"
-    },
-    {
       "candidateId": "ba57268eb47b3390c421",
       "person": "mohammad",
       "personLabel": "محمد",
@@ -2226,9 +2191,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/cohere",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 140,
-      "contentHash": "03d73cac1699720b3890db098727c2badd968c884c34d90ad015967c588753c1",
-      "lastChangedDate": "2026-12-30",
+      "itemCount": 139,
+      "contentHash": "15981e029fbab1a501c4cd3d6f2ca31c97975e842e3512d75dbd7a18b818a211",
+      "lastChangedDate": "2027-01-01",
       "error": null
     },
     {
@@ -2286,9 +2251,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 735,
-      "contentHash": "f62f0ea43406c213d98d964539f56aee8aa2ed8e98ea5d91538fb057c9f2c9f6",
-      "lastChangedDate": "2026-12-30",
+      "itemCount": 736,
+      "contentHash": "2aa30adedfc4bb370afc0304654a7fa46256f00c50fcc40fe7476d7714c4e75a",
+      "lastChangedDate": "2027-01-01",
       "error": null
     },
     {
@@ -2298,9 +2263,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/neuralink/jobs",
       "status": "ok",
       "httpStatus": 200,
-      "itemCount": 76,
-      "contentHash": "e29d16c418fcce73817dafb7ab84d4fda5cc1407ff67ef797a089547766f606d",
-      "lastChangedDate": "2026-12-30",
+      "itemCount": 75,
+      "contentHash": "4b8189268169e9cfbe28a5af7379451d20706be640b069d787efc82f3eade28a",
+      "lastChangedDate": "2027-01-01",
       "error": null
     },
     {
@@ -2335,8 +2300,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 10,
-      "contentHash": "c088ec4f653e32bc727d0d8b593a0b308854de6fdf2ad2f306a40fa70bf886e2",
-      "lastChangedDate": "2026-12-30",
+      "contentHash": "ba191d819d4086e7f805ab34925df6ec92450f94dc32cf35a7d5032dd40fa267",
+      "lastChangedDate": "2027-01-01",
       "error": null
     },
     {
@@ -2371,8 +2336,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 0,
-      "contentHash": "86f4158307c898623907d2a92dd2d024c52134ad81fec8791cecca3ea4919841",
-      "lastChangedDate": "2026-12-30",
+      "contentHash": "2b41570c03f9a89e7cb17f4949d93c8e97fa9cd259ca13d6f0e31ce831a54588",
+      "lastChangedDate": "2027-01-01",
       "error": null
     },
     {
@@ -2383,8 +2348,8 @@
       "status": "ok",
       "httpStatus": 200,
       "itemCount": 0,
-      "contentHash": "d65510dd7a6f0bee9dd79210ae38a3a0e6a09dbb636a8170e4a3be45f0e9903b",
-      "lastChangedDate": "2026-12-30",
+      "contentHash": "18956444d6163ac82e0db5ef3c414b5d0febfa5b4d84ea7219be8c22503e230d",
+      "lastChangedDate": "2027-01-01",
       "error": null
     }
   ]

@@ -1,12 +1,12 @@
 # Discovery radar
 
-Generated after a semantic change: **2026-12-30**  
+Generated after a semantic change: **2027-01-01**  
 **Unverified leads only.** A human must verify eligibility, deadline, funding, visa rules, fees and the real official application destination before adding anything to the main dashboard.
 
 ## Summary
 
-- Candidates: 67
-- Mohammad: 60
+- Candidates: 66
+- Mohammad: 59
 - Arzoo: 7
 - Source errors: 1
 - Existing opportunities excluded: 3
@@ -28,13 +28,13 @@ Generated after a semantic change: **2026-12-30**
 | محمد | 14 | Senior Research Engineer - Safety Tooling and Data | Cohere | research engineer (+6), research scientist (+6), python (+2) | [official](https://jobs.ashbyhq.com/cohere/2d4d224f-94d4-40ce-88d5-5d340bc0da4e) |
 | محمد | 14 | Member of Technical Staff, Integration/RL Team (Research Engineer) | Cohere | machine learning (+6), research engineer (+6), python (+2) | [official](https://jobs.ashbyhq.com/cohere/e9ef9420-88e5-403b-82e8-1c36fa010d4d) |
 | آرزو | 13 | [News] EU-COM-E: Call for Participatory Art Projects (Germany, France, Italy) | On the Move | craft (+7), creative (+3), design (+3) | [official](https://circularmuseum.eu/) |
-| آرزو | 13 | [News] British Council/Villa Karo: Design for Climate 2027 Residency for UK and West African-based Designers (Benin) | On the Move | residency (+6), materials (+4), design (+3) | [official](https://apply.villakaro.org/apply/design4climate) |
 | محمد | 13 | Evaluations Team Lead | Fundamental | applied ai (+6), foundation model (+5), python (+2) | [official](https://jobs.ashbyhq.com/fundamental/f0e27c50-261a-42cb-9fe7-b3b2e9d6a2ce) |
 | محمد | 13 | Research Intern | Cantina | machine learning (+6), computer vision (+5), python (+2) | [official](https://jobs.ashbyhq.com/cantina/4af0a727-71de-4553-aaca-d86bca524c58) |
 | محمد | 13 | MLOps Engineer | Fundamental | machine learning (+6), foundation model (+5), python (+2) | [official](https://jobs.ashbyhq.com/fundamental/f66822a3-fd9f-438b-8532-e996e3932e3c) |
 | محمد | 13 | Senior Applied Research Engineer | Fundamental | research engineer (+6), foundation model (+5), python (+2) | [official](https://jobs.ashbyhq.com/fundamental/9e40b619-8257-4dd9-a9b4-02ccdfd3c6db) |
 | محمد | 13 | Member of Technical Staff, Multimodal AI | Cohere | machine learning (+6), deep learning (+5), python (+2) | [official](https://jobs.ashbyhq.com/cohere/443368a3-6276-4b90-9671-27fed40fd6d2) |
 | آرزو | 12 | [News] Gnration/Teatro das Figuras: Performance Work in Media Art Residency and Presentation 2027 (Portugal) | On the Move | open call (+6), residency (+6) | [official](https://teatrodasfiguras.pt/teatro/iniciativas-e-projetos/binario) |
+| آرزو | 12 | [News] Snark: Research Residency 2027 (Italy) | On the Move | open call (+6), residency (+6) | [official](https://drive.google.com/file/d/1GQ2WLl-GiMF6TAHRSdbQ12cCokAvRj4Y/view) |
 | آرزو | 12 | [News] 421: Residency for Artists in West Asia, North Africa and South Asia 2027 (UAE) | On the Move | residency (+6), creative (+3), design (+3) | [official](https://www.421.online/opportunities/residency-program-2026/) |
 | محمد | 12 | Forward Deployed Engineer, Agentic Platform Japan | Cohere | applied ai (+6), healthcare (+4), python (+2) | [official](https://jobs.ashbyhq.com/cohere/5fbbddd8-3eb1-484e-8bf5-9c2a3f42606d) |
 | محمد | 12 | Forward Deployed Engineer, Agentic Platform | Cohere | applied ai (+6), healthcare (+4), python (+2) | [official](https://jobs.ashbyhq.com/cohere/1fa01a03-9253-4f62-8f10-0fe368b38cb9) |
@@ -67,7 +67,6 @@ Generated after a semantic change: **2026-12-30**
 | محمد | 8 | Adoption Specialist - Infrastructure & Agentic | Cohere | applied ai (+6), python (+2) | [official](https://jobs.ashbyhq.com/cohere/dc881634-ca66-46e5-90ff-43ad83080de2) |
 | محمد | 8 | Enterprise Account Executive - Healthcare & Life Science | Anthropic | life science (+4), healthcare (+4) | [official](https://job-boards.greenhouse.io/anthropic/jobs/5470906008) |
 | محمد | 8 | Forward Deployed Engineer, Inference | Cohere | machine learning (+6), python (+2) | [official](https://jobs.ashbyhq.com/cohere/8df498e9-aba8-487f-80ba-362b492bad09) |
-| محمد | 8 | Senior Account Executive | Cohere | life science (+4), healthcare (+4) | [official](https://jobs.ashbyhq.com/cohere/bdcdc6d1-2379-40fe-bfb6-d61768043b37) |
 | محمد | 8 | Senior Account Executive | Cohere | life science (+4), healthcare (+4) | [official](https://jobs.ashbyhq.com/cohere/fd92000d-241c-4cf6-86b1-2d9ab796bcbf) |
 | محمد | 8 | Solutions Architect - Nordics | Cohere | applied ai (+6), python (+2) | [official](https://jobs.ashbyhq.com/cohere/a42976d7-0ae5-4892-b3ba-bf5510c6cecd) |
 | محمد | 8 | Senior Member of Technical Staff, Safety and Security for Agents | Cohere | machine learning (+6), python (+2) | [official](https://jobs.ashbyhq.com/cohere/1f7cc5e6-5f31-40d8-ad49-fe22c98a3ea4) |
@@ -88,17 +87,17 @@ Generated after a semantic change: **2026-12-30**
 | Source | Kind | Status | Items | Last change | Error |
 |---|---|---|---:|---|---|
 | Mistral AI | ashby | error | 0 | 2026-12-03 | response exceeds 3500000 bytes |
-| Cohere | ashby | ok | 140 | 2026-12-30 | — |
+| Cohere | ashby | ok | 139 | 2027-01-01 | — |
 | Sona | ashby | ok | 14 | 2026-12-28 | — |
 | Fundamental | ashby | ok | 18 | 2026-12-25 | — |
 | Cantina | ashby | ok | 22 | 2026-12-21 | — |
 | Planday / Xero | ashby | ok | 5 | 2026-12-16 | — |
-| Anthropic | greenhouse | ok | 735 | 2026-12-30 | — |
-| Neuralink | greenhouse | ok | 76 | 2026-12-30 | — |
+| Anthropic | greenhouse | ok | 736 | 2027-01-01 | — |
+| Neuralink | greenhouse | ok | 75 | 2027-01-01 | — |
 | GOAT Group | greenhouse | ok | 7 | 2026-12-30 | — |
 | Stitch Fix | greenhouse | ok | 7 | 2026-12-30 | — |
-| On the Move | rss | ok | 10 | 2026-12-30 | — |
+| On the Move | rss | ok | 10 | 2027-01-01 | — |
 | LOEWE Craft Prize | watch | ok | 0 | 2026-10-16 | — |
 | EACEA Erasmus Mundus Catalogue | watch | ok | 0 | 2026-12-23 | — |
-| EURAXESS Jobs | watch | ok | 0 | 2026-12-30 | — |
-| Rijksakademie Open Calls | watch | ok | 0 | 2026-12-30 | — |
+| EURAXESS Jobs | watch | ok | 0 | 2027-01-01 | — |
+| Rijksakademie Open Calls | watch | ok | 0 | 2027-01-01 | — |
